@@ -1,0 +1,68 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Patient_Demographics",
+      "features": [
+        "age",
+        "sex",
+        "pregnant"
+      ],
+      "description": "Patient demographic information."
+    },
+    {
+      "name": "Thyroid_History",
+      "features": [
+        "thyroid_surgery",
+        "I131_treatment"
+      ],
+      "description": "History of thyroid-related treatments or surgeries."
+    },
+    {
+      "name": "Medication_and_Health_Status",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "sick",
+        "lithium",
+        "psych"
+      ],
+      "description": "Current medication and health status."
+    },
+    {
+      "name": "Thyroid_Condition_Query",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Queries related to thyroid conditions."
+    },
+    {
+      "name": "Thyroid_Examination",
+      "features": [
+        "goitre",
+        "tumor",
+        "hypopituitary"
+      ],
+      "description": "Results of thyroid examination."
+    },
+    {
+      "name": "Thyroid_Lab_Tests",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Thyroid lab test results."
+    }
+  ],
+  "reasoning": "The features can be grouped into concepts related to patient demographics, thyroid history, medication and health status, thyroid condition queries, thyroid examination, and thyroid lab tests.",
+  "seed": 789,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:53:32.728931+00:00",
+  "success": true,
+  "error": null
+}

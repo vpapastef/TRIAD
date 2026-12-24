@@ -1,0 +1,34 @@
+{
+  "concepts": [
+    {
+      "name": "Pelvic_Alignment_Angles",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "sacral_slope"
+      ],
+      "description": "Angular measurements describing the orientation and alignment of the pelvis and sacrum relative to the spine, crucial for overall spinal balance and posture."
+    },
+    {
+      "name": "Lumbar_Spine_Curvature",
+      "features": [
+        "lumbar_lordosis_angle"
+      ],
+      "description": "The angle quantifying the natural inward curve of the lumbar (lower) spine, indicating its degree of lordosis."
+    },
+    {
+      "name": "Pelvic_Structural_Dimensions",
+      "features": [
+        "pelvic_radius"
+      ],
+      "description": "A measurement related to the physical dimensions or curvature of the pelvic bone structure, reflecting its shape or size."
+    },
+    {
+      "name": "Vertebral_Slippage_Severity",
+      "features": [
+        "degree_spondylolisthesis"
+      ],
+      "description": "A direct measure of the extent of forward slippage of one vertebra over another, indicating the severity of spondylolisthesis, a specific spinal pathology."
+    }
+  ]
+}

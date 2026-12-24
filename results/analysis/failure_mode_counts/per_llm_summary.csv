@@ -1,0 +1,6 @@
+model,n_valid,n_target,success_rate,n_datasets_zero_seeds,pct_complete,dominant_failure_mode
+GPT-OSS 120B,125,125,1.0,0,1.0,n/a
+GPT-OSS 20B,124,125,0.992,0,0.992,n/a
+Llama 4 Scout,122,125,0.976,0,0.976,n/a
+Qwen3 32B,120,125,0.96,1,0.96,n/a
+Llama 3.3 70B,105,125,0.84,4,0.84,n/a

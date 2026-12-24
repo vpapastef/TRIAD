@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Obstruction_and_Blockage",
+      "features": [
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "exclusion of no"
+      ],
+      "description": "Features indicating blockages, bypasses, or exclusions within the lymphatic pathways."
+    },
+    {
+      "name": "Node_Morphology",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "no. of nodes in"
+      ],
+      "description": "Features describing size, defects, and count of lymph nodes."
+    },
+    {
+      "name": "Lymphatic_Flow_and_Uptake",
+      "features": [
+        "extravasates",
+        "regeneration of",
+        "early uptake in",
+        "changes in lym",
+        "special forms"
+      ],
+      "description": "Features related to lymph flow dynamics, uptake, extravasation, and regenerative activity."
+    },
+    {
+      "name": "Structural_Alterations",
+      "features": [
+        "lymphatics",
+        "changes in stru",
+        "dislocation of"
+      ],
+      "description": "Features describing overall lymphatic structures and morphological alterations."
+    }
+  ],
+  "reasoning": "The 19 features were grouped by their clinical meaning: (1) obstruction-related terms form the Obstruction_and_Blockage concept; (2) all node size, defect, and count descriptors belong to Node_Morphology; (3) flow, uptake, and regeneration indicators are placed in Lymphatic_Flow_and_Uptake; (4) remaining structural and morphological terms are collected under Structural_Alterations. Each concept contains at least two features and every feature appears exactly once.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:04:09.761999+00:00",
+  "success": true,
+  "error": null
+}

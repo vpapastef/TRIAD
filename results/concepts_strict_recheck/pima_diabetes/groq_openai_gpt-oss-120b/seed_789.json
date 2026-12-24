@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Reproductive_and_Age",
+      "features": [
+        "n_pregnancies",
+        "age"
+      ],
+      "description": "Number of pregnancies and age, indicating reproductive and age-related risk factors."
+    },
+    {
+      "name": "Glycemic_and_Insulin",
+      "features": [
+        "glucose",
+        "insulin",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Blood glucose level, fasting insulin and pedigree function reflecting glycemic control and inherited diabetes risk."
+    },
+    {
+      "name": "Anthropometric_and_Blood_Pressure",
+      "features": [
+        "bmi",
+        "blood_pressure",
+        "skin_thickness"
+      ],
+      "description": "Body mass index, blood pressure and skin thickness measurements representing overall anthropometric health."
+    }
+  ],
+  "reasoning": "The eight Pima diabetes features naturally split into three domain groups: reproductive/age factors, glycemic/insulin risk, and anthropometric/blood-pressure measures. Each group contains at least two related variables, satisfying the partitioning rules.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T15:08:43.830443+00:00",
+  "success": true,
+  "error": null
+}

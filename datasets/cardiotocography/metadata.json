@@ -1,0 +1,32 @@
+{
+  "name": "cardiotocography",
+  "source": "UCI",
+  "description": "Cardiotocography - suspect/pathologic fetal state as anomaly",
+  "n_samples": 2126,
+  "n_features": 21,
+  "feature_names": [
+    "LB",
+    "AC",
+    "FM",
+    "UC",
+    "DL",
+    "DS",
+    "DP",
+    "ASTV",
+    "MSTV",
+    "ALTV",
+    "MLTV",
+    "Width",
+    "Min",
+    "Max",
+    "Nmax",
+    "Nzeros",
+    "Mode",
+    "Mean",
+    "Median",
+    "Variance",
+    "Tendency"
+  ],
+  "target_name": "target",
+  "anomaly_ratio": 0.2215428033866416
+}

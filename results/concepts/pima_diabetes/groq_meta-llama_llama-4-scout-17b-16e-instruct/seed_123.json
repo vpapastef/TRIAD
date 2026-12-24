@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Physical_Measurements",
+      "features": [
+        "blood_pressure",
+        "bmi",
+        "skin_thickness"
+      ],
+      "description": "Physical health measurements."
+    },
+    {
+      "name": "Glucose_and_Insulin",
+      "features": [
+        "glucose",
+        "insulin"
+      ],
+      "description": "Glucose and insulin related features."
+    },
+    {
+      "name": "Demographic_and_Genetic",
+      "features": [
+        "n_pregnancies",
+        "age",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Demographic and genetic risk factors."
+    }
+  ],
+  "reasoning": "The eight features group into physical health measurements, glucose and insulin related features, and demographic and genetic risk factors.",
+  "seed": 123,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:06:03.944698+00:00",
+  "success": true,
+  "error": null
+}

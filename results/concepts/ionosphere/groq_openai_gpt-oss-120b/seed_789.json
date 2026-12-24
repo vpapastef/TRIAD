@@ -1,0 +1,69 @@
+{
+  "dataset": "ionosphere",
+  "concepts": [
+    {
+      "name": "Radar_Pulse_Group_1_5",
+      "features": [
+        "radar_pulse_1_real",
+        "radar_pulse_1_imag",
+        "radar_pulse_2_real",
+        "radar_pulse_2_imag",
+        "radar_pulse_3_real",
+        "radar_pulse_3_imag",
+        "radar_pulse_4_real",
+        "radar_pulse_4_imag",
+        "radar_pulse_5_real",
+        "radar_pulse_5_imag"
+      ],
+      "description": "Real and imaginary components of radar pulses 1 through 5."
+    },
+    {
+      "name": "Radar_Pulse_Group_6_10",
+      "features": [
+        "radar_pulse_6_real",
+        "radar_pulse_6_imag",
+        "radar_pulse_7_real",
+        "radar_pulse_7_imag",
+        "radar_pulse_8_real",
+        "radar_pulse_8_imag",
+        "radar_pulse_9_real",
+        "radar_pulse_9_imag",
+        "radar_pulse_10_real",
+        "radar_pulse_10_imag"
+      ],
+      "description": "Real and imaginary components of radar pulses 6 through 10."
+    },
+    {
+      "name": "Radar_Pulse_Group_11_15",
+      "features": [
+        "radar_pulse_11_real",
+        "radar_pulse_11_imag",
+        "radar_pulse_12_real",
+        "radar_pulse_12_imag",
+        "radar_pulse_13_real",
+        "radar_pulse_13_imag",
+        "radar_pulse_14_real",
+        "radar_pulse_14_imag",
+        "radar_pulse_15_real",
+        "radar_pulse_15_imag"
+      ],
+      "description": "Real and imaginary components of radar pulses 11 through 15."
+    },
+    {
+      "name": "Radar_Pulse_Group_16_17",
+      "features": [
+        "radar_pulse_16_real",
+        "radar_pulse_16_imag",
+        "radar_pulse_17_real",
+        "radar_pulse_17_imag"
+      ],
+      "description": "Real and imaginary components of radar pulses 16 and 17."
+    }
+  ],
+  "reasoning": "The 34 features represent real and imaginary parts of 17 sequential radar pulses. To keep concepts semantically meaningful and within the target 3\u20116 concept range, pulses are grouped into contiguous blocks (1\u20115, 6\u201110, 11\u201115, 16\u201117). Each concept contains both the real and imaginary components of its pulses, ensuring every feature appears exactly once and each concept has at least two features.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:03:07.709122+00:00",
+  "success": true,
+  "error": null
+}

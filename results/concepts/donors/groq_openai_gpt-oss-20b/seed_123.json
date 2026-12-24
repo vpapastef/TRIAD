@@ -1,0 +1,46 @@
+{
+  "dataset": "donors",
+  "concepts": [
+    {
+      "name": "Teacher_Referral_Metrics",
+      "features": [
+        "at_least_1_teacher_referred_donor",
+        "teacher_referred_count"
+      ],
+      "description": "Metrics related to donors referred by teachers."
+    },
+    {
+      "name": "Non_Teacher_Referral_Metrics",
+      "features": [
+        "three_or_more_non_teacher_referred_donors",
+        "one_non_teacher_referred_donor_giving_100_plus",
+        "non_teacher_referred_count"
+      ],
+      "description": "Metrics related to donors referred by non-teachers."
+    },
+    {
+      "name": "Donation_Quality_Metrics",
+      "features": [
+        "donation_from_thoughtful_donor",
+        "great_messages_proportion",
+        "great_chat"
+      ],
+      "description": "Indicators of donor engagement and message quality."
+    },
+    {
+      "name": "Funding_Characteristics",
+      "features": [
+        "fully_funded",
+        "at_least_1_green_donation"
+      ],
+      "description": "Overall funding status and green donation presence."
+    }
+  ],
+  "reasoning": "The ten features are grouped into four coherent concepts: teacher referral metrics, non\u2011teacher referral metrics, donation quality metrics, and funding characteristics, each containing at least two related features.",
+  "seed": 123,
+  "model": "openrouter:openai/gpt-oss-20b",
+  "generated_at": "2026-08-31T17:31:53.076830+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

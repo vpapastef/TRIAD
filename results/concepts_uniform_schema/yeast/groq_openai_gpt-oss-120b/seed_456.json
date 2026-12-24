@@ -1,0 +1,37 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Mitochondrial_Energy",
+      "features": [
+        "mcg",
+        "mit",
+        "pox"
+      ],
+      "description": "Features related to energy\u2011producing organelles such as mitochondria and peroxisomes."
+    },
+    {
+      "name": "Secretory_Vacuolar",
+      "features": [
+        "gvh",
+        "vac",
+        "erl"
+      ],
+      "description": "Features describing components of the secretory pathway and vacuolar system."
+    },
+    {
+      "name": "Nuclear_Cytosolic",
+      "features": [
+        "nuc",
+        "alm"
+      ],
+      "description": "Features indicating nuclear localization and general cytosolic functions."
+    }
+  ],
+  "reasoning": "The eight yeast features represent binary indicators of protein localization. They naturally cluster into three broader biological groups: energy\u2011related organelles (mcg, mit, pox), secretory/vacuolar compartments (gvh, vac, erl), and nuclear/cytosolic presence (nuc, alm). Each concept contains at least two features and together they cover all features exactly once.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:06:57.788465+00:00",
+  "success": true,
+  "error": null
+}

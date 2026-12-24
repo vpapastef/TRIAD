@@ -1,0 +1,83 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Metadata",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state"
+      ],
+      "description": "Basic identifiers of the network flow such as duration, protocol, service type, and connection state."
+    },
+    {
+      "name": "Traffic_Statistics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "stcpb",
+        "dtcpb"
+      ],
+      "description": "Counts and volumes of packets/bytes, transfer rates, load and loss metrics, including TCP byte counts."
+    },
+    {
+      "name": "Timing_TTL_Flags",
+      "features": [
+        "sttl",
+        "dttl",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat"
+      ],
+      "description": "Timing related attributes, TTL values, inter\u2011packet intervals, window sizes and TCP handshake timing flags."
+    },
+    {
+      "name": "Content_Payload",
+      "features": [
+        "smean",
+        "dmean",
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "Statistical measures of payload content and depth of HTTP transaction, including response body length."
+    },
+    {
+      "name": "Host_Counters_and_Flags",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_sm_ips_ports"
+      ],
+      "description": "Host\u2011level counters, connection\u2011to\u2011host statistics and protocol\u2011specific flags such as FTP login and suspicious IP/port usage."
+    }
+  ],
+  "reasoning": "The 42 features naturally split into five semantic groups: (1) core connection identifiers, (2) volume and rate metrics, (3) timing/TTL and TCP flag information, (4) payload/content characteristics, and (5) host\u2011level counters and protocol\u2011specific flags. Each group contains at least two features and together they cover the entire feature set without overlap.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-09-01T09:05:20.348998+00:00",
+  "success": true,
+  "error": null
+}

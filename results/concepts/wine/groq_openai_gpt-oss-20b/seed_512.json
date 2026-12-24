@@ -1,0 +1,54 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Mineral_Content",
+      "features": [
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium"
+      ],
+      "description": "Measures of mineral composition in wine, including ash content, ash alkalinity, and magnesium concentration."
+    },
+    {
+      "name": "Phenolic_Compounds",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Quantification of phenolic compounds, covering total phenols, flavanoids, non-flavanoid phenols, and proanthocyanins."
+    },
+    {
+      "name": "Color_and_Hue",
+      "features": [
+        "Color_intensity",
+        "Hue"
+      ],
+      "description": "Color characteristics of wine, represented by color intensity and hue."
+    },
+    {
+      "name": "Alcohol_and_Malic_Acid",
+      "features": [
+        "Alcohol",
+        "Malicacid"
+      ],
+      "description": "Primary chemical constituents: alcohol content and malic acid concentration, reflecting fermentation and acidity."
+    },
+    {
+      "name": "Proline_and_Spectral",
+      "features": [
+        "Proline",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Amino acid concentration (proline) and spectral measurement at 280-315 nm of diluted wines, used for quality assessment."
+    }
+  ],
+  "reasoning": "The 13 wine features are grouped into five coherent concepts based on their chemical and physical meaning, each containing at least two features and covering mineral content, phenolic compounds, color characteristics, primary chemical constituents, and amino acid plus spectral data.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T14:42:10.968262+00:00",
+  "success": true,
+  "error": null
+}

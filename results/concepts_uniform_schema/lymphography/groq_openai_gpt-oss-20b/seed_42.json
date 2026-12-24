@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Vessel_Integrity",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "dislocation of",
+        "special forms",
+        "changes in lym",
+        "regeneration of"
+      ],
+      "description": "Integrity and structural status of lymphatic vessels."
+    },
+    {
+      "name": "Contrast_Dynamics",
+      "features": [
+        "extravasates",
+        "early uptake in"
+      ],
+      "description": "Dynamics of contrast agent within lymphatic system."
+    },
+    {
+      "name": "Lymph_Node_Quantification",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "no. of nodes in",
+        "exclusion of no"
+      ],
+      "description": "Quantitative measures of lymph node size and count."
+    },
+    {
+      "name": "Lymph_Node_Qualitative_Changes",
+      "features": [
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru"
+      ],
+      "description": "Qualitative changes observed in lymph nodes and surrounding structures."
+    }
+  ],
+  "reasoning": "The 19 features are grouped into four coherent concepts: vessel integrity, contrast dynamics, node quantification, and node qualitative changes, each containing at least two features and covering distinct physical aspects of lymphography.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:37:43.374172+00:00",
+  "success": true,
+  "error": null
+}

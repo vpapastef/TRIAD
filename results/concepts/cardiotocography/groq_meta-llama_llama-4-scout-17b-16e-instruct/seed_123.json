@@ -1,0 +1,50 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Time_Domain_Features",
+      "features": [
+        "LB",
+        "AC",
+        "FM",
+        "UC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Time-domain features of the cardiotocography signal."
+    },
+    {
+      "name": "Frequency_Domain_Features",
+      "features": [
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Frequency-domain features of the cardiotocography signal."
+    },
+    {
+      "name": "Signal_Statistics",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Statistical properties of the cardiotocography signal."
+    }
+  ],
+  "reasoning": "The features can be grouped into three coherent concepts: time-domain features, frequency-domain features, and general signal statistics. This grouping aligns with common practices in signal processing and allows for clear interpretation of anomaly-detection alerts.",
+  "seed": 123,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:58:02.965352+00:00",
+  "success": true,
+  "error": null
+}

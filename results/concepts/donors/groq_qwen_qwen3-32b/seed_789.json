@@ -1,0 +1,46 @@
+{
+  "dataset": "donors",
+  "concepts": [
+    {
+      "name": "Teacher_Referral_Metrics",
+      "features": [
+        "at_least_1_teacher_referred_donor",
+        "teacher_referred_count"
+      ],
+      "description": "Indicators of teacher-referred donor presence and count."
+    },
+    {
+      "name": "Non_Teacher_Referral_Metrics",
+      "features": [
+        "three_or_more_non_teacher_referred_donors",
+        "one_non_teacher_referred_donor_giving_100_plus",
+        "non_teacher_referred_count"
+      ],
+      "description": "Metrics quantifying non-teacher referrals and their donation thresholds."
+    },
+    {
+      "name": "Donor_Engagement_Quality",
+      "features": [
+        "great_chat",
+        "donation_from_thoughtful_donor",
+        "great_messages_proportion"
+      ],
+      "description": "Assessments of donor interaction quality and message engagement."
+    },
+    {
+      "name": "Funding_and_Green_Donations",
+      "features": [
+        "fully_funded",
+        "at_least_1_green_donation"
+      ],
+      "description": "Indicators of project funding status and green donation presence."
+    }
+  ],
+  "reasoning": "Features are grouped by referral source (teacher/non-teacher), engagement quality, and funding status. Teacher and non-teacher referrals are separated into distinct metrics due to their different implications. Engagement quality combines interaction and message metrics, while funding status and green donations form a minimal but coherent pair.",
+  "seed": 789,
+  "model": "openrouter:qwen/qwen3-32b",
+  "generated_at": "2026-08-31T17:34:13.982029+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

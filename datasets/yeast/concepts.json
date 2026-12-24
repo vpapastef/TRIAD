@@ -1,0 +1,36 @@
+{
+  "concepts": [
+    {
+      "name": "Nuclear_Localization",
+      "features": [
+        "nuc"
+      ],
+      "description": "Features indicating the predicted or observed localization of a protein within the cell nucleus, a key compartment for genetic material and regulation."
+    },
+    {
+      "name": "Mitochondrial_Localization",
+      "features": [
+        "mit",
+        "alm"
+      ],
+      "description": "Features indicating the predicted or observed localization of a protein within the mitochondria, the primary sites of energy production in the cell."
+    },
+    {
+      "name": "Endomembrane_System_Localization",
+      "features": [
+        "erl",
+        "pox",
+        "vac"
+      ],
+      "description": "Features indicating the predicted or observed localization of a protein within components of the endomembrane system and related organelles, including the Endoplasmic Reticulum (ER), peroxisomes, and vacuoles, which are involved in protein synthesis, modification, and degradation."
+    },
+    {
+      "name": "General_Cytoplasmic_Indicators",
+      "features": [
+        "mcg",
+        "gvh"
+      ],
+      "description": "Features representing composite or general indicators of protein presence in the cytoplasm, Golgi apparatus, or other non-specific organelle regions, often derived from multiple localization signals or broader cellular context."
+    }
+  ]
+}

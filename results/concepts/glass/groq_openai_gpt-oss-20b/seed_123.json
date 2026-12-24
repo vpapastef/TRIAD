@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Refractive_Index_and_Alkali",
+      "features": [
+        "RI",
+        "Na",
+        "K"
+      ],
+      "description": "Refractive index and alkali metal concentrations."
+    },
+    {
+      "name": "Silicate_and_Calcium",
+      "features": [
+        "Si",
+        "Al",
+        "Ca"
+      ],
+      "description": "Silicate and calcium concentrations."
+    },
+    {
+      "name": "Minor_Metals",
+      "features": [
+        "Mg",
+        "Ba",
+        "Fe"
+      ],
+      "description": "Minor metal concentrations."
+    }
+  ],
+  "reasoning": "The nine glass composition features are grouped into three concepts: refractive index with alkali metals, silicate and calcium, and minor metals, each containing at least two features.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:11:53.362240+00:00",
+  "success": true,
+  "error": null
+}

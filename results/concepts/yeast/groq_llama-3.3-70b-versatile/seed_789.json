@@ -1,0 +1,31 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Cell_Membrane",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm"
+      ],
+      "description": "Measurements related to the cell membrane."
+    },
+    {
+      "name": "Cell_Organelles",
+      "features": [
+        "mit",
+        "erl",
+        "pox",
+        "vac",
+        "nuc"
+      ],
+      "description": "Measurements related to cell organelles."
+    }
+  ],
+  "reasoning": "The eight features split into cell membrane and cell organelle measurements, each with related features.",
+  "seed": 789,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-23T04:48:42.750697+00:00",
+  "success": true,
+  "error": null
+}

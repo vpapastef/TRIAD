@@ -1,0 +1,37 @@
+{
+  "dataset": "magic_gamma",
+  "seed": 42,
+  "concepts": [
+    {
+      "name": "Image_Geometry_and_Asymmetry",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fAsym",
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "These features describe the overall shape, dimensions (length and width of the fitted ellipse), and various aspects of asymmetry of the Cherenkov light image. Anomalies in this concept would indicate an unusual or distorted shower shape, which could differentiate between gamma-ray and hadron events, or point to instrumental issues."
+    },
+    {
+      "name": "Light_Concentration_and_Intensity",
+      "features": [
+        "fSize",
+        "fConc",
+        "fConc1"
+      ],
+      "description": "This concept groups features related to the total amount of Cherenkov light detected (fSize) and how concentrated that light is within the image (fConc, fConc1). Anomalies here could suggest unusual energy deposition, scattering effects, or different types of particle showers with distinct light distributions."
+    },
+    {
+      "name": "Image_Orientation_and_Position",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "These features describe the spatial location and orientation of the Cherenkov light image within the camera's field of view. 'fAlpha' is the angle of the image with respect to the telescope axis, and 'fDist' is the distance of the image centroid from the camera center. Anomalies in these features might indicate events originating from unusual directions, off-axis showers, or potential pointing errors."
+    }
+  ],
+  "reasoning": "I grouped the features into three semantic concepts based on their physical meaning in the context of Cherenkov telescope data. 'Image_Geometry_and_Asymmetry' captures the shape and form of the light image. 'Light_Concentration_and_Intensity' focuses on the brightness and how light is distributed within the image. 'Image_Orientation_and_Position' describes where the image is located and its angle. This grouping ensures each concept has at least two features, all features are assigned, and the concepts are coherent and useful for interpreting anomalies in the context of gamma-ray astronomy.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:27:49.537718+00:00"
+}

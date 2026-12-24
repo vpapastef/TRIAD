@@ -1,0 +1,62 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Patient_Demographics",
+      "features": [
+        "age",
+        "sex",
+        "pregnant"
+      ],
+      "description": "Patient demographic information."
+    },
+    {
+      "name": "Thyroid_Treatment_History",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment"
+      ],
+      "description": "History of thyroid treatments and related queries."
+    },
+    {
+      "name": "Medical_Conditions",
+      "features": [
+        "sick",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych",
+        "lithium"
+      ],
+      "description": "Various medical conditions and factors."
+    },
+    {
+      "name": "Thyroid_Function_Tests",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Thyroid function test results."
+    },
+    {
+      "name": "Symptoms_and_Queries",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Queries related to thyroid symptoms."
+    }
+  ],
+  "reasoning": "Grouped features by their semantic meaning in the context of thyroid disease diagnosis and treatment.",
+  "seed": 512,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:53:26.629165+00:00",
+  "success": true,
+  "error": null
+}

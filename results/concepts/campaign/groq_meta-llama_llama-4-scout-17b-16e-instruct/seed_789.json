@@ -1,0 +1,45 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Customer_Profile",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Demographic information about the customer."
+    },
+    {
+      "name": "Financial_Status",
+      "features": [
+        "default",
+        "balance",
+        "housing",
+        "loan"
+      ],
+      "description": "Financial situation and obligations of the customer."
+    },
+    {
+      "name": "Contact_and_Campaign",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Details about the contact and campaign, including timing and outcome."
+    }
+  ],
+  "reasoning": "The features group into customer profile, financial status, and contact and campaign details, which are coherent concepts for understanding customer interactions and financial products.",
+  "seed": 789,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:57:51.152134+00:00",
+  "success": true,
+  "error": null
+}

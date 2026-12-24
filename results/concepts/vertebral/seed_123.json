@@ -1,0 +1,27 @@
+{
+  "dataset": "vertebral",
+  "seed": 123,
+  "concepts": [
+    {
+      "name": "Pelvic_Geometry_and_Orientation",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "sacral_slope",
+        "pelvic_radius"
+      ],
+      "description": "This concept groups features that describe the shape, size, and angular orientation of the pelvis relative to the spine and lower limbs. Anomalies in these features would indicate issues with pelvic structure or positioning, which can impact overall spinal balance."
+    },
+    {
+      "name": "Spinal_Curvature_and_Stability",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "This concept includes features related to the natural curvature of the lumbar spine and the presence and severity of vertebral slippage. Anomalies in these features would point to spinal deformities, instability, or conditions like spondylolisthesis."
+    }
+  ],
+  "reasoning": "The features were grouped into two main concepts based on their anatomical and biomechanical relevance. 'Pelvic_Geometry_and_Orientation' combines all features directly describing the pelvis's shape, size, and angular relationships. 'Spinal_Curvature_and_Stability' groups features related to the lumbar spine's natural curve and any pathological displacement (spondylolisthesis). This grouping ensures that each concept has at least two features and provides a clear domain-specific understanding when anomalies are detected within these groups.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:54:11.386973+00:00"
+}

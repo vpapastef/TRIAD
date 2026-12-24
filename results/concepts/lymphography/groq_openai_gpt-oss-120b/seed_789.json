@@ -1,0 +1,48 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Flow",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates",
+        "regeneration of",
+        "early uptake in"
+      ],
+      "description": "Features describing lymphatic vessel status, flow pathways, and related functional observations."
+    },
+    {
+      "name": "Node_Size_and_Count",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "no. of nodes in"
+      ],
+      "description": "Features quantifying node size variations and count within the examined region."
+    },
+    {
+      "name": "Node_Abnormalities",
+      "features": [
+        "changes in lym",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "special forms",
+        "dislocation of",
+        "exclusion of no"
+      ],
+      "description": "Features indicating structural or pathological abnormalities of lymph nodes and related tissues."
+    }
+  ],
+  "reasoning": "The 19 features naturally separate into three semantic groups: (1) Lymphatic_Flow captures vessel\u2011related observations such as blockages, bypasses, extravasation and functional uptake; (2) Node_Size_and_Count groups metrics that describe node size changes and the number of nodes observed; (3) Node_Abnormalities aggregates descriptors of morphological or pathological alterations in nodes and surrounding lymphatic tissue. Each concept contains at least two features and together they cover all features without overlap.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:04:30.308966+00:00",
+  "success": true,
+  "error": null
+}

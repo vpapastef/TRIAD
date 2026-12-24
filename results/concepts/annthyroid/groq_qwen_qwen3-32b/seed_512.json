@@ -1,0 +1,68 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "description": "Basic demographic information about the patient."
+    },
+    {
+      "name": "Thyroid_Medications",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "lithium"
+      ],
+      "description": "Current or historical use of thyroid-related medications."
+    },
+    {
+      "name": "Patient_Conditions",
+      "features": [
+        "sick",
+        "pregnant",
+        "thyroid_surgery",
+        "I131_treatment",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Patient's current health status, treatments, or comorbidities."
+    },
+    {
+      "name": "Thyroid_Function_Tests",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Quantitative measurements of thyroid hormone levels and related indices."
+    },
+    {
+      "name": "Physical_Findings",
+      "features": [
+        "goitre",
+        "tumor"
+      ],
+      "description": "Observable physical abnormalities related to thyroid health."
+    },
+    {
+      "name": "Thyroid_Status_Queries",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Historical queries or diagnoses of thyroid dysfunction."
+    }
+  ],
+  "reasoning": "Features were grouped by clinical relevance: demographics, medications, patient conditions, hormone tests, physical signs, and historical queries. Each concept captures a distinct aspect of thyroid health and patient context.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T19:53:34.572077+00:00",
+  "success": true,
+  "error": null
+}

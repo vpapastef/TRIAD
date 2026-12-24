@@ -1,0 +1,45 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Personal characteristics of the individual."
+    },
+    {
+      "name": "Financial_Status",
+      "features": [
+        "default",
+        "balance",
+        "housing",
+        "loan"
+      ],
+      "description": "Financial situation and obligations of the individual."
+    },
+    {
+      "name": "Contact_and_Outcome",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Details of the campaign contact and its outcome."
+    }
+  ],
+  "reasoning": "The features are grouped into demographics, financial status, and contact/outcome categories, each representing a distinct aspect of the campaign dataset.",
+  "seed": 42,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-21T16:26:26.870890+00:00",
+  "success": true,
+  "error": null
+}

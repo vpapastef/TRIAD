@@ -1,0 +1,39 @@
+{
+  "dataset": "donors",
+  "concepts": [
+    {
+      "name": "Donor_Source_and_Volume",
+      "features": [
+        "at_least_1_teacher_referred_donor",
+        "three_or_more_non_teacher_referred_donors",
+        "teacher_referred_count",
+        "non_teacher_referred_count"
+      ],
+      "description": "Metrics related to how donors were referred (by teachers or not) and the volume of such donors."
+    },
+    {
+      "name": "Specific_Donation_Attributes",
+      "features": [
+        "at_least_1_green_donation",
+        "one_non_teacher_referred_donor_giving_100_plus",
+        "donation_from_thoughtful_donor"
+      ],
+      "description": "Indicators of specific types or characteristics of donations, such as 'green' donations, large donations from non-referred donors, or donations from 'thoughtful' donors."
+    },
+    {
+      "name": "Project_Status_and_Communication",
+      "features": [
+        "fully_funded",
+        "great_chat",
+        "great_messages_proportion"
+      ],
+      "description": "Features describing the overall funding status of a project and the quality of communication or engagement."
+    }
+  ],
+  "reasoning": "The features were grouped into three concepts based on their semantic meaning: one for donor referral methods and counts, another for specific attributes or types of donations, and a third for overall project funding status and communication quality. Each group contains at least two features, and all features are used exactly once.",
+  "seed": 123,
+  "model": "gemini:gemini-2.5-flash",
+  "generated_at": "2026-09-01T09:28:45.941975+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Demographic_and_Family_History",
+      "features": [
+        "age",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Patient age and family history of diabetes."
+    },
+    {
+      "name": "Reproductive_and_Body_Composition",
+      "features": [
+        "n_pregnancies",
+        "bmi"
+      ],
+      "description": "Reproductive history and body mass index."
+    },
+    {
+      "name": "Metabolic_and_Cardiovascular",
+      "features": [
+        "glucose",
+        "insulin",
+        "blood_pressure",
+        "skin_thickness"
+      ],
+      "description": "Key metabolic measurements and cardiovascular indicators."
+    }
+  ],
+  "reasoning": "All eight features are partitioned into three coherent concepts, each containing at least two features and covering demographic/family history, reproductive/body composition, and metabolic/cardiovascular indicators.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T17:04:57.868982+00:00",
+  "success": true,
+  "error": null
+}

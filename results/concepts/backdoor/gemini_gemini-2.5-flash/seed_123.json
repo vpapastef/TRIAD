@@ -1,0 +1,77 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Flow_Metadata",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "sttl",
+        "dttl"
+      ],
+      "description": "Fundamental descriptive attributes of the network flow, including duration, protocol, service, connection state, and Time-To-Live values for source and destination."
+    },
+    {
+      "name": "Traffic_Statistics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "Quantitative metrics describing the volume, rate, loss, inter-packet timing, jitter, TCP window sizes, TCP sequence numbers, round-trip times, and mean packet sizes for the network flow."
+    },
+    {
+      "name": "Application_Layer_Details",
+      "features": [
+        "trans_depth",
+        "response_body_len",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd"
+      ],
+      "description": "Features related to the application-level interaction within the flow, such as transaction depth, response body length, and specific commands or methods used in FTP or HTTP."
+    },
+    {
+      "name": "Connection_Context_Aggregates",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_sm_ips_ports"
+      ],
+      "description": "Aggregated statistics and connection tracking features, often calculated over a time window (e.g., last ten minutes - LTM) or based on source/destination IP/port combinations, providing context about related connections."
+    }
+  ],
+  "reasoning": "The 42 features were grouped into four semantically distinct concepts. 'Flow_Metadata' captures basic identifying and state information. 'Traffic_Statistics' encompasses all quantitative measures of data transfer, performance, and timing. 'Application_Layer_Details' groups features specific to the application protocol being used. Finally, 'Connection_Context_Aggregates' consolidates features derived from connection tracking and aggregated statistics over time or related entities, which provide broader context beyond a single flow's immediate attributes. This partition ensures all features are used exactly once, each concept has multiple features, and the number of concepts is appropriate for the total feature count.",
+  "seed": 123,
+  "model": "gemini:gemini-2.5-flash",
+  "generated_at": "2026-09-01T09:27:38.084574+00:00",
+  "success": true,
+  "error": null
+}

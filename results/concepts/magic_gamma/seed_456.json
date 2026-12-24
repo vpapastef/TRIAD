@@ -1,0 +1,43 @@
+{
+  "dataset": "magic_gamma",
+  "seed": 456,
+  "concepts": [
+    {
+      "name": "Image_Dimensions_and_Magnitude",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize"
+      ],
+      "description": "These features describe the overall physical extent (length, width) and total signal magnitude (size) of the gamma-ray shower image. Anomalies in this concept would indicate an unusually large, small, wide, or narrow shower."
+    },
+    {
+      "name": "Signal_Concentration",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "These features quantify how concentrated the signal is within the shower image, indicating whether the energy is spread out or focused in a small region. Anomalies here would suggest an unusual distribution of signal intensity."
+    },
+    {
+      "name": "Image_Asymmetry_and_Skewness",
+      "features": [
+        "fAsym",
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "These features measure the degree of asymmetry and skewness in the shower image along its major and minor axes. Anomalies in this concept would point to an unusually lopsided or irregularly shaped shower."
+    },
+    {
+      "name": "Image_Orientation_and_Position",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "These features describe the angular orientation of the shower image's major axis and its distance from the camera center. Anomalies here would indicate an unusual angle or position of the shower in the detector field."
+    }
+  ],
+  "reasoning": "The features were grouped based on their domain meaning related to characteristics of gamma-ray shower images. 'fLength', 'fWidth', and 'fSize' describe the physical dimensions and overall signal strength. 'fConc' and 'fConc1' relate to how concentrated the signal is within the image. 'fAsym', 'fM3Long', and 'fM3Trans' capture the non-symmetrical aspects and skewness of the image. Finally, 'fAlpha' and 'fDist' describe the image's orientation and its position relative to the camera center. This grouping ensures each concept represents a coherent aspect of the shower image, useful for identifying specific types of anomalies.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:29:05.303434+00:00"
+}

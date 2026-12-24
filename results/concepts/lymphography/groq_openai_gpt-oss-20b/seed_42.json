@@ -1,0 +1,48 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Vessel_Integrity",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates",
+        "regeneration of",
+        "early uptake in"
+      ],
+      "description": "Measures of lymphatic vessel structure and flow."
+    },
+    {
+      "name": "Node_Size_Changes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "no. of nodes in"
+      ],
+      "description": "Quantitative changes in node size and count."
+    },
+    {
+      "name": "Node_Qualitative_Changes",
+      "features": [
+        "changes in lym",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "special forms",
+        "dislocation of",
+        "exclusion of no"
+      ],
+      "description": "Qualitative alterations in node morphology and pathology."
+    }
+  ],
+  "reasoning": "The 19 features are grouped into three coherent concepts: vessel integrity, node size changes, and node qualitative changes, each containing at least two features.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:51:56.663796+00:00",
+  "success": true,
+  "error": null
+}

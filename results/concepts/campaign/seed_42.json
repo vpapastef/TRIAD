@@ -1,0 +1,49 @@
+{
+  "dataset": "campaign",
+  "seed": 42,
+  "concepts": [
+    {
+      "name": "Client Demographics and Socio-economic Profile",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "These features describe the personal background and socio-economic status of the client, including their age, occupation, marital status, and educational attainment. Anomalies in this concept might indicate unusual client profiles or target segments."
+    },
+    {
+      "name": "Client Financial Status and Credit History",
+      "features": [
+        "default",
+        "balance",
+        "housing",
+        "loan"
+      ],
+      "description": "These features provide insight into the client's financial health and credit obligations, such as their bank balance, whether they have defaulted on credit, and if they possess housing or personal loans. Anomalies here could point to financial distress, unusual wealth, or credit risk."
+    },
+    {
+      "name": "Current Campaign Interaction Details",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration",
+        "campaign"
+      ],
+      "description": "These features capture the specifics of the current marketing campaign interaction with the client, including the communication type, date, duration of the call, and the number of contacts made during this campaign. Anomalies might highlight unusual engagement patterns, campaign execution issues, or client responsiveness."
+    },
+    {
+      "name": "Previous Campaign Engagement History",
+      "features": [
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "These features summarize the client's history with previous marketing campaigns, including the time since their last contact from a previous campaign, the total number of previous contacts, and the outcome of those past interactions. Anomalies could indicate unusual past engagement, responsiveness, or a change in client behavior over time."
+    }
+  ],
+  "reasoning": "I grouped the features into four semantic concepts based on their domain meaning in the context of a banking marketing campaign. 'Client Demographics and Socio-economic Profile' captures personal background. 'Client Financial Status and Credit History' focuses on financial health and obligations. 'Current Campaign Interaction Details' groups features related to the ongoing campaign's direct engagement. 'Previous Campaign Engagement History' consolidates information about past campaign interactions. Each concept has at least two features, and all features are assigned. This grouping helps in understanding anomalies by pinpointing specific aspects of the client or campaign that are unusual.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:12:19.100192+00:00"
+}

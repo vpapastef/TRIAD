@@ -1,0 +1,68 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Spatial_Extents",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum"
+      ],
+      "description": "Minimum and maximum coordinates defining the bounding box of the observed area."
+    },
+    {
+      "name": "Geometric_Metrics",
+      "features": [
+        "Pixels_Areas",
+        "X_Perimeter",
+        "Y_Perimeter",
+        "LogOfAreas",
+        "SigmoidOfAreas"
+      ],
+      "description": "Measurements related to shape size and perimeter, including raw area, per\u2011axis perimeters and transformed area indices."
+    },
+    {
+      "name": "Luminosity_Statistics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Aggregate and extreme luminosity values together with a derived luminosity index."
+    },
+    {
+      "name": "Material_Properties",
+      "features": [
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness",
+        "Length_of_Conveyer"
+      ],
+      "description": "Attributes describing the steel type, plate thickness and conveyor length relevant to the manufacturing process."
+    },
+    {
+      "name": "Defect_Indices",
+      "features": [
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "Orientation_Index"
+      ],
+      "description": "Derived indices that capture edge, emptiness, shape regularity, positional and orientation characteristics of potential defects."
+    }
+  ],
+  "reasoning": "The 27 features naturally split into five coherent groups: spatial extents (coordinate bounds), geometric metrics (area and perimeter related values), luminosity statistics (brightness measures), material properties (steel type and dimensions), and defect indices (various engineered indices for edge, shape, and orientation). Each group contains at least two features and together they cover all features without overlap, satisfying the required concept count for a dataset of this size.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:01:25.869653+00:00",
+  "success": true,
+  "error": null
+}

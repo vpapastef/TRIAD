@@ -1,0 +1,54 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographic_Attributes",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country"
+      ],
+      "description": "Basic demographic attributes including age, sex, race, and country of origin."
+    },
+    {
+      "name": "Marital_Relationship",
+      "features": [
+        "marital_status",
+        "relationship"
+      ],
+      "description": "Marital and family relationship status."
+    },
+    {
+      "name": "Employment_Status",
+      "features": [
+        "workclass",
+        "occupation",
+        "hours_per_week"
+      ],
+      "description": "Employment classification, occupation, and weekly work hours."
+    },
+    {
+      "name": "Education_Background",
+      "features": [
+        "education",
+        "education_num"
+      ],
+      "description": "Educational attainment and corresponding numerical measure."
+    },
+    {
+      "name": "Financial_Metrics",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Capital gains and losses reported."
+    }
+  ],
+  "reasoning": "Grouped features by semantic domains: demographic attributes (age, sex, race, native_country), marital/relationship status (marital_status, relationship), employment-related data (workclass, occupation, hours_per_week), education metrics (education, education_num), and financial indicators (capital_gain, capital_loss). All features are included in exactly one concept with \u22652 members.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:04:39.807612+00:00",
+  "success": true,
+  "error": null
+}

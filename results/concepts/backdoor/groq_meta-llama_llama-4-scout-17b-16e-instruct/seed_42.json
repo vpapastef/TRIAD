@@ -1,0 +1,78 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Network_Traffic_Characteristics",
+      "features": [
+        "dur",
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "Metrics describing the traffic flow."
+    },
+    {
+      "name": "Connection_State_and_Properties",
+      "features": [
+        "proto",
+        "service",
+        "state",
+        "sttl",
+        "dttl",
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "Properties and state of the network connection."
+    },
+    {
+      "name": "Packet_and_Session_Counts",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst"
+      ],
+      "description": "Counts and aggregations of packets and sessions."
+    },
+    {
+      "name": "Application_Protocol_and_Login",
+      "features": [
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Features related to application protocols and login sessions."
+    }
+  ],
+  "reasoning": "The features grouped into four concepts based on their physical or domain meaning: network traffic characteristics, connection state and properties, packet and session counts, and application protocol and login information.",
+  "seed": 42,
+  "model": "openrouter:meta-llama/llama-4-scout",
+  "generated_at": "2026-08-31T17:29:00.005571+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

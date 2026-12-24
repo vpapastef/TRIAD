@@ -1,0 +1,28 @@
+{
+  "dataset": "wilt",
+  "concepts": [
+    {
+      "name": "Spectral_Means",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Mean reflectance values across different spectral bands."
+    },
+    {
+      "name": "Image_Texture_and_Variation",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Texture and variability measures from panchromatic band."
+    }
+  ],
+  "reasoning": "The features group into spectral mean values, which likely relate to color or reflectance characteristics, and texture/variation measures, which could indicate image properties like homogeneity or contrast. This grouping seems to align well with typical remote sensing data analysis concepts.",
+  "seed": 456,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:11:15.138413+00:00",
+  "success": true,
+  "error": null
+}

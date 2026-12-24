@@ -1,0 +1,56 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "FHR_Baseline_and_Events",
+      "features": [
+        "LB",
+        "AC",
+        "FM",
+        "UC",
+        "DL"
+      ],
+      "description": "Baseline fetal heart rate and key event counts such as accelerations, decelerations, movements, and uterine contractions."
+    },
+    {
+      "name": "Variability_Measures",
+      "features": [
+        "DS",
+        "DP",
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Measures of short\u2011term and long\u2011term variability and related acceleration/deceleration variability metrics."
+    },
+    {
+      "name": "Amplitude_Statistics",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros"
+      ],
+      "description": "Statistical descriptors of signal amplitude including width, extrema, peak counts and zero crossings."
+    },
+    {
+      "name": "Distribution_Descriptors",
+      "features": [
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Summary statistics describing the distribution shape of the fetal heart rate signal."
+    }
+  ],
+  "reasoning": "The 21 features were grouped into four coherent concepts: baseline and event counts, variability metrics, amplitude\u2011related statistics, and overall distribution descriptors. Each concept contains at least two features and together they cover all features without overlap.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T19:58:57.071898+00:00",
+  "success": true,
+  "error": null
+}

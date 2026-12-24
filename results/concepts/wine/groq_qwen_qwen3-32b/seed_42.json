@@ -1,0 +1,48 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Mineral_Content",
+      "features": [
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium"
+      ],
+      "description": "Inorganic mineral composition of the wine."
+    },
+    {
+      "name": "Phenolic_Compounds",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Phenolic substances contributing to wine's color, taste, and preservation."
+    },
+    {
+      "name": "Color_Characteristics",
+      "features": [
+        "Color_intensity",
+        "Hue",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Visual color properties measured through intensity, hue, and absorbance ratios."
+    },
+    {
+      "name": "Organic_Acids_and_Amino_Acids",
+      "features": [
+        "Alcohol",
+        "Malicacid",
+        "Proline"
+      ],
+      "description": "Organic compounds including alcohols, acids, and amino acids affecting wine chemistry."
+    }
+  ],
+  "reasoning": "Grouped by domain-relevant categories: mineral content (inorganic residues), phenolic compounds (plant-derived antioxidants), color metrics (visual properties), and organic acids/amino acids (chemical composition). All features are assigned to coherent subsystems with at least two members.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:29:07.164064+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,69 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Steel_Properties",
+      "features": [
+        "Length_of_Conveyer",
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Object_Indexing",
+      "features": [
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "Orientation_Index"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Object_Luminosity",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Area_and_Log",
+      "features": [
+        "Pixels_Areas",
+        "LogOfAreas",
+        "SigmoidOfAreas"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Geometry",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum",
+        "X_Perimeter",
+        "Y_Perimeter"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    }
+  ],
+  "reasoning": "Hierarchical average-linkage clustering on the feature co-occurrence matrix aggregated from 25 partitions (5 LLMs x up to 5 seeds). Target K = 5 (median across input partitions).",
+  "seed": 0,
+  "model": "consensus:hierarchical-avg-linkage",
+  "generated_at": "",
+  "success": true,
+  "n_input_partitions": 25,
+  "target_k": 5
+}

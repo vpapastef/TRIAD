@@ -1,0 +1,77 @@
+{
+  "config": {
+    "datasets": 25,
+    "explainers": [
+      "TreeSHAP",
+      "KernelSHAP",
+      "Permutation",
+      "LIME"
+    ],
+    "top_k": 10,
+    "det_seed": 42,
+    "expl_seeds": [
+      42,
+      123,
+      456
+    ],
+    "frozen_partition": "released datasets/<name>/concepts.json",
+    "partition_axis_seed": 42,
+    "n_instances_total": 250
+  },
+  "attribution_axis": {
+    "pooled_top1_flip_rate": 0.34,
+    "frac_datasets_with_a_flip": 0.84,
+    "mean_cross_explainer_jaccard": 0.8213333333333334,
+    "pairwise_disagree_rate_jaccard_lt_0p5": 0.17866666666666667,
+    "seed_floor_selfflip_rate": 0.06666666666666667
+  },
+  "partition_axis": {
+    "pairwise_disagree_rate_jaccard_lt_0p5": 0.3515418502202643,
+    "mean_pairwise_jaccard": 0.5929661849984976,
+    "paper_reference": "~19pp top-concept churn above a 21% within-model seed floor"
+  },
+  "two_factor_decomposition": {
+    "attribution_axis_disagree": 0.192296918767507,
+    "partition_axis_disagree": 0.36541850220264316,
+    "share_attribution": 0.34479397832142616,
+    "share_partition": 0.6552060216785739,
+    "icc_mirror": {
+      "axis": {
+        "var_between": 0.014746726495090337,
+        "var_within": 0.19820679123343465,
+        "var_explained_pct": 6.924856960517362
+      },
+      "dataset": {
+        "var_between": 0.02771499459160333,
+        "var_within": 0.17897257383966245,
+        "var_explained_pct": 13.409125087665824
+      }
+    }
+  },
+  "leave_one_explainer_out": {
+    "TreeSHAP": {
+      "pair_disagree_rate": 0.228,
+      "pair_top1_flip": 0.228
+    },
+    "KernelSHAP": {
+      "pair_disagree_rate": 0.216,
+      "pair_top1_flip": 0.216
+    },
+    "Permutation": {
+      "pair_disagree_rate": 0.204,
+      "pair_top1_flip": 0.204
+    },
+    "LIME": {
+      "pair_disagree_rate": 0.06666666666666667,
+      "pair_top1_flip": 0.06666666666666667
+    }
+  },
+  "go_no_go": {
+    "crit_i_nonneg_churn": true,
+    "crit_ii_clean_decomp": true,
+    "crit_iii_not_restatement": true,
+    "survives_worst_drop": true,
+    "kernelshap_not_degenerate": true,
+    "DECISION": "GO"
+  }
+}

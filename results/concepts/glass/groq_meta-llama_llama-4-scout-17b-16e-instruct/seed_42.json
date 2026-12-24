@@ -1,0 +1,26 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Refractive_Index_and_Metal_Oxide_Components",
+      "features": [
+        "RI",
+        "Na",
+        "Mg",
+        "Al",
+        "Si",
+        "K",
+        "Ca",
+        "Ba",
+        "Fe"
+      ],
+      "description": "All chemical components of the glass."
+    }
+  ],
+  "reasoning": "There are 9 features which are all chemical components of glass, so they form a single concept.",
+  "seed": 42,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:00:22.232886+00:00",
+  "success": true,
+  "error": null
+}

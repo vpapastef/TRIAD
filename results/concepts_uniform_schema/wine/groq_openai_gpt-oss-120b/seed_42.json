@@ -1,0 +1,48 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Basic_Chemistry",
+      "features": [
+        "Malicacid",
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium"
+      ],
+      "description": "Fundamental chemical constituents of the wine such as acidity, ash content, ash alkalinity, and magnesium concentration."
+    },
+    {
+      "name": "Phenolic_Compounds",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Measures of phenolic substances that affect taste, mouthfeel, and antioxidant properties."
+    },
+    {
+      "name": "Color_Metrics",
+      "features": [
+        "Color_intensity",
+        "Hue",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Indicators of wine color intensity, hue, and absorbance related to pigment concentration."
+    },
+    {
+      "name": "Alcohol_and_Proline",
+      "features": [
+        "Alcohol",
+        "Proline"
+      ],
+      "description": "Alcohol content and proline amino acid level, both influencing fermentation characteristics."
+    }
+  ],
+  "reasoning": "The 13 wine features naturally separate into four coherent groups: basic chemical composition, phenolic compounds, color-related measurements, and a combined group for alcohol and the amino\u2011acid proline. Each concept contains at least two features and together they cover all features without overlap.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:06:29.070829+00:00",
+  "success": true,
+  "error": null
+}

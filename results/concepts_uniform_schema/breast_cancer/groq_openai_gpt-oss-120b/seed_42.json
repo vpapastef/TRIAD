@@ -1,0 +1,59 @@
+{
+  "dataset": "breast_cancer",
+  "concepts": [
+    {
+      "name": "Mean_Measurements",
+      "features": [
+        "mean radius",
+        "mean texture",
+        "mean perimeter",
+        "mean area",
+        "mean smoothness",
+        "mean compactness",
+        "mean concavity",
+        "mean concave points",
+        "mean symmetry",
+        "mean fractal dimension"
+      ],
+      "description": "Average values of tumor shape, texture and fractal characteristics across the image."
+    },
+    {
+      "name": "Measurement_Errors",
+      "features": [
+        "radius error",
+        "texture error",
+        "perimeter error",
+        "area error",
+        "smoothness error",
+        "compactness error",
+        "concavity error",
+        "concave points error",
+        "symmetry error",
+        "fractal dimension error"
+      ],
+      "description": "Estimated measurement uncertainties for each corresponding mean feature."
+    },
+    {
+      "name": "Worst_Measurements",
+      "features": [
+        "worst radius",
+        "worst texture",
+        "worst perimeter",
+        "worst area",
+        "worst smoothness",
+        "worst compactness",
+        "worst concavity",
+        "worst concave points",
+        "worst symmetry",
+        "worst fractal dimension"
+      ],
+      "description": "Maximum (worst-case) observed values of each tumor characteristic within the sample."
+    }
+  ],
+  "reasoning": "The 30 features naturally split into three semantic groups: mean values, their associated measurement errors, and worst (maximum) values. Each group contains the same set of ten physical attributes, satisfying the requirement for at least two features per concept and covering every feature exactly once.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T09:58:53.815023+00:00",
+  "success": true,
+  "error": null
+}

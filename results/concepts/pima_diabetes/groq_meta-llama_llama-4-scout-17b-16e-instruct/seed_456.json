@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Anthropometric_Data",
+      "features": [
+        "age",
+        "n_pregnancies"
+      ],
+      "description": "Patient demographic and background information."
+    },
+    {
+      "name": "Glucose_and_Metabolic_Indicators",
+      "features": [
+        "glucose",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Indicators of glucose regulation and metabolic health."
+    },
+    {
+      "name": "Physiological_and_Genetic_Risk_Factors",
+      "features": [
+        "blood_pressure",
+        "skin_thickness",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Physiological measurements and genetic risk factors for diabetes."
+    }
+  ],
+  "reasoning": "The eight features can be grouped into three coherent concepts. Anthropometric data includes age and number of pregnancies. Glucose and metabolic indicators include glucose, insulin, and BMI. Physiological and genetic risk factors include blood pressure, skin thickness, and diabetes pedigree function.",
+  "seed": 456,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:06:29.490341+00:00",
+  "success": true,
+  "error": null
+}

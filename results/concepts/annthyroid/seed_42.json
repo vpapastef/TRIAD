@@ -1,0 +1,54 @@
+{
+  "dataset": "annthyroid",
+  "seed": 42,
+  "concepts": [
+    {
+      "name": "Patient_Demographics_and_General_Health",
+      "features": [
+        "age",
+        "sex",
+        "pregnant",
+        "sick",
+        "psych"
+      ],
+      "description": "These features describe the patient's basic profile, general health status, and relevant physiological states that can influence or be related to thyroid conditions."
+    },
+    {
+      "name": "Thyroid_Medical_History_and_Treatments",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "This concept groups features related to past or current medical interventions, medications, and treatments specifically targeting thyroid function or conditions, including substances known to affect the thyroid."
+    },
+    {
+      "name": "Thyroid_Related_Symptoms_and_Conditions",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid",
+        "goitre",
+        "tumor",
+        "hypopituitary"
+      ],
+      "description": "This concept includes features representing specific signs, symptoms, or diagnosed conditions that are directly indicative of thyroid dysfunction or related endocrine system issues."
+    },
+    {
+      "name": "Thyroid_Hormone_Test_Results",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "These features are direct measurements from blood tests used to assess the function and hormone levels produced by the thyroid gland."
+    }
+  ],
+  "reasoning": "I grouped the features into four semantic concepts based on their domain meaning in the context of thyroid health. 'Patient_Demographics_and_General_Health' captures basic patient information and broader health indicators. 'Thyroid_Medical_History_and_Treatments' focuses on past and current interventions for thyroid issues. 'Thyroid_Related_Symptoms_and_Conditions' groups observable signs and diagnosed conditions. Finally, 'Thyroid_Hormone_Test_Results' consolidates all laboratory measurements of thyroid hormones. This grouping ensures each feature is assigned, each concept has multiple features, and the concepts are coherent and useful for understanding anomalies in a domain-specific context.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:09:34.364362+00:00"
+}

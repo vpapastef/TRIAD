@@ -1,0 +1,39 @@
+{
+  "dataset": "page_blocks",
+  "concepts": [
+    {
+      "name": "Geometric_Shape",
+      "features": [
+        "height",
+        "length",
+        "area",
+        "eccen"
+      ],
+      "description": "Measurements of page block dimensions and shape characteristics."
+    },
+    {
+      "name": "Pixel_Statistics",
+      "features": [
+        "p_black",
+        "blackpix",
+        "p_and",
+        "blackand"
+      ],
+      "description": "Percentages and counts of black pixel patterns and combinations."
+    },
+    {
+      "name": "Transition_Features",
+      "features": [
+        "mean_tr",
+        "wb_trans"
+      ],
+      "description": "Metrics describing pixel transition frequencies and patterns."
+    }
+  ],
+  "reasoning": "Grouped geometric measurements (height, length, area, eccentricity) as shape descriptors; pixel percentages/counts (p_black, blackpix, p_and, blackand) as statistical pixel features; and transition metrics (mean_tr, wb_trans) as texture/edge features. All features are covered with no overlaps, meeting the 3-concept target for 10 features.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:15:12.605139+00:00",
+  "success": true,
+  "error": null
+}

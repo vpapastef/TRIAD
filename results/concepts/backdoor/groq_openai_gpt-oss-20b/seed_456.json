@@ -1,0 +1,84 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Duration_and_TTL",
+      "features": [
+        "dur",
+        "sttl",
+        "dttl",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_ltm"
+      ],
+      "description": "Connection duration and TTL related features."
+    },
+    {
+      "name": "Protocol_and_Service",
+      "features": [
+        "proto",
+        "service",
+        "state",
+        "ct_srv_src",
+        "ct_srv_dst",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Protocol, service, state and related control flow features."
+    },
+    {
+      "name": "Traffic_Quantities",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sload",
+        "dload",
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "Quantitative measures of traffic volume and load."
+    },
+    {
+      "name": "Packet_Statistics",
+      "features": [
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "Packet-level statistics and TCP metrics."
+    },
+    {
+      "name": "Port_and_Address_Features",
+      "features": [
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm"
+      ],
+      "description": "Port and address related features."
+    }
+  ],
+  "reasoning": "The 42 features are grouped into five concepts that capture distinct aspects of network traffic: connection timing and TTL, protocol/service details, traffic volume, packet-level statistics, and port/address attributes. Each concept contains at least two features and reflects a coherent domain meaning.",
+  "seed": 456,
+  "model": "openrouter:openai/gpt-oss-20b",
+  "generated_at": "2026-08-31T17:29:47.498107+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

@@ -1,0 +1,35 @@
+{
+  "dataset": "yeast",
+  "seed": 789,
+  "concepts": [
+    {
+      "name": "Mitochondrial_Cytosolic_Localization",
+      "features": [
+        "mcg",
+        "alm",
+        "mit"
+      ],
+      "description": "This concept groups features related to the localization of proteins within the mitochondria and the general cytoplasm. Anomalies in these features would indicate issues with mitochondrial function, energy production, or the proper targeting of proteins to these essential cellular compartments."
+    },
+    {
+      "name": "Vacuolar_Peroxisomal_Localization",
+      "features": [
+        "gvh",
+        "pox",
+        "vac"
+      ],
+      "description": "This concept encompasses features associated with protein localization to the vacuole and peroxisome, as well as the Golgi apparatus (due to the composite 'gvh' feature). Anomalies here could point to problems with cellular degradation, storage, specific metabolic pathways, or protein processing through the Golgi."
+    },
+    {
+      "name": "ER_Nuclear_Localization",
+      "features": [
+        "erl",
+        "nuc"
+      ],
+      "description": "This concept includes features related to protein localization within the endoplasmic reticulum lumen and the nucleus. Anomalies in these features would suggest disruptions in protein synthesis, folding, modification (ER), or fundamental genetic and regulatory processes (nucleus)."
+    }
+  ],
+  "reasoning": "The features represent scores for protein localization within different cellular compartments of yeast. I grouped them into three concepts based on the functional and physical proximity of these organelles. 'Mitochondrial_Cytosolic_Localization' combines features related to energy production and general cytoplasmic protein handling. 'Vacuolar_Peroxisomal_Localization' groups features for organelles involved in degradation, storage, and specific metabolic functions, including the Golgi due to the composite 'gvh' score. 'ER_Nuclear_Localization' combines features for the endoplasmic reticulum and nucleus, which are critical for protein synthesis/folding and genetic regulation, respectively. This grouping ensures each concept has at least two features and provides meaningful insights into specific cellular dysfunctions if anomalies are detected.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-09T13:25:16.264920+00:00"
+}

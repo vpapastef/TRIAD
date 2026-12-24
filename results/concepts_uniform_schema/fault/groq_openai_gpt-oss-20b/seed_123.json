@@ -1,0 +1,62 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum"
+      ],
+      "description": "Coordinates defining the minimum and maximum extents of the object in the X and Y axes."
+    },
+    {
+      "name": "Shape_Descriptors",
+      "features": [
+        "Pixels_Areas",
+        "X_Perimeter",
+        "Y_Perimeter",
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "LogOfAreas",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "SigmoidOfAreas",
+        "Orientation_Index"
+      ],
+      "description": "Metrics that capture the geometric shape, perimeter, and various index-based shape characteristics of the object."
+    },
+    {
+      "name": "Luminosity_Statistics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Statistical measures of the object's luminosity distribution."
+    },
+    {
+      "name": "Material_and_Conveyor",
+      "features": [
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness",
+        "Length_of_Conveyer"
+      ],
+      "description": "Properties related to the material composition and conveyor system dimensions."
+    }
+  ],
+  "reasoning": "The 27 features are grouped into four coherent concepts: Bounding_Box captures spatial extents; Shape_Descriptors aggregates all shape\u2011related metrics; Luminosity_Statistics groups luminosity statistics; and Material_and_Conveyor combines material type, thickness, and conveyor length. Each concept contains at least two features and all features are uniquely assigned.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:35:13.342143+00:00",
+  "success": true,
+  "error": null
+}

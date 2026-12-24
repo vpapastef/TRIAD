@@ -1,0 +1,39 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Shape_Metrics",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize",
+        "fConc",
+        "fConc1",
+        "fAsym"
+      ],
+      "description": "Measurements describing the overall shape and concentration of the light distribution."
+    },
+    {
+      "name": "Moment_Parameters",
+      "features": [
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Third-order moment parameters capturing asymmetry along longitudinal and transverse axes."
+    },
+    {
+      "name": "Orientation_Parameters",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Parameters describing the orientation and distance of the event relative to the camera axis."
+    }
+  ],
+  "reasoning": "Grouped features by physical meaning: shape metrics, moment parameters, and orientation parameters, ensuring each concept has at least two features and all features are included.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:38:26.354245+00:00",
+  "success": true,
+  "error": null
+}

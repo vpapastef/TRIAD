@@ -1,0 +1,38 @@
+{
+  "concepts": [
+    {
+      "name": "Bounding_Box_And_Overall_Size",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high",
+        "onpix"
+      ],
+      "description": "These features describe the character's bounding box dimensions, its position within the image, and the total number of pixels that form the character, indicating its overall size and density."
+    },
+    {
+      "name": "Pixel_Distribution_And_Shape",
+      "features": [
+        "x-bar",
+        "y-bar",
+        "x2bar",
+        "y2bar",
+        "xybar",
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "These features represent various moments of the pixel distribution, describing the character's centroid, spread, skew, and overall shape characteristics derived from pixel intensity."
+    },
+    {
+      "name": "Edge_Features_And_Complexity",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "These features quantify the number and correlation of horizontal and vertical edges, providing insights into the character's outline complexity and stroke structure."
+    }
+  ]
+}

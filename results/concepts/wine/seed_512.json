@@ -1,0 +1,46 @@
+{
+  "dataset": "wine",
+  "seed": 512,
+  "concepts": [
+    {
+      "name": "Basic_Chemical_Profile",
+      "features": [
+        "Alcohol",
+        "Malicacid",
+        "Proline"
+      ],
+      "description": "Fundamental chemical components of wine, including alcohol content, a primary organic acid, and an important amino acid, influencing taste and stability."
+    },
+    {
+      "name": "Phenolic_Compounds_and_Related_Properties",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Various phenolic compounds crucial for wine's color, aroma, taste, and antioxidant properties, along with an optical density measurement reflecting their concentration."
+    },
+    {
+      "name": "Mineral_and_Ash_Characteristics",
+      "features": [
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium"
+      ],
+      "description": "Features describing the mineral content and alkalinity derived from wine ash, indicating soil composition and mineral uptake, affecting pH and mouthfeel."
+    },
+    {
+      "name": "Color_Attributes",
+      "features": [
+        "Color_intensity",
+        "Hue"
+      ],
+      "description": "Visual characteristics of the wine, specifically its color saturation and shade, indicating grape varietal, ripeness, and aging."
+    }
+  ],
+  "reasoning": "The features were grouped into four semantic concepts based on their domain meaning in wine chemistry and sensory analysis. 'Basic_Chemical_Profile' combines primary components like alcohol, a key acid, and an amino acid that define the wine's fundamental makeup. 'Phenolic_Compounds_and_Related_Properties' groups various phenolic compounds and an optical density measure directly related to their presence, which are critical for color, taste, and aroma. 'Mineral_and_Ash_Characteristics' consolidates features related to the inorganic content and alkalinity, reflecting soil and grape mineral uptake. 'Color_Attributes' focuses on the visual properties of the wine. This grouping ensures each concept has at least two features, all features are assigned, and the concepts are coherent for understanding specific aspects of wine anomalies.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-09T13:24:10.820322+00:00"
+}

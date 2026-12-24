@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Obstruction",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates"
+      ],
+      "description": "Indicators of lymphatic flow blockage or bypass and extravasation."
+    },
+    {
+      "name": "Lymph_Node_Morphology",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "dislocation of",
+        "special forms"
+      ],
+      "description": "Morphological characteristics and structural alterations of lymph nodes."
+    },
+    {
+      "name": "Functional_Uptake_and_Regeneration",
+      "features": [
+        "early uptake in",
+        "regeneration of",
+        "exclusion of no"
+      ],
+      "description": "Functional imaging signs of early tracer uptake, tissue regeneration, and node exclusion."
+    },
+    {
+      "name": "Quantitative_Metrics",
+      "features": [
+        "no. of nodes in",
+        "changes in lym"
+      ],
+      "description": "Quantitative counts and overall lymphatic changes."
+    }
+  ],
+  "reasoning": "The 19 features naturally split into four coherent groups: (1) flow\u2011related blockage and bypass signs, (2) detailed node shape and structural changes, (3) functional imaging observations of uptake and regeneration, and (4) numeric and overall change metrics. Each concept contains at least two features and together they cover the entire feature set without overlap.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:04:18.444339+00:00",
+  "success": true,
+  "error": null
+}

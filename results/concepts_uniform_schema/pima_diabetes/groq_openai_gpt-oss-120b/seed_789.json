@@ -1,0 +1,31 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Demographics_and_Risk",
+      "features": [
+        "n_pregnancies",
+        "age",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Patient demographic and genetic risk factors."
+    },
+    {
+      "name": "Clinical_Measures",
+      "features": [
+        "glucose",
+        "blood_pressure",
+        "skin_thickness",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Physiological measurements related to glucose metabolism and body composition."
+    }
+  ],
+  "reasoning": "The eight features naturally split into two groups: demographic/genetic risk information (n_pregnancies, age, diabetes_pedigree_function) and clinical/physiological measurements (glucose, blood_pressure, skin_thickness, insulin, bmi). This respects the rule of at least two features per concept and keeps related variables together.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:04:49.746872+00:00",
+  "success": true,
+  "error": null
+}

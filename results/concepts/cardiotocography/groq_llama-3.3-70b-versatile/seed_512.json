@@ -1,0 +1,50 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Fetal_Movement",
+      "features": [
+        "FM",
+        "UC",
+        "DL",
+        "DS",
+        "DP",
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Features related to fetal movement and activity."
+    },
+    {
+      "name": "Fetal_Heart_Rate",
+      "features": [
+        "LB",
+        "AC"
+      ],
+      "description": "Features related to fetal heart rate."
+    },
+    {
+      "name": "Signal_Statistics",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Features describing statistical properties of the signal."
+    }
+  ],
+  "reasoning": "The features were grouped based on their physical or domain meaning. Fetal movement features were separated from fetal heart rate features. Signal statistics features were grouped together as they describe properties of the signal.",
+  "seed": 512,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-22T01:24:44.905665+00:00",
+  "success": true,
+  "error": null
+}

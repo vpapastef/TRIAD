@@ -1,0 +1,38 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Time_and_Setpoints",
+      "features": [
+        "time_stamp",
+        "radiator_flow_cmd",
+        "freon_flow_cmd"
+      ],
+      "description": "Time stamp and flow commands for radiator and freon."
+    },
+    {
+      "name": "Radiator_Readings",
+      "features": [
+        "radiator_flow_rate",
+        "radiator_evap_temp",
+        "radiator_cond_temp"
+      ],
+      "description": "Measured flow rate and temperatures for the radiator."
+    },
+    {
+      "name": "Freon_Readings",
+      "features": [
+        "freon_flow_rate",
+        "freon_evap_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Measured flow rate and temperatures for freon."
+    }
+  ],
+  "reasoning": "The features group into a time and setpoint concept, and two groups of measured readings for radiator and freon systems.",
+  "seed": 123,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:08:01.194305+00:00",
+  "success": true,
+  "error": null
+}

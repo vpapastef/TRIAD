@@ -1,0 +1,62 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Object_Geometry",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum",
+        "X_Perimeter",
+        "Y_Perimeter",
+        "Pixels_Areas",
+        "LogOfAreas",
+        "SigmoidOfAreas"
+      ],
+      "description": "Measurements and derived metrics of the object's shape and size."
+    },
+    {
+      "name": "Object_Luminosity",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Metrics related to the luminosity of the object."
+    },
+    {
+      "name": "Object_Index_Metrics",
+      "features": [
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "Orientation_Index"
+      ],
+      "description": "Various index metrics that describe the object's properties and orientation."
+    },
+    {
+      "name": "Steel_Plate_Properties",
+      "features": [
+        "Length_of_Conveyer",
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Properties and characteristics of the steel plate."
+    }
+  ],
+  "reasoning": "The features are grouped based on their physical or domain meaning, focusing on object geometry, luminosity, index metrics, and steel plate properties. Each concept contains at least two features and aims to provide a coherent and informative grouping for anomaly detection and analysis.",
+  "seed": 512,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-21T16:28:53.585334+00:00",
+  "success": true,
+  "error": null
+}

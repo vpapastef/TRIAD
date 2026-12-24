@@ -1,0 +1,78 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Network_Packet_Characteristics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "Packet-level network characteristics."
+    },
+    {
+      "name": "Connection_State_and_Timeouts",
+      "features": [
+        "state",
+        "sttl",
+        "dttl",
+        "ct_state_ttl"
+      ],
+      "description": "Connection state and timeout features."
+    },
+    {
+      "name": "Traffic_Statistics_and_Anomalies",
+      "features": [
+        "ct_srv_src",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst"
+      ],
+      "description": "Traffic statistics and potential anomalies."
+    },
+    {
+      "name": "Application_Layer_Information",
+      "features": [
+        "proto",
+        "service",
+        "dur",
+        "trans_depth",
+        "response_body_len",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Application layer information and protocol specifics."
+    }
+  ],
+  "reasoning": "The features were grouped based on their physical or domain meaning. The concepts are: Network_Packet_Characteristics for low-level network features, Connection_State_and_Timeouts for features related to connection states and timeouts, Traffic_Statistics_and_Anomalies for features related to traffic patterns, and Application_Layer_Information for features related to application layer protocols and behaviors.",
+  "seed": 512,
+  "model": "openrouter:meta-llama/llama-4-scout",
+  "generated_at": "2026-08-31T17:29:04.654856+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

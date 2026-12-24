@@ -1,0 +1,48 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Vessel_Blockage",
+      "features": [
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "dislocation of"
+      ],
+      "description": "Indicators of blockage or obstruction in lymphatic vessels, including afferent block, central/superficial block, bypass, and dislocation."
+    },
+    {
+      "name": "Lymphatic_Vessel_Imaging",
+      "features": [
+        "lymphatics",
+        "extravasates",
+        "regeneration of",
+        "early uptake in",
+        "changes in lym",
+        "special forms"
+      ],
+      "description": "Imaging characteristics of lymphatic vessels such as contrast presence, extravasation, regeneration, early uptake, structural changes, and special forms."
+    },
+    {
+      "name": "Lymph_Node_Changes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "no. of nodes in",
+        "exclusion of no"
+      ],
+      "description": "Alterations in lymph nodes including size changes, defects, structural changes, node count, and exclusion status."
+    }
+  ],
+  "reasoning": "The 19 features were grouped into three coherent concepts: vessel blockage, vessel imaging characteristics, and node changes, each containing at least two features and covering all provided features exactly once.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:37:53.512325+00:00",
+  "success": true,
+  "error": null
+}

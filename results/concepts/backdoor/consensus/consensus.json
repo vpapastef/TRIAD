@@ -1,0 +1,84 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Application_Payload",
+      "features": [
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Connection_Metadata",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_sm_ips_ports"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Network_Packet_Characteristics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "TTL_Stats",
+      "features": [
+        "sttl",
+        "dttl"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Connection_Basic",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    }
+  ],
+  "reasoning": "Hierarchical average-linkage clustering on the feature co-occurrence matrix aggregated from 25 partitions (5 LLMs x up to 5 seeds). Target K = 5 (median across input partitions).",
+  "seed": 0,
+  "model": "consensus:hierarchical-avg-linkage",
+  "generated_at": "",
+  "success": true,
+  "n_input_partitions": 25,
+  "target_k": 5
+}

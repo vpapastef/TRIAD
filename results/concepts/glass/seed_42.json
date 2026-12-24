@@ -1,0 +1,35 @@
+{
+  "dataset": "glass",
+  "seed": 42,
+  "concepts": [
+    {
+      "name": "Primary Glass Characteristics",
+      "features": [
+        "RI",
+        "Si",
+        "Na",
+        "Ca",
+        "K"
+      ],
+      "description": "These features represent the refractive index, the primary glass-forming element (Silicon), and major alkali and alkaline earth modifiers (Sodium, Calcium, Potassium) that significantly determine the fundamental properties and type of glass. Anomalies here would indicate a fundamental deviation in the glass's core composition or optical behavior."
+    },
+    {
+      "name": "Stabilizing Elements",
+      "features": [
+        "Mg",
+        "Al"
+      ],
+      "description": "These elements, Magnesium and Aluminum, often act as stabilizers or intermediates in glass, improving durability and other properties. Anomalies in this group could point to issues with the glass's structural integrity or specific additives."
+    },
+    {
+      "name": "Minor & Specialty Additives",
+      "features": [
+        "Ba",
+        "Fe"
+      ],
+      "description": "Barium and Iron are typically present in smaller quantities, sometimes as specialty additives for specific properties (e.g., higher refractive index for Ba) or as impurities/colorants (e.g., Fe). Anomalies here might indicate unusual trace element concentrations or specific manufacturing deviations."
+    }
+  ],
+  "reasoning": "The features were grouped based on their roles and significance in glass composition and properties. 'Primary Glass Characteristics' combines the refractive index with the main glass former (Silicon) and key alkali/alkaline earth modifiers (Sodium, Calcium, Potassium) that largely define the glass type. 'Stabilizing Elements' groups Magnesium and Aluminum, which commonly serve to enhance glass stability and durability. 'Minor & Specialty Additives' includes Barium and Iron, which are often present in smaller amounts, either as specific property enhancers or as trace impurities/colorants. This grouping ensures all features are assigned, each concept has at least two features, and the concepts are semantically coherent for anomaly detection.",
+  "generated_at": "2026-02-07T20:23:25.256153+00:00"
+}

@@ -1,0 +1,5 @@
+method,mean_coherence
+equal_weight_consensus,1.495296265266113
+coherence_weighted_consensus,1.6219781759941376
+condorcet_pick,1.579052657197815
+best_single_llm_mean_coh,1.75577952185185

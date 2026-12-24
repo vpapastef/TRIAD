@@ -1,0 +1,37 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Cell_Mass_and_Volume",
+      "features": [
+        "mcg",
+        "gvh",
+        "vac"
+      ],
+      "description": "Measures of cell mass and volume."
+    },
+    {
+      "name": "Cell_Dimensions",
+      "features": [
+        "alm",
+        "mit",
+        "erl"
+      ],
+      "description": "Linear dimensions of the cell (length, diameter, radius)."
+    },
+    {
+      "name": "Cell_Shape_and_Nucleus",
+      "features": [
+        "pox",
+        "nuc"
+      ],
+      "description": "Cell shape descriptor and nucleus measurement."
+    }
+  ],
+  "reasoning": "The eight yeast features naturally group into three coherent concepts: mass/volume, linear dimensions, and shape/nucleus, each containing at least two features and covering all features exactly once.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:45:47.556664+00:00",
+  "success": true,
+  "error": null
+}

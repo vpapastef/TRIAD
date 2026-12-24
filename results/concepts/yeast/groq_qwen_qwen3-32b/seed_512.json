@@ -1,0 +1,43 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Mitochondrial_Function",
+      "features": [
+        "mcg",
+        "mit"
+      ],
+      "description": "Features related to mitochondrial activity and concentration."
+    },
+    {
+      "name": "Vacuole_and_Nucleus",
+      "features": [
+        "vac",
+        "nuc"
+      ],
+      "description": "Measurements of vacuole and nucleus structures."
+    },
+    {
+      "name": "Endomembrane_System",
+      "features": [
+        "erl",
+        "pox"
+      ],
+      "description": "Components of the endoplasmic reticulum and peroxisome."
+    },
+    {
+      "name": "Golgi_and_Lysosome_Related",
+      "features": [
+        "gvh",
+        "alm"
+      ],
+      "description": "Processes involving Golgi apparatus and lysosomal machinery."
+    }
+  ],
+  "reasoning": "The features are grouped by their association with major yeast cellular compartments: mitochondria, vacuole/nucleus, endomembrane system, and Golgi/lysosome pathways. Each concept represents a distinct biological subsystem.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:30:24.236570+00:00",
+  "success": true,
+  "error": null
+}

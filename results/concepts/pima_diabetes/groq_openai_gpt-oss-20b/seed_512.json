@@ -1,0 +1,31 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Reproductive_and_Family_History",
+      "features": [
+        "n_pregnancies",
+        "age",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Pregnancy count, age, and family diabetes risk together describe reproductive and hereditary background."
+    },
+    {
+      "name": "Metabolic_Measures",
+      "features": [
+        "glucose",
+        "insulin",
+        "bmi",
+        "skin_thickness",
+        "blood_pressure"
+      ],
+      "description": "Blood glucose, insulin, BMI, skin thickness, and blood pressure capture metabolic status."
+    }
+  ],
+  "reasoning": "Grouped features by domain: reproductive/family history vs metabolic measures; each concept has at least two features and all features are included.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-22T10:46:52.932013+00:00",
+  "success": true,
+  "error": null
+}

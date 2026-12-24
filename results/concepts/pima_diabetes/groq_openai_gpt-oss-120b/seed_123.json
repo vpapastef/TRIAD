@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Pregnancy_and_Genetics",
+      "features": [
+        "n_pregnancies",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Count of prior pregnancies and the diabetes pedigree function representing genetic risk."
+    },
+    {
+      "name": "Metabolic_Measures",
+      "features": [
+        "glucose",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Blood glucose level, serum insulin concentration, and body mass index reflecting metabolic health."
+    },
+    {
+      "name": "Vital_Signs_and_Anthropometry",
+      "features": [
+        "blood_pressure",
+        "skin_thickness",
+        "age"
+      ],
+      "description": "Resting blood pressure, triceps skinfold thickness, and patient age as basic physiological and demographic indicators."
+    }
+  ],
+  "reasoning": "The eight Pima diabetes features naturally split into three coherent groups: reproductive/genetic factors, metabolic health markers, and basic vital/anthropometric measures. Each group contains at least two features and together they cover all features without overlap.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:06:32.827587+00:00",
+  "success": true,
+  "error": null
+}

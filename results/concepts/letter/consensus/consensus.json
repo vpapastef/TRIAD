@@ -1,0 +1,52 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Mixed_Moments",
+      "features": [
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Bar_Moments",
+      "features": [
+        "x-bar",
+        "y-bar",
+        "x2bar",
+        "y2bar",
+        "xybar"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Edge_Geometry",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Shape_and_Area",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high",
+        "onpix"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    }
+  ],
+  "reasoning": "Hierarchical average-linkage clustering on the feature co-occurrence matrix aggregated from 25 partitions (5 LLMs x up to 5 seeds). Target K = 4 (median across input partitions).",
+  "seed": 0,
+  "model": "consensus:hierarchical-avg-linkage",
+  "generated_at": "",
+  "success": true,
+  "n_input_partitions": 25,
+  "target_k": 4
+}

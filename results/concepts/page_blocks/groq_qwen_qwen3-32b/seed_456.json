@@ -1,0 +1,39 @@
+{
+  "dataset": "page_blocks",
+  "concepts": [
+    {
+      "name": "Block_Geometry",
+      "features": [
+        "height",
+        "length",
+        "area",
+        "eccen"
+      ],
+      "description": "Geometric measurements of the page block's shape and size."
+    },
+    {
+      "name": "Pixel_Proportions",
+      "features": [
+        "p_black",
+        "p_and"
+      ],
+      "description": "Proportional distribution of pixel types in the block."
+    },
+    {
+      "name": "Pixel_Transitions",
+      "features": [
+        "mean_tr",
+        "blackpix",
+        "blackand",
+        "wb_trans"
+      ],
+      "description": "Pixel transition metrics and counts related to black/white patterns."
+    }
+  ],
+  "reasoning": "Geometric features (height, length, area, eccentricity) form a core concept. Pixel proportions (p_black, p_and) describe compositional ratios. Transition metrics (mean_tr, blackpix, blackand, wb_trans) capture pixel boundary behavior. All features are grouped by their spatial/visual interpretation rather than statistical suffixes.",
+  "seed": 456,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:14:58.372857+00:00",
+  "success": true,
+  "error": null
+}

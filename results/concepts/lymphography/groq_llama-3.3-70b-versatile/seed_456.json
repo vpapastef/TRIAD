@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymph_Node_Changes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "no. of nodes in"
+      ],
+      "description": "Features related to changes in lymph nodes"
+    },
+    {
+      "name": "Lymphatic_System_Blockage",
+      "features": [
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass"
+      ],
+      "description": "Features related to blockage in the lymphatic system"
+    },
+    {
+      "name": "Lymphatic_Function",
+      "features": [
+        "lymphatics",
+        "extravasates",
+        "regeneration of",
+        "early uptake in"
+      ],
+      "description": "Features related to the function of the lymphatic system"
+    },
+    {
+      "name": "Lymphatic_Structure",
+      "features": [
+        "changes in lym",
+        "changes in stru",
+        "special forms",
+        "dislocation of",
+        "exclusion of no"
+      ],
+      "description": "Features related to the structure of the lymphatic system"
+    }
+  ],
+  "reasoning": "The features were grouped based on their relation to lymph nodes, blockage in the lymphatic system, lymphatic function, and lymphatic structure. Each group contains features that are semantically related, allowing for a clear understanding of the lymphatic system.",
+  "seed": 456,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-22T13:07:01.089653+00:00",
+  "success": true,
+  "error": null
+}

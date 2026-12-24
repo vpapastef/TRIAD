@@ -1,0 +1,83 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Timing",
+      "features": [
+        "dur",
+        "rate",
+        "tcprtt",
+        "trans_depth"
+      ],
+      "description": "Duration, rate, round-trip time, and transaction depth of the connection."
+    },
+    {
+      "name": "Packet_Bandwidth",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sinpkt",
+        "dinpkt",
+        "sbytes",
+        "dbytes",
+        "sload",
+        "dload",
+        "stcpb",
+        "dtcpb",
+        "ackdat",
+        "synack",
+        "smean",
+        "dmean"
+      ],
+      "description": "Packet and bandwidth metrics including packet counts, byte counts, load, window sizes, and TCP-specific statistics."
+    },
+    {
+      "name": "Loss_Jitter",
+      "features": [
+        "sloss",
+        "dloss",
+        "sjit",
+        "djit"
+      ],
+      "description": "Packet loss and jitter measurements for source and destination."
+    },
+    {
+      "name": "TTL_Window",
+      "features": [
+        "sttl",
+        "dttl",
+        "swin",
+        "dwin"
+      ],
+      "description": "Time-to-live and TCP window size values for source and destination."
+    },
+    {
+      "name": "Traffic_Counts_and_Flags",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_ftp_login",
+        "is_sm_ips_ports",
+        "proto",
+        "service",
+        "state",
+        "response_body_len"
+      ],
+      "description": "Protocol, service, state flags and various traffic count metrics, including FTP login, HTTP methods, and response body length."
+    }
+  ],
+  "reasoning": "Grouped features by physical or domain meaning: timing, packet/bandwidth, loss/jitter, TTL/window, and traffic counts/flags. Five concepts cover all 42 features with at least two features each.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-09-01T09:08:25.998477+00:00",
+  "success": true,
+  "error": null
+}

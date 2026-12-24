@@ -1,0 +1,95 @@
+{
+  "dataset": "covertype",
+  "concepts": [
+    {
+      "name": "Terrain_Topography",
+      "features": [
+        "Elevation",
+        "Aspect",
+        "Slope"
+      ],
+      "description": "Elevation, aspect, and slope measurements describing the physical terrain characteristics."
+    },
+    {
+      "name": "Proximity_To_Natural_Features",
+      "features": [
+        "Horizontal_Distance_To_Hydrology",
+        "Vertical_Distance_To_Hydrology",
+        "Horizontal_Distance_To_Roadways",
+        "Horizontal_Distance_To_Fire_Points"
+      ],
+      "description": "Horizontal and vertical distances to hydrology, roadways, and fire points indicating proximity to natural and human-made features."
+    },
+    {
+      "name": "Hillshade_Light_Conditions",
+      "features": [
+        "Hillshade_9am",
+        "Hillshade_Noon",
+        "Hillshade_3pm"
+      ],
+      "description": "Shade intensity measurements at three timepoints (9am, noon, 3pm) capturing diurnal light patterns."
+    },
+    {
+      "name": "Wilderness_Area_Presence",
+      "features": [
+        "Wilderness_Area_0",
+        "Wilderness_Area_1",
+        "Wilderness_Area_2",
+        "Wilderness_Area_3"
+      ],
+      "description": "Binary indicators for presence/absence of four distinct wilderness area classifications."
+    },
+    {
+      "name": "Soil_Type_Composition",
+      "features": [
+        "Soil_Type_0",
+        "Soil_Type_1",
+        "Soil_Type_2",
+        "Soil_Type_3",
+        "Soil_Type_4",
+        "Soil_Type_5",
+        "Soil_Type_6",
+        "Soil_Type_7",
+        "Soil_Type_8",
+        "Soil_Type_9",
+        "Soil_Type_10",
+        "Soil_Type_11",
+        "Soil_Type_12",
+        "Soil_Type_13",
+        "Soil_Type_14",
+        "Soil_Type_15",
+        "Soil_Type_16",
+        "Soil_Type_17",
+        "Soil_Type_18",
+        "Soil_Type_19",
+        "Soil_Type_20",
+        "Soil_Type_21",
+        "Soil_Type_22",
+        "Soil_Type_23",
+        "Soil_Type_24",
+        "Soil_Type_25",
+        "Soil_Type_26",
+        "Soil_Type_27",
+        "Soil_Type_28",
+        "Soil_Type_29",
+        "Soil_Type_30",
+        "Soil_Type_31",
+        "Soil_Type_32",
+        "Soil_Type_33",
+        "Soil_Type_34",
+        "Soil_Type_35",
+        "Soil_Type_36",
+        "Soil_Type_37",
+        "Soil_Type_38",
+        "Soil_Type_39"
+      ],
+      "description": "Binary indicators for 40 distinct soil type classifications representing the soil composition at the site."
+    }
+  ],
+  "reasoning": "Features were grouped based on their physical/descriptive relationships: terrain measurements (elevation/aspect/slope), proximity metrics to natural features, time-based hillshade measurements, wilderness area indicators, and soil type composition. Each concept represents a distinct geographic subsystem relevant to cover type analysis.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:05:42.988259+00:00",
+  "success": true,
+  "error": null
+}

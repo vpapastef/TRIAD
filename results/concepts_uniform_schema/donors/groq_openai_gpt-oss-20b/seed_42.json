@@ -1,0 +1,45 @@
+{
+  "dataset": "donors",
+  "concepts": [
+    {
+      "name": "Teacher_Referral_Metrics",
+      "features": [
+        "at_least_1_teacher_referred_donor",
+        "teacher_referred_count"
+      ],
+      "description": "Counts and indicators of donors referred by teachers."
+    },
+    {
+      "name": "Non_Teacher_Referral_Metrics",
+      "features": [
+        "three_or_more_non_teacher_referred_donors",
+        "one_non_teacher_referred_donor_giving_100_plus",
+        "non_teacher_referred_count"
+      ],
+      "description": "Counts and indicators of donors referred by non-teachers."
+    },
+    {
+      "name": "Donation_Quality_Metrics",
+      "features": [
+        "at_least_1_green_donation",
+        "donation_from_thoughtful_donor",
+        "fully_funded"
+      ],
+      "description": "Indicators of donation quality such as green donations, thoughtful donors, and funding status."
+    },
+    {
+      "name": "Communication_Quality_Metrics",
+      "features": [
+        "great_chat",
+        "great_messages_proportion"
+      ],
+      "description": "Measures of donor communication quality, including chat quality and message proportion."
+    }
+  ],
+  "reasoning": "Grouped features by referral source, donation quality, and communication quality, ensuring each concept has at least two features and all 10 features are included.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-09-01T09:09:00.612378+00:00",
+  "success": true,
+  "error": null
+}

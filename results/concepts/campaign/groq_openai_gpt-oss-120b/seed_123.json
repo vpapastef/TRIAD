@@ -1,0 +1,45 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Customer_Demographics",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Basic demographic attributes of the client."
+    },
+    {
+      "name": "Financial_Status",
+      "features": [
+        "balance",
+        "housing",
+        "loan",
+        "default"
+      ],
+      "description": "Financial standing and credit-related attributes."
+    },
+    {
+      "name": "Marketing_Campaign",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Details of the marketing contact and campaign outcomes."
+    }
+  ],
+  "reasoning": "The 16 features naturally split into three domains: demographic information, financial standing, and the specifics of the marketing outreach. Each concept contains at least two related features and together they cover all features without overlap.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T19:58:21.812942+00:00",
+  "success": true,
+  "error": null
+}

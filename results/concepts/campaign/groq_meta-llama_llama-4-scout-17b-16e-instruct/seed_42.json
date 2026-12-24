@@ -1,0 +1,45 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Customer_Info",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Demographic information about the customer."
+    },
+    {
+      "name": "Financial_Status",
+      "features": [
+        "default",
+        "balance",
+        "housing",
+        "loan"
+      ],
+      "description": "Financial situation and obligations of the customer."
+    },
+    {
+      "name": "Campaign_Interaction",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Details about the campaign interaction and history."
+    }
+  ],
+  "reasoning": "The features group into customer demographic information, financial status, and campaign interaction details. This grouping helps in understanding the context for anomaly detection.",
+  "seed": 42,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:57:27.842232+00:00",
+  "success": true,
+  "error": null
+}

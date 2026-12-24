@@ -1,0 +1,68 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Spatial_Boundaries",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum",
+        "X_Perimeter",
+        "Y_Perimeter"
+      ],
+      "description": "Minimum/maximum extents and perimeters of the X and Y axes defining the object's bounding box."
+    },
+    {
+      "name": "Luminosity_Metrics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Aggregate and extreme luminosity values together with a derived luminosity index."
+    },
+    {
+      "name": "Steel_Properties",
+      "features": [
+        "Length_of_Conveyer",
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Physical and material characteristics of the steel plate and the conveyer system."
+    },
+    {
+      "name": "Geometric_Indices",
+      "features": [
+        "Pixels_Areas",
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "Orientation_Index",
+        "SigmoidOfAreas"
+      ],
+      "description": "Derived indices describing shape, edge density, emptiness, orientation and other geometric aspects of the object."
+    },
+    {
+      "name": "Log_Area_Metrics",
+      "features": [
+        "LogOfAreas",
+        "Log_X_Index",
+        "Log_Y_Index"
+      ],
+      "description": "Log\u2011transformed area measurements and their associated X/Y indices for scale\u2011invariant analysis."
+    }
+  ],
+  "reasoning": "The 27 features naturally split into five coherent groups: spatial boundary coordinates, luminosity statistics, steel material properties, a collection of geometric shape indices, and log\u2011scaled area metrics. Each group contains at least two related features and no feature appears in more than one concept, satisfying the partitioning rules.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:01:08.227760+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,54 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Basic patient identifiers used for risk stratification."
+    },
+    {
+      "name": "Treatment",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Therapeutic interventions administered to the patient."
+    },
+    {
+      "name": "Clinical_Signs",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia",
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Observed symptoms and physical examination findings related to liver disease."
+    },
+    {
+      "name": "Lab_and_Histology",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Laboratory measurements of liver function and the histological assessment of liver tissue."
+    }
+  ],
+  "reasoning": "Features were grouped by their domain meaning: demographic variables together, treatment variables together, all symptom and physical\u2011exam observations together, and laboratory test results plus the histology result together. This yields four coherent concepts, each containing at least two features and covering the entire feature set without duplication.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:01:58.689447+00:00",
+  "success": true,
+  "error": null
+}

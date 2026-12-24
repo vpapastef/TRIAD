@@ -1,0 +1,35 @@
+{
+  "dataset": "pima_diabetes",
+  "seed": 123,
+  "concepts": [
+    {
+      "name": "Metabolic Markers",
+      "features": [
+        "glucose",
+        "insulin"
+      ],
+      "description": "These features directly measure blood sugar levels and the body's insulin response, which are central to diagnosing and managing diabetes. Anomalies here indicate issues with glucose metabolism."
+    },
+    {
+      "name": "Anthropometric Measurements",
+      "features": [
+        "skin_thickness",
+        "bmi"
+      ],
+      "description": "These features represent physical body measurements related to body fat and overall body composition. Anomalies in these values can indicate obesity or unusual body structure, which are risk factors for diabetes."
+    },
+    {
+      "name": "Demographic and Clinical History",
+      "features": [
+        "n_pregnancies",
+        "age",
+        "diabetes_pedigree_function",
+        "blood_pressure"
+      ],
+      "description": "This concept groups features related to an individual's personal history, genetic predisposition, and general health indicators that are significant risk factors or comorbidities for diabetes. Anomalies here could point to a high-risk profile or existing related health conditions."
+    }
+  ],
+  "reasoning": "I grouped the features into three semantic concepts. 'Metabolic Markers' combines direct indicators of glucose regulation. 'Anthropometric Measurements' groups physical body composition metrics. 'Demographic and Clinical History' consolidates personal history, genetic risk, and a key comorbidity (blood pressure) that collectively contribute to an individual's overall diabetes risk profile. Each concept has at least two features, and all features are assigned, adhering to the specified constraints and focusing on domain meaning for anomaly detection.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:42:44.377960+00:00"
+}

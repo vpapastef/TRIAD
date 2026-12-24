@@ -1,0 +1,28 @@
+{
+  "dataset": "wilt",
+  "concepts": [
+    {
+      "name": "Mean_Color",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Mean color values across different spectrums."
+    },
+    {
+      "name": "Image_Texture",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Texture features derived from the panchromatic band."
+    }
+  ],
+  "reasoning": "The features group into mean color values and texture features. Mean color features describe the central tendency of color across different spectrums (Green, Red, NIR), while texture features (GLCM_pan, SD_pan) relate to the variability and pattern in the panchromatic band.",
+  "seed": 789,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:11:26.508358+00:00",
+  "success": true,
+  "error": null
+}

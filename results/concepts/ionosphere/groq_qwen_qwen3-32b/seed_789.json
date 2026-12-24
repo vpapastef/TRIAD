@@ -1,0 +1,147 @@
+{
+  "dataset": "ionosphere",
+  "concepts": [
+    {
+      "name": "Radar_Pulse_1",
+      "features": [
+        "radar_pulse_1_real",
+        "radar_pulse_1_imag"
+      ],
+      "description": "Complex measurements of the first radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_2",
+      "features": [
+        "radar_pulse_2_real",
+        "radar_pulse_2_imag"
+      ],
+      "description": "Complex measurements of the second radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_3",
+      "features": [
+        "radar_pulse_3_real",
+        "radar_pulse_3_imag"
+      ],
+      "description": "Complex measurements of the third radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_4",
+      "features": [
+        "radar_pulse_4_real",
+        "radar_pulse_4_imag"
+      ],
+      "description": "Complex measurements of the fourth radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_5",
+      "features": [
+        "radar_pulse_5_real",
+        "radar_pulse_5_imag"
+      ],
+      "description": "Complex measurements of the fifth radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_6",
+      "features": [
+        "radar_pulse_6_real",
+        "radar_pulse_6_imag"
+      ],
+      "description": "Complex measurements of the sixth radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_7",
+      "features": [
+        "radar_pulse_7_real",
+        "radar_pulse_7_imag"
+      ],
+      "description": "Complex measurements of the seventh radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_8",
+      "features": [
+        "radar_pulse_8_real",
+        "radar_pulse_8_imag"
+      ],
+      "description": "Complex measurements of the eighth radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_9",
+      "features": [
+        "radar_pulse_9_real",
+        "radar_pulse_9_imag"
+      ],
+      "description": "Complex measurements of the ninth radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_10",
+      "features": [
+        "radar_pulse_10_real",
+        "radar_pulse_10_imag"
+      ],
+      "description": "Complex measurements of the tenth radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_11",
+      "features": [
+        "radar_pulse_11_real",
+        "radar_pulse_11_imag"
+      ],
+      "description": "Complex measurements of the eleventh radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_12",
+      "features": [
+        "radar_pulse_12_real",
+        "radar_pulse_12_imag"
+      ],
+      "description": "Complex measurements of the twelfth radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_13",
+      "features": [
+        "radar_pulse_13_real",
+        "radar_pulse_13_imag"
+      ],
+      "description": "Complex measurements of the thirteenth radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_14",
+      "features": [
+        "radar_pulse_14_real",
+        "radar_pulse_14_imag"
+      ],
+      "description": "Complex measurements of the fourteenth radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_15",
+      "features": [
+        "radar_pulse_15_real",
+        "radar_pulse_15_imag"
+      ],
+      "description": "Complex measurements of the fifteenth radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_16",
+      "features": [
+        "radar_pulse_16_real",
+        "radar_pulse_16_imag"
+      ],
+      "description": "Complex measurements of the sixteenth radar pulse (real and imaginary components)."
+    },
+    {
+      "name": "Radar_Pulse_17",
+      "features": [
+        "radar_pulse_17_real",
+        "radar_pulse_17_imag"
+      ],
+      "description": "Complex measurements of the seventeenth radar pulse (real and imaginary components)."
+    }
+  ],
+  "reasoning": "Each radar pulse is represented by a pair of real and imaginary components, forming a complex number. These pairs are grouped into individual concepts to reflect the distinct physical measurements of each pulse. The dataset contains 17 pulses, each requiring two features (real/imaginary), resulting in 17 concepts. This grouping aligns with the domain meaning of complex-valued radar signals and ensures each subsystem (pulse) is isolated for anomaly detection.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:11:38.007700+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "n_pregnancies"
+      ],
+      "description": "Basic patient background information."
+    },
+    {
+      "name": "Clinical_Measures",
+      "features": [
+        "blood_pressure",
+        "skin_thickness"
+      ],
+      "description": "Directly measured vital signs and physical exam metrics."
+    },
+    {
+      "name": "Metabolic_Profile",
+      "features": [
+        "glucose",
+        "insulin",
+        "bmi",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Laboratory and calculated indicators of glucose metabolism and obesity risk."
+    }
+  ],
+  "reasoning": "The eight features naturally split into three coherent groups: Demographics (age and pregnancy count), Clinical_Measures (blood pressure and skin thickness), and Metabolic_Profile (glucose, insulin, BMI, and diabetes pedigree function). Each group contains at least two features and together they cover all variables without overlap.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T15:08:40.030963+00:00",
+  "success": true,
+  "error": null
+}

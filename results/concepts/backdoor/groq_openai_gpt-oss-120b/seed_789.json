@@ -1,0 +1,84 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Protocol_Attributes",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "rate",
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "Basic connection metadata describing duration, protocol, service, state, overall rate, depth of transaction, and HTTP response size."
+    },
+    {
+      "name": "Traffic_Statistics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt",
+        "smean",
+        "dmean"
+      ],
+      "description": "Counts and byte volumes of packets sent and received, load, loss, and per\u2011direction packet statistics."
+    },
+    {
+      "name": "Timing_and_RTT",
+      "features": [
+        "sjit",
+        "djit",
+        "sttl",
+        "dttl",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "swin",
+        "dwin",
+        "stcpb",
+        "dtcpb"
+      ],
+      "description": "Timing, jitter, TTL, TCP round\u2011trip time, SYN/ACK timing, and window/buffer size metrics."
+    },
+    {
+      "name": "Connection_Tracking",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "ct_src_ltm",
+        "ct_srv_dst"
+      ],
+      "description": "Connection\u2011tracking counters and timestamps for source/destination, ports, services, and protocol\u2011specific commands."
+    },
+    {
+      "name": "Security_Flags",
+      "features": [
+        "is_ftp_login",
+        "is_sm_ips_ports"
+      ],
+      "description": "Binary indicators of suspicious authentication or IP/port patterns."
+    }
+  ],
+  "reasoning": "Features were grouped by their domain meaning: Protocol_Attributes holds high\u2011level connection metadata; Traffic_Statistics aggregates packet\u2011level volume and loss metrics; Timing_and_RTT captures latency, jitter, TTL and TCP timing details; Connection_Tracking contains the numerous conntrack counters and timestamps for various endpoints and protocol commands; Security_Flags are the only binary security\u2011related flags. This yields five coherent concepts, each with at least two features, covering all 42 features without overlap.",
+  "seed": 789,
+  "model": "openrouter:openai/gpt-oss-120b",
+  "generated_at": "2026-08-31T17:29:33.182582+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

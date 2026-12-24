@@ -1,0 +1,35 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Texture_Metrics",
+      "features": [
+        "contrast",
+        "gray_level"
+      ],
+      "description": "Metrics describing the texture and grayscale properties of the mammography image."
+    },
+    {
+      "name": "Gradient_Metrics",
+      "features": [
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Metrics describing the gradient properties of the mammography image."
+    },
+    {
+      "name": "Intensity_and_Size",
+      "features": [
+        "area",
+        "mean_square_intensity"
+      ],
+      "description": "Metrics describing the size and intensity properties of the mammography image."
+    }
+  ],
+  "reasoning": "The six features can be grouped into three concepts based on their physical meaning. Texture_Metrics groups features related to texture and grayscale properties. Gradient_Metrics groups features related to gradient properties. Intensity_and_Size groups features related to the size and intensity of the image.",
+  "seed": 42,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:04:12.426674+00:00",
+  "success": true,
+  "error": null
+}

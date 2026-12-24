@@ -1,0 +1,81 @@
+{
+  "dataset": "covertype",
+  "seed": 123,
+  "concepts": [
+    {
+      "name": "Terrain_Features",
+      "features": [
+        "Elevation",
+        "Aspect",
+        "Slope",
+        "Hillshade_9am",
+        "Hillshade_Noon",
+        "Hillshade_3pm"
+      ],
+      "description": "These features describe the physical characteristics of the terrain, including its height above sea level, orientation, steepness, and how sunlight illuminates it at different times of the day. Anomalies in this concept would indicate unusual topographical conditions for the observed forest cover type."
+    },
+    {
+      "name": "Proximity_To_Geographic_Features",
+      "features": [
+        "Horizontal_Distance_To_Hydrology",
+        "Vertical_Distance_To_Hydrology",
+        "Horizontal_Distance_To_Roadways",
+        "Horizontal_Distance_To_Fire_Points"
+      ],
+      "description": "This concept groups features related to the distance of the observation point from key geographic or man-made landmarks such as water sources, roads, and potential fire ignition points. Anomalies here would suggest an unusual spatial relationship to these features."
+    },
+    {
+      "name": "Site_Categorization",
+      "features": [
+        "Wilderness_Area_0",
+        "Wilderness_Area_1",
+        "Wilderness_Area_2",
+        "Wilderness_Area_3",
+        "Soil_Type_0",
+        "Soil_Type_1",
+        "Soil_Type_2",
+        "Soil_Type_3",
+        "Soil_Type_4",
+        "Soil_Type_5",
+        "Soil_Type_6",
+        "Soil_Type_7",
+        "Soil_Type_8",
+        "Soil_Type_9",
+        "Soil_Type_10",
+        "Soil_Type_11",
+        "Soil_Type_12",
+        "Soil_Type_13",
+        "Soil_Type_14",
+        "Soil_Type_15",
+        "Soil_Type_16",
+        "Soil_Type_17",
+        "Soil_Type_18",
+        "Soil_Type_19",
+        "Soil_Type_20",
+        "Soil_Type_21",
+        "Soil_Type_22",
+        "Soil_Type_23",
+        "Soil_Type_24",
+        "Soil_Type_25",
+        "Soil_Type_26",
+        "Soil_Type_27",
+        "Soil_Type_28",
+        "Soil_Type_29",
+        "Soil_Type_30",
+        "Soil_Type_31",
+        "Soil_Type_32",
+        "Soil_Type_33",
+        "Soil_Type_34",
+        "Soil_Type_35",
+        "Soil_Type_36",
+        "Soil_Type_37",
+        "Soil_Type_38",
+        "Soil_Type_39"
+      ],
+      "description": "This concept encompasses categorical indicators describing the specific wilderness area and the detailed soil type composition of the site. Anomalies in these features would point to an unusual or unexpected combination of environmental classifications for the given location."
+    }
+  ],
+  "reasoning": "The features were grouped into three semantic concepts based on their domain meaning in the context of forest cover type prediction. 1. Terrain_Features: This concept groups all features directly describing the physical shape and illumination of the land. Elevation, Aspect, and Slope define the basic topography, while the Hillshade features (9am, Noon, 3pm) are direct derivatives of topography and sun position, indicating how light interacts with the terrain. Grouping these together allows for identifying anomalies related to the fundamental physical landscape. 2. Proximity_To_Geographic_Features: This concept combines features that measure the distance from the observation point to significant natural or man-made elements in the environment. Horizontal and Vertical Distance to Hydrology, Horizontal Distance to Roadways, and Horizontal Distance to Fire Points all quantify spatial relationships to external features. Anomalies in this group would highlight unusual isolation or closeness to these landmarks. 3. Site_Categorization: This concept consolidates all one-hot encoded categorical features that describe the specific environmental classification of the site. The Wilderness_Area indicators specify the broader protected region, while the numerous Soil_Type indicators provide detailed information about the soil composition. Grouping these allows for detecting anomalies where the combination of wilderness area and soil type is unusual or unexpected for a given observation.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:15:39.542968+00:00"
+}

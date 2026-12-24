@@ -1,0 +1,31 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Gene_Expression",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm",
+        "mit",
+        "erl"
+      ],
+      "description": "Measurements of gene expression levels."
+    },
+    {
+      "name": "Cellular_Processes",
+      "features": [
+        "pox",
+        "vac",
+        "nuc"
+      ],
+      "description": "Indicators of cellular processes and functions."
+    }
+  ],
+  "reasoning": "The eight features group into two concepts: one related to gene expression levels (mcg, gvh, alm, mit, erl) and the other related to indicators of cellular processes and functions (pox, vac, nuc).",
+  "seed": 123,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:14:15.737279+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,49 @@
+{
+  "concepts": [
+    {
+      "name": "FHR_Baseline_and_Variability",
+      "features": [
+        "LB",
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Represents the fundamental fetal heart rate baseline and its short-term and long-term fluctuations, indicating the health and reactivity of the fetal nervous system."
+    },
+    {
+      "name": "FHR_Events",
+      "features": [
+        "AC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Captures the occurrence and types of significant, distinct changes in fetal heart rate, such as accelerations and decelerations, which are critical indicators of fetal well-being and response to stress."
+    },
+    {
+      "name": "FHR_Histogram_Morphology",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Describes the overall statistical distribution and shape of the fetal heart rate over the monitoring period, providing a summary of its central tendency, spread, and extreme values derived from the FHR histogram."
+    },
+    {
+      "name": "Fetal_Uterine_Activity",
+      "features": [
+        "FM",
+        "UC"
+      ],
+      "description": "Represents the physical activities of the fetus (movements) and the mother (uterine contractions), which are external factors influencing and influenced by fetal heart rate patterns."
+    }
+  ]
+}

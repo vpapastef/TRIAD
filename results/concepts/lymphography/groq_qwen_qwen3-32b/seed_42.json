@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Flow_Blockage",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates"
+      ],
+      "description": "Features describing lymphatic flow obstruction and bypass mechanisms."
+    },
+    {
+      "name": "Lymph_Node_Regeneration_Uptake",
+      "features": [
+        "regeneration of",
+        "early uptake in"
+      ],
+      "description": "Indicators of lymph node regenerative activity and radiotracer uptake patterns."
+    },
+    {
+      "name": "Lymph_Node_Size_Changes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "no. of nodes in"
+      ],
+      "description": "Measurements of lymph node size reduction/enlargement and node count."
+    },
+    {
+      "name": "Lymph_Node_Structural_Changes",
+      "features": [
+        "changes in lym",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "special forms",
+        "dislocation of",
+        "exclusion of no"
+      ],
+      "description": "Morphological and positional abnormalities in lymph node structure and appearance."
+    }
+  ],
+  "reasoning": "Grouped features by lymphatic system subsystems: flow/blockage (6 features), regeneration/uptake (2), size changes (3), and structural/pathological changes (8). All features are assigned to coherent physical/diagnostic domains relevant to lymphography interpretation.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:12:25.183763+00:00",
+  "success": true,
+  "error": null
+}

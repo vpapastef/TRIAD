@@ -1,0 +1,84 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Flow_Basic",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "rate"
+      ],
+      "description": "Fundamental connection attributes such as duration, protocol, service type, state and overall packet rate."
+    },
+    {
+      "name": "Packet_Byte_Stats",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss"
+      ],
+      "description": "Counts and volumes of packets and bytes in each direction together with load and loss statistics."
+    },
+    {
+      "name": "Timing_TTL_Jitter",
+      "features": [
+        "sttl",
+        "dttl",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "dwin"
+      ],
+      "description": "Timing related fields including TTL values, inter\u2011packet intervals, jitter and window size variations for source and destination."
+    },
+    {
+      "name": "TCP_Metrics",
+      "features": [
+        "stcpb",
+        "dtcpb",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "TCP\u2011specific measurements such as bytes per packet, round\u2011trip time, SYN\u2011ACK timing and mean packet sizes."
+    },
+    {
+      "name": "Connection_Metadata",
+      "features": [
+        "trans_depth",
+        "response_body_len",
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Higher\u2011level connection context, content length, various connection\u2011time counters and protocol\u2011specific flags (FTP, HTTP, suspicious IP/port pairs)."
+    }
+  ],
+  "reasoning": "The 42 features were grouped into five coherent concepts reflecting their physical meaning: basic flow attributes, packet/byte statistics, timing and TTL/jitter information, TCP\u2011level metrics, and broader connection/transaction metadata including protocol\u2011specific flags. Each concept contains at least two features and no feature appears in more than one group.",
+  "seed": 42,
+  "model": "openrouter:openai/gpt-oss-120b",
+  "generated_at": "2026-08-31T17:29:10.765149+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

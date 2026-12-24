@@ -1,0 +1,51 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Personal demographic information including age, job, marital status, and education level."
+    },
+    {
+      "name": "Financial_Status",
+      "features": [
+        "default",
+        "balance",
+        "housing",
+        "loan"
+      ],
+      "description": "Financial status indicators such as credit default, account balance, housing loan, and personal loan status."
+    },
+    {
+      "name": "Contact_Timing",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration"
+      ],
+      "description": "Timing and duration of the last contact attempt, including day, month, and call duration."
+    },
+    {
+      "name": "Campaign_History",
+      "features": [
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Metrics related to the current and previous marketing campaigns, including contact days, previous contacts, and campaign outcomes."
+    }
+  ],
+  "reasoning": "Features were grouped by semantic domain: demographics (personal attributes), financial status (credit and account data), contact timing (campaign scheduling details), and campaign history (interaction metrics). Each concept captures a distinct subsystem relevant to marketing campaign analysis.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:03:51.639517+00:00",
+  "success": true,
+  "error": null
+}

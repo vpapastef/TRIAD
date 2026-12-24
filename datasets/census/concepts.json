@@ -1,0 +1,41 @@
+{
+  "concepts": [
+    {
+      "name": "Personal_Demographics",
+      "features": [
+        "age",
+        "race",
+        "sex",
+        "native_country"
+      ],
+      "description": "Features describing the basic personal attributes and origin of an individual."
+    },
+    {
+      "name": "Education_and_Employment",
+      "features": [
+        "workclass",
+        "education",
+        "education_num",
+        "occupation",
+        "hours_per_week"
+      ],
+      "description": "Features related to an individual's educational background and current employment status or work patterns."
+    },
+    {
+      "name": "Financial_Indicators",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Features representing an individual's financial transactions beyond regular salary, such as gains or losses from investments."
+    },
+    {
+      "name": "Marital_and_Family_Status",
+      "features": [
+        "marital_status",
+        "relationship"
+      ],
+      "description": "Features indicating an individual's marital state and their role or relationship within a household."
+    }
+  ]
+}

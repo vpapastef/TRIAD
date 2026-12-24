@@ -1,0 +1,62 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "description": "Patient age and gender."
+    },
+    {
+      "name": "Thyroid_Medications",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Current or past thyroid-related medications and treatments."
+    },
+    {
+      "name": "Thyroid_Status_Queries",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Self-reported or physician-confirmed thyroid status queries."
+    },
+    {
+      "name": "Medical_Conditions",
+      "features": [
+        "sick",
+        "pregnant",
+        "thyroid_surgery",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Coexisting medical conditions, symptoms, or anatomical features."
+    },
+    {
+      "name": "Thyroid_Lab_Results",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Quantitative thyroid function test measurements."
+    }
+  ],
+  "reasoning": "Features were grouped by clinical relevance: demographics (age/sex), medications (treatment-related flags), thyroid status queries (hypothyroid/hyperthyroid status), coexisting conditions (symptoms/anatomy), and lab results (hormone measurements). All features are assigned to exactly one concept with clear domain-based groupings.",
+  "seed": 456,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T19:53:26.699876+00:00",
+  "success": true,
+  "error": null
+}

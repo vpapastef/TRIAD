@@ -1,0 +1,51 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Personal demographic and socioeconomic characteristics of the individual."
+    },
+    {
+      "name": "Financial_Status",
+      "features": [
+        "balance",
+        "housing",
+        "loan",
+        "default"
+      ],
+      "description": "Financial indicators including credit status and loan information."
+    },
+    {
+      "name": "Campaign_Contact_Details",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration"
+      ],
+      "description": "Timing and method of campaign contact attempts."
+    },
+    {
+      "name": "Campaign_History",
+      "features": [
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Metrics tracking past campaign interactions and outcomes."
+    }
+  ],
+  "reasoning": "Grouped features by domain roles: personal attributes (Demographics), financial status (Financial_Status), temporal/contact details (Campaign_Contact_Details), and historical campaign metrics (Campaign_History). All features are assigned to exactly one concept with clear domain relevance.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:03:15.465027+00:00",
+  "success": true,
+  "error": null
+}

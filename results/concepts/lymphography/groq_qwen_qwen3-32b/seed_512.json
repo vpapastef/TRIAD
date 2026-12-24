@@ -1,0 +1,66 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Pathway_Structure",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s"
+      ],
+      "description": "Anatomical and structural characteristics of lymphatic pathways and drainage."
+    },
+    {
+      "name": "Lymphatic_Flow_Abnormalities",
+      "features": [
+        "by pass",
+        "extravasates"
+      ],
+      "description": "Abnormalities in lymphatic flow patterns and fluid dynamics."
+    },
+    {
+      "name": "Lymphatic_Regeneration_Uptake",
+      "features": [
+        "regeneration of",
+        "early uptake in"
+      ],
+      "description": "Physiological processes of lymphatic regeneration and substance uptake."
+    },
+    {
+      "name": "Lymph_Node_Size_Count",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "no. of nodes in"
+      ],
+      "description": "Quantitative measurements of lymph node size and population density."
+    },
+    {
+      "name": "Lymph_Node_Structural_Changes",
+      "features": [
+        "changes in lym",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "special forms"
+      ],
+      "description": "Morphological alterations and structural defects in lymph node architecture."
+    },
+    {
+      "name": "Lymph_Node_Positioning",
+      "features": [
+        "dislocation of",
+        "exclusion of no"
+      ],
+      "description": "Anatomical positioning and presence/absence of lymph nodes."
+    }
+  ],
+  "reasoning": "Grouped features by lymphatic system subsystems: pathway structure, flow dynamics, regeneration processes, node size/count, structural changes, and positional anomalies. All features were assigned to concepts based on their physical/diagnostic relationships rather than statistical patterns. Singleton 'special forms' was merged with structural changes to satisfy the two-feature minimum.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:12:47.342397+00:00",
+  "success": true,
+  "error": null
+}

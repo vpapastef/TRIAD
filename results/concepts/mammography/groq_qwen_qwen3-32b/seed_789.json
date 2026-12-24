@@ -1,0 +1,35 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Gradient_Features",
+      "features": [
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Measurements of intensity gradient magnitude and its squared root."
+    },
+    {
+      "name": "Intensity_Variation",
+      "features": [
+        "mean_square_intensity",
+        "contrast"
+      ],
+      "description": "Derived intensity metrics capturing energy distribution and intensity differences."
+    },
+    {
+      "name": "Region_Basics",
+      "features": [
+        "area",
+        "gray_level"
+      ],
+      "description": "Fundamental region properties: size and average pixel intensity."
+    }
+  ],
+  "reasoning": "Grouped by physical meaning: gradients form a texture concept, intensity variation captures energy/contrast, and area/gray_level represent basic region properties. All features are assigned to coherent subsystems.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:14:31.953700+00:00",
+  "success": true,
+  "error": null
+}

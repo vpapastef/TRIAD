@@ -1,0 +1,60 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Patient age and sex."
+    },
+    {
+      "name": "Medications",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Medications administered."
+    },
+    {
+      "name": "Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "Reported patient symptoms."
+    },
+    {
+      "name": "Physical_Findings",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Physical examination findings related to liver and abdominal organs."
+    },
+    {
+      "name": "Lab_Results",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Laboratory and histological test results."
+    }
+  ],
+  "reasoning": "The 19 features are grouped into five coherent concepts: Demographics, Medications, Symptoms, Physical Findings, and Lab Results, each containing at least two features and covering related clinical domains.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:12:32.440342+00:00",
+  "success": true,
+  "error": null
+}

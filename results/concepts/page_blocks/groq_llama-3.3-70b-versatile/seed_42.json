@@ -1,0 +1,39 @@
+{
+  "dataset": "page_blocks",
+  "concepts": [
+    {
+      "name": "Block_Geometry",
+      "features": [
+        "height",
+        "length",
+        "area"
+      ],
+      "description": "Measurements of the block's size and shape."
+    },
+    {
+      "name": "Block_Color_And_Transparency",
+      "features": [
+        "p_black",
+        "p_and",
+        "wb_trans"
+      ],
+      "description": "Features related to the block's color and transparency."
+    },
+    {
+      "name": "Block_Pixel_And_Eccentricity",
+      "features": [
+        "eccen",
+        "mean_tr",
+        "blackpix",
+        "blackand"
+      ],
+      "description": "Features related to the block's pixel distribution and shape eccentricity."
+    }
+  ],
+  "reasoning": "The features are grouped into three concepts: block geometry, block color and transparency, and block pixel and eccentricity. Each concept contains features that are related to a specific aspect of the block.",
+  "seed": 42,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-22T16:38:52.913607+00:00",
+  "success": true,
+  "error": null
+}

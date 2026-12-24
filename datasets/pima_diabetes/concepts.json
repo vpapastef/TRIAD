@@ -1,0 +1,36 @@
+{
+  "concepts": [
+    {
+      "name": "Patient_Background_and_Risk",
+      "features": [
+        "n_pregnancies",
+        "diabetes_pedigree_function",
+        "age"
+      ],
+      "description": "Factors related to the individual's personal and family history that contribute to diabetes risk."
+    },
+    {
+      "name": "Glucose_Regulation",
+      "features": [
+        "glucose",
+        "insulin"
+      ],
+      "description": "Key indicators of the body's ability to process glucose and regulate blood sugar levels."
+    },
+    {
+      "name": "Body_Composition",
+      "features": [
+        "skin_thickness",
+        "bmi"
+      ],
+      "description": "Measures reflecting the individual's body fat and overall body mass, often linked to insulin resistance."
+    },
+    {
+      "name": "Cardiovascular_Status",
+      "features": [
+        "blood_pressure"
+      ],
+      "description": "A key vital sign reflecting cardiovascular health, which can be impacted by metabolic disorders."
+    }
+  ]
+}

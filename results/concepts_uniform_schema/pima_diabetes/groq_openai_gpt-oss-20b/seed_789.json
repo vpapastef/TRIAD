@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Reproductive_and_Family_History",
+      "features": [
+        "n_pregnancies",
+        "diabetes_pedigree_function",
+        "age"
+      ],
+      "description": "Reproductive history and family diabetes risk factors."
+    },
+    {
+      "name": "Metabolic_Indicators",
+      "features": [
+        "glucose",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Key metabolic health indicators."
+    },
+    {
+      "name": "Physical_Measurements",
+      "features": [
+        "skin_thickness",
+        "blood_pressure"
+      ],
+      "description": "Physical measurements related to skin and blood pressure."
+    }
+  ],
+  "reasoning": "The eight features are grouped into three coherent concepts: reproductive/family history (n_pregnancies, diabetes_pedigree_function, age), metabolic indicators (glucose, insulin, bmi), and physical measurements (skin_thickness, blood_pressure). Each concept contains at least two features and reflects a distinct domain of the Pima Diabetes dataset.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:39:35.377594+00:00",
+  "success": true,
+  "error": null
+}

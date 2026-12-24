@@ -1,0 +1,45 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Radiator_Temperatures",
+      "features": [
+        "radiator_evap_temp",
+        "radiator_cond_temp"
+      ],
+      "description": "Consensus group derived from 17 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Freon_Temperatures",
+      "features": [
+        "freon_evap_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Consensus group derived from 17 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Freon_Flow",
+      "features": [
+        "freon_flow_cmd",
+        "freon_flow_rate"
+      ],
+      "description": "Consensus group derived from 17 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Radiator_Flow",
+      "features": [
+        "time_stamp",
+        "radiator_flow_cmd",
+        "radiator_flow_rate"
+      ],
+      "description": "Consensus group derived from 17 input partitions across 5 foundation models."
+    }
+  ],
+  "reasoning": "Hierarchical average-linkage clustering on the feature co-occurrence matrix aggregated from 17 partitions (5 LLMs x up to 5 seeds). Target K = 4 (median across input partitions).",
+  "seed": 0,
+  "model": "consensus:hierarchical-avg-linkage",
+  "generated_at": "",
+  "success": true,
+  "n_input_partitions": 17,
+  "target_k": 4
+}

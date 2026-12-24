@@ -1,0 +1,46 @@
+{
+  "dataset": "census",
+  "seed": 456,
+  "concepts": [
+    {
+      "name": "Personal_Demographics",
+      "features": [
+        "age",
+        "marital_status",
+        "relationship",
+        "race",
+        "sex",
+        "native_country"
+      ],
+      "description": "These features describe the fundamental personal attributes and background of an individual, including their age, marital and family status, racial and gender identity, and country of origin. Anomalies in this concept might indicate unusual personal profiles or data entry errors in basic demographic information."
+    },
+    {
+      "name": "Employment_Details",
+      "features": [
+        "workclass",
+        "occupation",
+        "hours_per_week"
+      ],
+      "description": "This concept groups features related to an individual's employment status and work habits. It includes the type of employer, the specific job held, and the number of hours worked per week. Anomalies here could point to unusual employment situations, such as working extremely long or short hours for a given occupation or workclass."
+    },
+    {
+      "name": "Educational_Attainment",
+      "features": [
+        "education",
+        "education_num"
+      ],
+      "description": "These features quantify an individual's level of formal education, both as a categorical label and a numerical representation. Anomalies in this concept might highlight inconsistencies between the categorical and numerical education levels, or unusually high/low education for a given age or occupation."
+    },
+    {
+      "name": "Capital_Transactions",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "This concept captures financial transactions related to capital assets, specifically gains and losses. Anomalies in these features could indicate unusual investment activities, significant financial events, or potential data errors in reporting capital changes."
+    }
+  ],
+  "reasoning": "I grouped the features into four semantic concepts based on their domain meaning. 'Personal_Demographics' covers basic identity and background. 'Employment_Details' focuses on work-related aspects. 'Educational_Attainment' groups features describing education level. 'Capital_Transactions' captures financial gains and losses. Each concept has at least two features, and all features are assigned to exactly one concept, adhering to the specified constraints. This grouping allows for a clear understanding of which aspect of an individual's profile might be anomalous.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:14:05.630518+00:00"
+}

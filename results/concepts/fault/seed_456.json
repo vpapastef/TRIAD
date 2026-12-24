@@ -1,0 +1,53 @@
+{
+  "dataset": "fault",
+  "seed": 456,
+  "concepts": [
+    {
+      "name": "Geometric_Properties",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum",
+        "Pixels_Areas",
+        "X_Perimeter",
+        "Y_Perimeter",
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "LogOfAreas",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "Orientation_Index",
+        "SigmoidOfAreas"
+      ],
+      "description": "These features describe the physical dimensions, shape, area, perimeter, orientation, and boundary characteristics of the detected fault or object on the steel plate. They capture its extent and form in the 2D plane, including various derived indices related to its geometry."
+    },
+    {
+      "name": "Luminosity_Characteristics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "These features quantify the light intensity or brightness properties associated with the detected fault area, including total, minimum, maximum, and an aggregated index of luminosity."
+    },
+    {
+      "name": "Material_Process_Parameters",
+      "features": [
+        "Length_of_Conveyer",
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "These features provide information about the manufacturing environment and the material being processed, such as the conveyer belt length, the specific type of steel (represented by one-hot encoded types), and its thickness."
+    }
+  ],
+  "reasoning": "I grouped the features into three distinct semantic concepts based on their domain meaning in the context of fault detection on steel plates. 'Geometric_Properties' encompasses all features related to the physical size, shape, position, and boundaries of the fault, including raw measurements and various derived indices. 'Luminosity_Characteristics' groups all features that describe the light intensity or brightness of the fault area. 'Material_Process_Parameters' includes features that describe the manufacturing context, such as the conveyer length and the type and thickness of the steel plate. This grouping ensures that each feature is assigned to exactly one concept, each concept has at least two features, and the concepts are coherent and interpretable for anomaly detection, allowing a domain expert to understand what aspect of the entity is unusual if a concept is flagged as anomalous.",
+  "generated_at": "2026-02-07T19:46:43.771926+00:00"
+}

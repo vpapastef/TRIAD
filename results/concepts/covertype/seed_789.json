@@ -1,0 +1,87 @@
+{
+  "dataset": "covertype",
+  "seed": 789,
+  "concepts": [
+    {
+      "name": "Terrain_Morphology",
+      "features": [
+        "Elevation",
+        "Aspect",
+        "Slope",
+        "Hillshade_9am",
+        "Hillshade_Noon",
+        "Hillshade_3pm"
+      ],
+      "description": "These features describe the physical shape, orientation, and illumination characteristics of the land surface. Anomalies here could indicate unusual terrain formations or mismeasurements of the physical landscape."
+    },
+    {
+      "name": "Proximity_to_Geographical_Features",
+      "features": [
+        "Horizontal_Distance_To_Hydrology",
+        "Vertical_Distance_To_Hydrology",
+        "Horizontal_Distance_To_Roadways",
+        "Horizontal_Distance_To_Fire_Points"
+      ],
+      "description": "These features quantify the distance of a location to key geographical elements such as water sources, roads, and potential fire ignition points. Anomalies could suggest unusual isolation or proximity to these features, which might impact accessibility or environmental risk."
+    },
+    {
+      "name": "Wilderness_Area_Designation",
+      "features": [
+        "Wilderness_Area_0",
+        "Wilderness_Area_1",
+        "Wilderness_Area_2",
+        "Wilderness_Area_3"
+      ],
+      "description": "These features indicate the specific wilderness area in which the forest cover type observation was made. Anomalies might point to data entry errors or unexpected locations within designated protected areas."
+    },
+    {
+      "name": "Soil_Composition",
+      "features": [
+        "Soil_Type_0",
+        "Soil_Type_1",
+        "Soil_Type_2",
+        "Soil_Type_3",
+        "Soil_Type_4",
+        "Soil_Type_5",
+        "Soil_Type_6",
+        "Soil_Type_7",
+        "Soil_Type_8",
+        "Soil_Type_9",
+        "Soil_Type_10",
+        "Soil_Type_11",
+        "Soil_Type_12",
+        "Soil_Type_13",
+        "Soil_Type_14",
+        "Soil_Type_15",
+        "Soil_Type_16",
+        "Soil_Type_17",
+        "Soil_Type_18",
+        "Soil_Type_19",
+        "Soil_Type_20",
+        "Soil_Type_21",
+        "Soil_Type_22",
+        "Soil_Type_23",
+        "Soil_Type_24",
+        "Soil_Type_25",
+        "Soil_Type_26",
+        "Soil_Type_27",
+        "Soil_Type_28",
+        "Soil_Type_29",
+        "Soil_Type_30",
+        "Soil_Type_31",
+        "Soil_Type_32",
+        "Soil_Type_33",
+        "Soil_Type_34",
+        "Soil_Type_35",
+        "Soil_Type_36",
+        "Soil_Type_37",
+        "Soil_Type_38",
+        "Soil_Type_39"
+      ],
+      "description": "These features describe the specific type of soil present at the location. Anomalies could indicate unusual soil conditions for a given area, potentially impacting vegetation or suggesting geological anomalies."
+    }
+  ],
+  "reasoning": "I grouped the features into four semantic concepts based on their domain meaning in the context of forest cover type prediction. 'Terrain_Morphology' captures the physical characteristics of the land. 'Proximity_to_Geographical_Features' groups distances to various natural and man-made elements. 'Wilderness_Area_Designation' identifies the specific protected area. 'Soil_Composition' encompasses all the detailed soil type information. Each concept has at least two features, and all features are assigned to exactly one concept, adhering to the specified constraints. This grouping allows for interpretable anomaly detection, where an anomaly in a concept like 'Terrain_Morphology' would immediately inform a domain expert about unusual land shape or illumination.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:17:12.662347+00:00"
+}

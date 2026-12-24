@@ -1,0 +1,74 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Spatial_Boundaries",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum"
+      ],
+      "description": "Minimum and maximum X/Y coordinates defining the spatial extent of the object."
+    },
+    {
+      "name": "Area_Metrics",
+      "features": [
+        "Pixels_Areas",
+        "LogOfAreas",
+        "SigmoidOfAreas",
+        "Log_X_Index",
+        "Log_Y_Index"
+      ],
+      "description": "Pixel area measurements and their logarithmic/logarithmic-index transformations."
+    },
+    {
+      "name": "Perimeter_Metrics",
+      "features": [
+        "X_Perimeter",
+        "Y_Perimeter"
+      ],
+      "description": "Perimeter measurements along the X and Y axes."
+    },
+    {
+      "name": "Luminosity_Profile",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Aggregate luminosity measurements and derived luminosity indices."
+    },
+    {
+      "name": "Material_Structural_Properties",
+      "features": [
+        "Length_of_Conveyer",
+        "Steel_Plate_Thickness",
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400"
+      ],
+      "description": "Physical and material properties of the steel plate and conveyer system."
+    },
+    {
+      "name": "Shape_Edge_Indices",
+      "features": [
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "Orientation_Index"
+      ],
+      "description": "Indices characterizing shape regularity, edge distribution, and orientation patterns."
+    }
+  ],
+  "reasoning": "Features were grouped by physical/dimensional relationships: spatial boundaries (X/Y min/max), area/perimeter metrics, luminosity profiles, material/structural properties, and shape/edge indices. All features are included with no overlaps, and singleton concepts were avoided by merging related indices into coherent domain-specific groups.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:06:33.843158+00:00",
+  "success": true,
+  "error": null
+}

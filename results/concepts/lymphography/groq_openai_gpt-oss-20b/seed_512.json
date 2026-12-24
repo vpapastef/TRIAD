@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Blockage",
+      "features": [
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass"
+      ],
+      "description": "Indicators of blockage or obstruction in lymphatic pathways."
+    },
+    {
+      "name": "Lymphatic_Extravasation",
+      "features": [
+        "extravasates",
+        "early uptake in",
+        "regeneration of"
+      ],
+      "description": "Signs of lymph fluid leakage and early uptake patterns."
+    },
+    {
+      "name": "Lymphatic_System",
+      "features": [
+        "lymphatics",
+        "no. of nodes in"
+      ],
+      "description": "General lymphatic system status and node count."
+    },
+    {
+      "name": "Lymph_Node_Alterations",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "changes in lym",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "special forms",
+        "dislocation of",
+        "exclusion of no"
+      ],
+      "description": "Structural and functional changes within lymph nodes."
+    }
+  ],
+  "reasoning": "All 19 features are partitioned into four coherent concepts, each containing at least two features and grouped by physical or domain meaning.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-21T16:51:45.250827+00:00",
+  "success": true,
+  "error": null
+}

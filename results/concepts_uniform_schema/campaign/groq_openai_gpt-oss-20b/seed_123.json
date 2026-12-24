@@ -1,0 +1,51 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Personal_Demographics",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Basic demographic attributes of the client."
+    },
+    {
+      "name": "Credit_Status",
+      "features": [
+        "default",
+        "balance",
+        "housing",
+        "loan"
+      ],
+      "description": "Financial credit and loan status indicators."
+    },
+    {
+      "name": "Contact_Information",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration"
+      ],
+      "description": "Details about how and when the client was contacted."
+    },
+    {
+      "name": "Campaign_Interaction",
+      "features": [
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Metrics describing the client's interaction with the marketing campaign."
+    }
+  ],
+  "reasoning": "The 16 features naturally split into four coherent groups: demographics, credit status, contact details, and campaign interaction, each containing at least two features and covering all attributes without overlap.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T13:19:29.989863+00:00",
+  "success": true,
+  "error": null
+}

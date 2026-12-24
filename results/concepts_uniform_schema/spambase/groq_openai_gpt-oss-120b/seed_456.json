@@ -1,0 +1,104 @@
+{
+  "dataset": "spambase",
+  "concepts": [
+    {
+      "name": "Generic_Word_Frequencies",
+      "features": [
+        "word_freq_make",
+        "word_freq_address",
+        "word_freq_all",
+        "word_freq_3d",
+        "word_freq_our",
+        "word_freq_over",
+        "word_freq_remove",
+        "word_freq_internet",
+        "word_freq_order",
+        "word_freq_mail",
+        "word_freq_receive",
+        "word_freq_will",
+        "word_freq_people",
+        "word_freq_report",
+        "word_freq_addresses",
+        "word_freq_free",
+        "word_freq_business",
+        "word_freq_email",
+        "word_freq_you",
+        "word_freq_credit",
+        "word_freq_your",
+        "word_freq_font",
+        "word_freq_money",
+        "word_freq_parts",
+        "word_freq_direct",
+        "word_freq_meeting",
+        "word_freq_original",
+        "word_freq_project",
+        "word_freq_re",
+        "word_freq_edu",
+        "word_freq_table",
+        "word_freq_conference"
+      ],
+      "description": "Frequencies of common, non\u2011technical words and general terms appearing in e\u2011mail messages."
+    },
+    {
+      "name": "Numeric_Token_Frequencies",
+      "features": [
+        "word_freq_000",
+        "word_freq_650",
+        "word_freq_857",
+        "word_freq_415",
+        "word_freq_85",
+        "word_freq_1999"
+      ],
+      "description": "Frequencies of numeric tokens and year\u2011like strings that often indicate spam content."
+    },
+    {
+      "name": "Technical_Token_Frequencies",
+      "features": [
+        "word_freq_lab",
+        "word_freq_labs",
+        "word_freq_telnet",
+        "word_freq_data",
+        "word_freq_cs",
+        "word_freq_pm",
+        "word_freq_technology"
+      ],
+      "description": "Frequencies of technical and computing\u2011related terms."
+    },
+    {
+      "name": "Name_Token_Frequencies",
+      "features": [
+        "word_freq_george",
+        "word_freq_hp",
+        "word_freq_hpl"
+      ],
+      "description": "Frequencies of proper names or brand identifiers that can be indicative of targeted spam."
+    },
+    {
+      "name": "Character_Frequencies",
+      "features": [
+        "char_freq_;",
+        "char_freq_(",
+        "char_freq_[",
+        "char_freq_!",
+        "char_freq_$",
+        "char_freq_#"
+      ],
+      "description": "Relative frequencies of specific punctuation and special characters within the e\u2011mail body."
+    },
+    {
+      "name": "Capital_Run_Length_Statistics",
+      "features": [
+        "capital_run_length_average",
+        "capital_run_length_longest",
+        "capital_run_length_total"
+      ],
+      "description": "Statistical measures of consecutive capital letter runs, a common spam characteristic."
+    }
+  ],
+  "reasoning": "The 57 features were grouped by semantic meaning: generic word counts, numeric tokens, technical terms, proper\u2011name/brand tokens, character punctuation frequencies, and capital\u2011letter run statistics. Each concept contains at least two features and together they cover the entire feature set, providing clear subsystem\u2011level explanations for anomaly detection.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:05:25.022966+00:00",
+  "success": true,
+  "error": null
+}

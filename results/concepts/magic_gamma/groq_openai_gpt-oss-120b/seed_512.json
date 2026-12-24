@@ -1,0 +1,39 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Shape_Geometry",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize",
+        "fAsym",
+        "fDist"
+      ],
+      "description": "Geometric dimensions, size and asymmetry of the shower image, including its distance from the camera centre."
+    },
+    {
+      "name": "Concentration_Metrics",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Measures of light concentration within the shower image."
+    },
+    {
+      "name": "Moment_Orientation",
+      "features": [
+        "fM3Long",
+        "fM3Trans",
+        "fAlpha"
+      ],
+      "description": "Higher\u2011order (third) moments and orientation angle describing the shape\u2019s longitudinal and transverse structure."
+    }
+  ],
+  "reasoning": "The ten features naturally split into three semantic groups: (1) basic geometric and spatial descriptors, (2) concentration indicators, and (3) higher\u2011order moment and orientation parameters. Each concept contains at least two features and together they cover all features without overlap.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:05:00.759968+00:00",
+  "success": true,
+  "error": null
+}

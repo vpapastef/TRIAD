@@ -1,0 +1,57 @@
+{
+  "dataset": "ionosphere",
+  "concepts": [
+    {
+      "name": "Radar_Pulse_Real_Parts",
+      "features": [
+        "radar_pulse_1_real",
+        "radar_pulse_2_real",
+        "radar_pulse_3_real",
+        "radar_pulse_4_real",
+        "radar_pulse_5_real",
+        "radar_pulse_6_real",
+        "radar_pulse_7_real",
+        "radar_pulse_8_real",
+        "radar_pulse_9_real",
+        "radar_pulse_10_real",
+        "radar_pulse_11_real",
+        "radar_pulse_12_real",
+        "radar_pulse_13_real",
+        "radar_pulse_14_real",
+        "radar_pulse_15_real",
+        "radar_pulse_16_real",
+        "radar_pulse_17_real"
+      ],
+      "description": "Real components of the 17 radar pulses, representing the in-phase signal amplitude."
+    },
+    {
+      "name": "Radar_Pulse_Imag_Parts",
+      "features": [
+        "radar_pulse_1_imag",
+        "radar_pulse_2_imag",
+        "radar_pulse_3_imag",
+        "radar_pulse_4_imag",
+        "radar_pulse_5_imag",
+        "radar_pulse_6_imag",
+        "radar_pulse_7_imag",
+        "radar_pulse_8_imag",
+        "radar_pulse_9_imag",
+        "radar_pulse_10_imag",
+        "radar_pulse_11_imag",
+        "radar_pulse_12_imag",
+        "radar_pulse_13_imag",
+        "radar_pulse_14_imag",
+        "radar_pulse_15_imag",
+        "radar_pulse_16_imag",
+        "radar_pulse_17_imag"
+      ],
+      "description": "Imaginary components of the 17 radar pulses, representing the quadrature signal amplitude."
+    }
+  ],
+  "reasoning": "All 34 features are complex-valued radar pulse measurements. They naturally split into two coherent groups: the real (in-phase) parts and the imaginary (quadrature) parts. Each group contains 17 features, satisfying the minimum\u2011size rule and providing clear, actionable concepts for anomaly detection.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:37:12.104918+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Mitochondrial_Localization",
+      "features": [
+        "mcg",
+        "mit"
+      ],
+      "description": "Features related to mitochondrial targeting signals."
+    },
+    {
+      "name": "Golgi_ER_Localization",
+      "features": [
+        "gvh",
+        "erl"
+      ],
+      "description": "Features indicating Golgi apparatus and endoplasmic reticulum localization."
+    },
+    {
+      "name": "Vacuole_Peroxisome_Localization",
+      "features": [
+        "vac",
+        "pox"
+      ],
+      "description": "Features associated with vacuole and peroxisome compartments."
+    },
+    {
+      "name": "Nucleus_Alm_Localization",
+      "features": [
+        "nuc",
+        "alm"
+      ],
+      "description": "Features describing nuclear localization and the ALM protein family."
+    }
+  ],
+  "reasoning": "The eight yeast features are binary indicators of protein presence in specific cellular compartments. Grouping them by related organelles yields four coherent concepts, each containing at least two features and covering all attributes.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:07:01.151665+00:00",
+  "success": true,
+  "error": null
+}

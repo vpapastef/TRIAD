@@ -1,0 +1,43 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Mitochondria_Vacuole",
+      "features": [
+        "mit",
+        "vac"
+      ],
+      "description": "Features related to mitochondrial and vacuolar localization."
+    },
+    {
+      "name": "Nucleus_ER",
+      "features": [
+        "nuc",
+        "erl"
+      ],
+      "description": "Features indicating nuclear and endoplasmic reticulum lumen localization."
+    },
+    {
+      "name": "Golgi_Peroxisome",
+      "features": [
+        "gvh",
+        "pox"
+      ],
+      "description": "Features associated with Golgi vesicle and peroxisome localization."
+    },
+    {
+      "name": "Misc_Protein_Scores",
+      "features": [
+        "mcg",
+        "alm"
+      ],
+      "description": "General protein scoring metrics not tied to a specific organelle."
+    }
+  ],
+  "reasoning": "The eight yeast features describe protein localization to specific organelles. They naturally split into four pairs: mit and vac (mitochondria/vacuole), nuc and erl (nucleus/ER lumen), gvh and pox (Golgi/peroxisome), and mcg and alm (general scoring metrics). Each concept contains at least two features and together cover all features.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:06:53.276661+00:00",
+  "success": true,
+  "error": null
+}

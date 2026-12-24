@@ -1,0 +1,48 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Alcohol_and_Acid",
+      "features": [
+        "Alcohol",
+        "Malicacid"
+      ],
+      "description": "Core alcohol level and primary organic acid (malic acid) influencing wine's strength and taste."
+    },
+    {
+      "name": "Ash_and_Alkalinity",
+      "features": [
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium"
+      ],
+      "description": "Measures of residual ash, its alkalinity, and magnesium content reflecting mineral composition."
+    },
+    {
+      "name": "Phenolic_Compounds",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Phenolic constituents including total phenols, flavanoids, non-flavanoid phenols, and proanthocyanins that affect bitterness and antioxidant properties."
+    },
+    {
+      "name": "Color_and_Flavor",
+      "features": [
+        "Color_intensity",
+        "Hue",
+        "0D280_0D315_of_diluted_wines",
+        "Proline"
+      ],
+      "description": "Attributes related to wine color intensity, hue, absorbance ratio, and proline content influencing visual and flavor characteristics."
+    }
+  ],
+  "reasoning": "The 13 chemical features naturally split into four coherent groups: alcohol and acid, ash/mineral content, phenolic compounds, and color/flavor attributes. Each group contains at least two features and covers a distinct physical/chemical aspect of the wine.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:10:14.007670+00:00",
+  "success": true,
+  "error": null
+}

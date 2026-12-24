@@ -1,0 +1,62 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "description": "Basic patient demographic information."
+    },
+    {
+      "name": "Thyroid_Medication_and_Therapy",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Current thyroid-related medications and treatments."
+    },
+    {
+      "name": "Clinical_Symptoms_and_Conditions",
+      "features": [
+        "sick",
+        "pregnant",
+        "psych",
+        "goitre",
+        "tumor",
+        "hypopituitary"
+      ],
+      "description": "Observed clinical conditions and symptoms relevant to thyroid health."
+    },
+    {
+      "name": "Thyroid_Status_Queries_and_Surgery",
+      "features": [
+        "thyroid_surgery",
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Procedural history and patient-reported thyroid status queries."
+    },
+    {
+      "name": "Hormone_Lab_Results",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Laboratory measurements of thyroid hormone levels and related indices."
+    }
+  ],
+  "reasoning": "The 21 features naturally separate into five coherent groups: demographics, medication/therapy, clinical symptoms, procedural/status queries, and hormone lab results. Each group contains at least two features and together they cover the entire feature set without overlap.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T15:08:55.509272+00:00",
+  "success": true,
+  "error": null
+}

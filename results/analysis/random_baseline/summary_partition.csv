@@ -1,0 +1,3 @@
+metric,rate,rate_record_level,n_records,n_datasets
+observed,0.6896000000000001,0.6896,1250,25
+random_partition_top,0.996688,0.9966880000000001,1250,25

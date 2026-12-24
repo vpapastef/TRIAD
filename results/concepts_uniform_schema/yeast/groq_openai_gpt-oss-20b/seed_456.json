@@ -1,0 +1,37 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Metabolic_Genes",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm"
+      ],
+      "description": "Expression of genes involved in metabolic processes."
+    },
+    {
+      "name": "Mitochondrial_and_Endoplasmic_Reticulum_Genes",
+      "features": [
+        "mit",
+        "erl"
+      ],
+      "description": "Expression of genes associated with mitochondria and endoplasmic reticulum."
+    },
+    {
+      "name": "Vacuole_Peroxisome_and_Nucleus_Genes",
+      "features": [
+        "vac",
+        "pox",
+        "nuc"
+      ],
+      "description": "Expression of genes linked to vacuole, peroxisome, and nucleus."
+    }
+  ],
+  "reasoning": "Grouped by subcellular function: metabolic genes, organelle-specific genes, and a combined group for vacuole, peroxisome, and nucleus to avoid singletons.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:45:12.914756+00:00",
+  "success": true,
+  "error": null
+}

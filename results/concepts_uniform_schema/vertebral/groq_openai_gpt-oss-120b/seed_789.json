@@ -1,0 +1,29 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Parameters",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "sacral_slope",
+        "pelvic_radius"
+      ],
+      "description": "Geometric and angular measurements describing pelvic orientation and shape."
+    },
+    {
+      "name": "Spinal_Alignment",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Metrics related to lumbar curvature and vertebral slippage."
+    }
+  ],
+  "reasoning": "Pelvic_* features (incidence, tilt, slope, radius) describe the pelvis geometry, so they form one concept. Lumbar lordosis angle and degree of spondylolisthesis pertain to spinal alignment and pathology, forming a second concept. This yields two coherent groups, each with at least two features, satisfying the required concept count.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:06:07.166106+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,19 @@
+{
+  "name": "pima_diabetes",
+  "source": "UCI/Kaggle",
+  "description": "Pima Indians diabetes - diabetic cases as anomalies",
+  "n_samples": 768,
+  "n_features": 8,
+  "feature_names": [
+    "n_pregnancies",
+    "glucose",
+    "blood_pressure",
+    "skin_thickness",
+    "insulin",
+    "bmi",
+    "diabetes_pedigree_function",
+    "age"
+  ],
+  "target_name": "target",
+  "anomaly_ratio": 0.3489583333333333
+}

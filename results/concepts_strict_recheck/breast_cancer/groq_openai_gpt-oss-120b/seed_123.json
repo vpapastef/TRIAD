@@ -1,0 +1,59 @@
+{
+  "dataset": "breast_cancer",
+  "concepts": [
+    {
+      "name": "Size_Metrics",
+      "features": [
+        "mean radius",
+        "radius error",
+        "worst radius",
+        "mean perimeter",
+        "perimeter error",
+        "worst perimeter",
+        "mean area",
+        "area error",
+        "worst area"
+      ],
+      "description": "Measurements related to overall tumor size, including radius, perimeter and area in their mean, error and worst forms."
+    },
+    {
+      "name": "Texture_Metrics",
+      "features": [
+        "mean texture",
+        "texture error",
+        "worst texture"
+      ],
+      "description": "Texture-related measurements capturing variation in pixel intensity, provided as mean, error and worst values."
+    },
+    {
+      "name": "Shape_Metrics",
+      "features": [
+        "mean smoothness",
+        "smoothness error",
+        "worst smoothness",
+        "mean compactness",
+        "compactness error",
+        "worst compactness",
+        "mean concavity",
+        "concavity error",
+        "worst concavity",
+        "mean concave points",
+        "concave points error",
+        "worst concave points",
+        "mean symmetry",
+        "symmetry error",
+        "worst symmetry",
+        "mean fractal dimension",
+        "fractal dimension error",
+        "worst fractal dimension"
+      ],
+      "description": "Shape and border characteristics of the tumor, covering smoothness, compactness, concavity, concave points, symmetry and fractal dimension across mean, error and worst measurements."
+    }
+  ],
+  "reasoning": "The 30 features naturally fall into three physical domains: size (radius, perimeter, area), texture, and shape (smoothness, compactness, concavity, concave points, symmetry, fractal dimension). Grouping by these domains keeps related quantities together while satisfying the requirement that each concept contains at least two features and that every feature appears exactly once.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T15:09:23.476144+00:00",
+  "success": true,
+  "error": null
+}

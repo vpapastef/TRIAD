@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Shape_Parameters",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize"
+      ],
+      "description": "Basic geometric dimensions of the particle track."
+    },
+    {
+      "name": "Concentration_Measures",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Quantifies energy or density concentration characteristics."
+    },
+    {
+      "name": "Third_Moments_And_Asymmetry",
+      "features": [
+        "fM3Long",
+        "fM3Trans",
+        "fAsym"
+      ],
+      "description": "Third moments (longitudinal/transverse) and asymmetry in particle distribution."
+    },
+    {
+      "name": "Distribution_Parameters",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Shape parameter (alpha) and spatial distance metric for distribution analysis."
+    }
+  ],
+  "reasoning": "Grouped by physical interpretation: shape (length/width/size), concentration (conc variants), third moments/asymmetry (M3 and asymmetry), and distribution parameters (alpha/distance). All features are assigned to semantically coherent subsystems with 2-3 features per concept.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:13:36.352327+00:00",
+  "success": true,
+  "error": null
+}

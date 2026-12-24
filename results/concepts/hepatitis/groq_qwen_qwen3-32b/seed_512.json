@@ -1,0 +1,66 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Patient age and gender information."
+    },
+    {
+      "name": "Treatment_Therapies",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Medications administered for hepatitis treatment."
+    },
+    {
+      "name": "General_Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "Common non-specific symptoms reported by patients."
+    },
+    {
+      "name": "Liver_Physical_Exam",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable"
+      ],
+      "description": "Physical examination findings of liver and spleen size/consistency."
+    },
+    {
+      "name": "Portal_Hypertension_Signs",
+      "features": [
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Clinical signs associated with portal hypertension and liver decompensation."
+    },
+    {
+      "name": "Liver_Function_Tests",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Biochemical markers and histological assessment of liver function and damage."
+    }
+  ],
+  "reasoning": "Features were grouped based on clinical relevance: demographics (Age/Sex), treatment regimens (Steroid/Antivirals), general symptoms (Fatigue/Malaise/Anorexia), physical exam findings (Liver/Spleen), portal hypertension indicators (Spiders/Ascites/Varices), and laboratory tests (Bilirubin/Alk Phosphate/Sgot/Albumin/Protime) plus histological diagnosis. All features are accounted for with no overlaps.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:09:52.091251+00:00",
+  "success": true,
+  "error": null
+}

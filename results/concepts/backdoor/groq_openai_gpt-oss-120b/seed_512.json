@@ -1,0 +1,84 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Basic_Connection_Info",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "rate"
+      ],
+      "description": "Fundamental attributes describing the connection protocol, duration, service type, state, and average packet rate."
+    },
+    {
+      "name": "Traffic_Volume_Metrics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "smean",
+        "dmean",
+        "sinpkt",
+        "dinpkt"
+      ],
+      "description": "Counts and byte totals for source and destination traffic, including mean packet sizes and inbound packet counts."
+    },
+    {
+      "name": "Timing_and_Reliability",
+      "features": [
+        "sttl",
+        "dttl",
+        "sjit",
+        "djit",
+        "tcprtt",
+        "synack",
+        "ackdat"
+      ],
+      "description": "TTL values, jitter, round\u2011trip time, and TCP handshake timing indicators that reflect connection timing and reliability."
+    },
+    {
+      "name": "Load_Loss_and_Window",
+      "features": [
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "swin",
+        "dwin"
+      ],
+      "description": "Load and loss percentages and TCP window size statistics for both source and destination directions."
+    },
+    {
+      "name": "Content_and_Contextual_Flags",
+      "features": [
+        "trans_depth",
+        "response_body_len",
+        "stcpb",
+        "dtcpb",
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_sm_ips_ports"
+      ],
+      "description": "Payload depth, response size, TCP byte counts, various connection timestamps, protocol\u2011specific commands, and flags indicating suspicious IP/port combinations."
+    }
+  ],
+  "reasoning": "The 42 features were grouped into five semantically coherent concepts: basic connection metadata, traffic volume statistics, timing/reliability metrics, load/loss/window parameters, and content/contextual flags. Each feature appears exactly once, every concept contains at least two features, and the number of concepts (5) fits the recommended range for a dataset of this size.",
+  "seed": 512,
+  "model": "openrouter:openai/gpt-oss-120b",
+  "generated_at": "2026-08-31T17:29:27.411626+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

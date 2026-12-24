@@ -1,0 +1,60 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Patient age and gender information."
+    },
+    {
+      "name": "Treatment_Medications",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Medications administered for treatment."
+    },
+    {
+      "name": "General_Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "Common systemic symptoms reported by patients."
+    },
+    {
+      "name": "Liver_Spleen_Physical_Findings",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Physical examination findings related to liver and spleen enlargement/abnormalities."
+    },
+    {
+      "name": "Liver_Function_Tests",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Biochemical and histological indicators of liver function and damage."
+    }
+  ],
+  "reasoning": "Features were grouped by clinical relevance: demographics, treatment medications, systemic symptoms, physical exam findings, and laboratory/histological markers of liver function. Histology was included in liver function tests as it provides direct tissue-level assessment complementary to biochemical markers.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:09:25.138773+00:00",
+  "success": true,
+  "error": null
+}

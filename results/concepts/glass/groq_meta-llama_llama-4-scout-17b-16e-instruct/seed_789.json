@@ -1,0 +1,32 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Refractive_Index_and_Metals",
+      "features": [
+        "RI",
+        "Na",
+        "Mg",
+        "Al",
+        "Fe"
+      ],
+      "description": "Refractive index and metallic element compositions."
+    },
+    {
+      "name": "Silicon_and_Alkaline_Earth_Metals",
+      "features": [
+        "Si",
+        "K",
+        "Ca",
+        "Ba"
+      ],
+      "description": "Silicon and alkaline earth metal compositions."
+    }
+  ],
+  "reasoning": "The features group into two concepts based on their chemical categories: one for refractive index and metallic elements, and another for silicon and alkaline earth metals.",
+  "seed": 789,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:01:10.207412+00:00",
+  "success": true,
+  "error": null
+}

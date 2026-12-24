@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymph Node Changes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "changes in lym"
+      ],
+      "description": "Changes in lymph nodes."
+    },
+    {
+      "name": "Node Defects and Structure",
+      "features": [
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru"
+      ],
+      "description": "Defects and changes in lymph node structure."
+    },
+    {
+      "name": "Lymphatic Flow and Blockages",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass"
+      ],
+      "description": "Lymphatic flow and blockage characteristics."
+    },
+    {
+      "name": "Lymphatic System Function",
+      "features": [
+        "extravasates",
+        "regeneration of",
+        "early uptake in",
+        "special forms",
+        "dislocation of",
+        "exclusion of no",
+        "no. of nodes in"
+      ],
+      "description": "Functional characteristics of the lymphatic system."
+    }
+  ],
+  "reasoning": "The 18 features grouped into 4 concepts based on their physical or domain meaning. The concepts cover lymph node changes, node defects and structure, lymphatic flow and blockages, and overall lymphatic system function.",
+  "seed": 456,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:03:17.743689+00:00",
+  "success": true,
+  "error": null
+}

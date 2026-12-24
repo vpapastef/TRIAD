@@ -1,0 +1,74 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum"
+      ],
+      "description": "Minimum and maximum coordinates defining the object's bounding rectangle."
+    },
+    {
+      "name": "Perimeter_and_Length",
+      "features": [
+        "X_Perimeter",
+        "Y_Perimeter",
+        "Length_of_Conveyer"
+      ],
+      "description": "Perimeter measurements along X and Y axes and the conveyor length."
+    },
+    {
+      "name": "Area_and_Log",
+      "features": [
+        "Pixels_Areas",
+        "LogOfAreas",
+        "SigmoidOfAreas"
+      ],
+      "description": "Pixel area measurements and their logarithmic transformations."
+    },
+    {
+      "name": "Luminosity_Metrics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Overall luminosity statistics and index."
+    },
+    {
+      "name": "Indices",
+      "features": [
+        "Edges_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_X_Index",
+        "Outside_Global_Index",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "Orientation_Index",
+        "Square_Index",
+        "Empty_Index"
+      ],
+      "description": "Various spatial and shape indices derived from edge and global characteristics."
+    },
+    {
+      "name": "Steel_Properties",
+      "features": [
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Steel type flags and plate thickness."
+    }
+  ],
+  "reasoning": "The 27 features were grouped into six coherent concepts based on spatial geometry, perimeter, area, luminosity, indices, and steel properties, ensuring each concept contains at least two features and all features are assigned.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:11:12.873420+00:00",
+  "success": true,
+  "error": null
+}

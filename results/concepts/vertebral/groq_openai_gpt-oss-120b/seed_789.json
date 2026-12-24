@@ -1,0 +1,29 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Geometry",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "sacral_slope",
+        "pelvic_radius"
+      ],
+      "description": "Geometric and angular measurements describing the pelvis orientation and size."
+    },
+    {
+      "name": "Spinal_Alignment",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Parameters reflecting lumbar curvature and vertebral slippage."
+    }
+  ],
+  "reasoning": "The six vertebral features naturally split into two domains: pelvic geometry, which includes incidence, tilt, sacral slope and radius, and spinal alignment, which captures lumbar lordosis and spondylolisthesis. Each concept contains at least two features, satisfying the grouping rules.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:09:04.272144+00:00",
+  "success": true,
+  "error": null
+}

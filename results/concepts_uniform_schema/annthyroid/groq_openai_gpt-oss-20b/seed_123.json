@@ -1,0 +1,56 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics_and_Health_Status",
+      "features": [
+        "age",
+        "sex",
+        "sick",
+        "pregnant"
+      ],
+      "description": "Patient demographic and general health indicators."
+    },
+    {
+      "name": "Thyroid_Treatment_and_Medication",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "lithium",
+        "I131_treatment",
+        "thyroid_surgery"
+      ],
+      "description": "History of thyroid-related treatments and medications."
+    },
+    {
+      "name": "Thyroid_Condition_and_History",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Clinical indicators of thyroid disease and related conditions."
+    },
+    {
+      "name": "Thyroid_Lab_Measurements",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Laboratory measurements of thyroid function."
+    }
+  ],
+  "reasoning": "Grouped features by patient demographics, treatment history, clinical condition, and lab measurements to provide coherent subsystem explanations for anomaly alerts.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:07:12.543172+00:00",
+  "success": true,
+  "error": null
+}

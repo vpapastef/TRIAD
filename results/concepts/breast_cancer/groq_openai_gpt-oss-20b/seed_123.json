@@ -1,0 +1,59 @@
+{
+  "dataset": "breast_cancer",
+  "concepts": [
+    {
+      "name": "Size_Measures",
+      "features": [
+        "mean radius",
+        "radius error",
+        "worst radius",
+        "mean perimeter",
+        "perimeter error",
+        "worst perimeter",
+        "mean area",
+        "area error",
+        "worst area"
+      ],
+      "description": "Measurements related to the overall size of the tumor."
+    },
+    {
+      "name": "Shape_Measures",
+      "features": [
+        "mean smoothness",
+        "smoothness error",
+        "worst smoothness",
+        "mean compactness",
+        "compactness error",
+        "worst compactness",
+        "mean concavity",
+        "concavity error",
+        "worst concavity",
+        "mean concave points",
+        "concave points error",
+        "worst concave points",
+        "mean symmetry",
+        "symmetry error",
+        "worst symmetry",
+        "mean fractal dimension",
+        "fractal dimension error",
+        "worst fractal dimension"
+      ],
+      "description": "Measurements describing the shape and surface irregularity of the tumor."
+    },
+    {
+      "name": "Texture_Measures",
+      "features": [
+        "mean texture",
+        "texture error",
+        "worst texture"
+      ],
+      "description": "Measurements of the tumor surface texture."
+    }
+  ],
+  "reasoning": "The 30 features are grouped into three concepts based on physical meaning: size (radius, perimeter, area), shape (smoothness, compactness, concavity, concave points, symmetry, fractal dimension), and texture. Each concept contains all mean, error, and worst variants of its physical quantities, ensuring every feature appears exactly once and each concept has at least two features.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:02:15.832658+00:00",
+  "success": true,
+  "error": null
+}

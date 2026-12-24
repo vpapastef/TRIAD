@@ -1,0 +1,29 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Area_and_Gradient_Metrics",
+      "features": [
+        "area",
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Measures of the lesion area and its gradient characteristics."
+    },
+    {
+      "name": "Intensity_Metrics",
+      "features": [
+        "gray_level",
+        "mean_square_intensity",
+        "contrast"
+      ],
+      "description": "Statistical descriptors of pixel intensity within the lesion."
+    }
+  ],
+  "reasoning": "The six features naturally separate into size/gradient-related metrics and intensity-related metrics, each containing at least two features.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T08:49:41.620153+00:00",
+  "success": true,
+  "error": null
+}

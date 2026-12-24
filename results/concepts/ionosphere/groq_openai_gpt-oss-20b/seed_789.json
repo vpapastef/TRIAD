@@ -1,0 +1,69 @@
+{
+  "dataset": "ionosphere",
+  "concepts": [
+    {
+      "name": "Pulse_1_4",
+      "features": [
+        "radar_pulse_1_real",
+        "radar_pulse_1_imag",
+        "radar_pulse_2_real",
+        "radar_pulse_2_imag",
+        "radar_pulse_3_real",
+        "radar_pulse_3_imag",
+        "radar_pulse_4_real",
+        "radar_pulse_4_imag"
+      ],
+      "description": "Real and imaginary components of radar pulses 1 through 4."
+    },
+    {
+      "name": "Pulse_5_8",
+      "features": [
+        "radar_pulse_5_real",
+        "radar_pulse_5_imag",
+        "radar_pulse_6_real",
+        "radar_pulse_6_imag",
+        "radar_pulse_7_real",
+        "radar_pulse_7_imag",
+        "radar_pulse_8_real",
+        "radar_pulse_8_imag"
+      ],
+      "description": "Real and imaginary components of radar pulses 5 through 8."
+    },
+    {
+      "name": "Pulse_9_12",
+      "features": [
+        "radar_pulse_9_real",
+        "radar_pulse_9_imag",
+        "radar_pulse_10_real",
+        "radar_pulse_10_imag",
+        "radar_pulse_11_real",
+        "radar_pulse_11_imag",
+        "radar_pulse_12_real",
+        "radar_pulse_12_imag"
+      ],
+      "description": "Real and imaginary components of radar pulses 9 through 12."
+    },
+    {
+      "name": "Pulse_13_17",
+      "features": [
+        "radar_pulse_13_real",
+        "radar_pulse_13_imag",
+        "radar_pulse_14_real",
+        "radar_pulse_14_imag",
+        "radar_pulse_15_real",
+        "radar_pulse_15_imag",
+        "radar_pulse_16_real",
+        "radar_pulse_16_imag",
+        "radar_pulse_17_real",
+        "radar_pulse_17_imag"
+      ],
+      "description": "Real and imaginary components of radar pulses 13 through 17."
+    }
+  ],
+  "reasoning": "The 34 features are grouped into four concepts, each covering a contiguous block of pulse numbers. Each concept contains both real and imaginary parts of the pulses, ensuring at least two features per concept and covering all features.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:13:19.082425+00:00",
+  "success": true,
+  "error": null
+}

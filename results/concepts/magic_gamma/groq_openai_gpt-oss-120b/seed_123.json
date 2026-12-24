@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Shape_Geometry",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize",
+        "fAsym"
+      ],
+      "description": "Geometric dimensions and asymmetry of the detected object."
+    },
+    {
+      "name": "Concentration_Metrics",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Measures of concentration or density within the event."
+    },
+    {
+      "name": "Moment_Descriptors",
+      "features": [
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Third-order moment descriptors capturing longitudinal and transverse shape characteristics."
+    },
+    {
+      "name": "Event_Angle_Distance",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Angular orientation and distance of the event from the detector origin."
+    }
+  ],
+  "reasoning": "Features were grouped by their physical meaning: length/width/size/asymmetry describe overall shape, fConc/fConc1 are concentration measures, fM3Long/fM3Trans are third\u2011order moment descriptors, and fAlpha/fDist relate to event orientation and distance. This yields four coherent concepts, each containing at least two features, covering all ten features without overlap.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:04:45.815835+00:00",
+  "success": true,
+  "error": null
+}

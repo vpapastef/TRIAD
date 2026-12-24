@@ -1,0 +1,50 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Fetal_Movement_and_Contraction",
+      "features": [
+        "FM",
+        "UC",
+        "AC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Measures related to fetal movement and uterine contraction characteristics, including contraction count, average contraction, and duration metrics."
+    },
+    {
+      "name": "Heart_Rate_Variability",
+      "features": [
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV",
+        "Width"
+      ],
+      "description": "Short- and long-term fetal heart rate variability metrics and related width measurement."
+    },
+    {
+      "name": "Statistical_Summary",
+      "features": [
+        "LB",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Summary statistics of the cardiotocography signal, including min, max, counts, mode, mean, median, variance, tendency, and lower bound."
+    }
+  ],
+  "reasoning": "The 21 features are grouped into three coherent concepts: fetal movement and uterine contraction, heart rate variability, and statistical summary, each containing at least two features and covering related physical or domain aspects.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T14:32:39.742810+00:00",
+  "success": true,
+  "error": null
+}

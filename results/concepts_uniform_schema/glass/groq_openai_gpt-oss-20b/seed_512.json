@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Optical_and_Metal_Oxides",
+      "features": [
+        "RI",
+        "Ba",
+        "Fe"
+      ],
+      "description": "Refractive index and heavy metal oxides influencing optical properties."
+    },
+    {
+      "name": "Silicon_and_Aluminum_Oxides",
+      "features": [
+        "Si",
+        "Al"
+      ],
+      "description": "Silicon and aluminum oxides forming the glass network."
+    },
+    {
+      "name": "Alkaline_Oxides",
+      "features": [
+        "Na",
+        "K",
+        "Ca",
+        "Mg"
+      ],
+      "description": "Alkali and alkaline earth metal oxides affecting glass composition."
+    }
+  ],
+  "reasoning": "The glass dataset contains nine elemental composition features. Grouping them by their role in glass chemistry yields three coherent concepts: (1) optical and heavy metal oxides (RI, Ba, Fe) that affect refractive index; (2) silicon and aluminum oxides (Si, Al) that form the silicate network; and (3) alkali/alkaline\u2011earth oxides (Na, K, Ca, Mg) that modify the glass structure. Each concept contains at least two features and all features are covered exactly once.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:35:59.718130+00:00",
+  "success": true,
+  "error": null
+}

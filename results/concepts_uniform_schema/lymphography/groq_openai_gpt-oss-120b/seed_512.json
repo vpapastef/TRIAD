@@ -1,0 +1,48 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Flow_Characteristics",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates",
+        "early uptake in",
+        "regeneration of"
+      ],
+      "description": "Features describing the patency, blockage, bypass, extravasation and early uptake behavior of the lymphatic vessels."
+    },
+    {
+      "name": "Node_Size_and_Count",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "no. of nodes in"
+      ],
+      "description": "Features that capture the size (diminished or enlarged) and the number of lymph nodes observed."
+    },
+    {
+      "name": "Node_Structural_Changes",
+      "features": [
+        "changes in lym",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "special forms",
+        "dislocation of",
+        "exclusion of no"
+      ],
+      "description": "Features related to morphological alterations, defects, displacements and special structural forms of lymph nodes."
+    }
+  ],
+  "reasoning": "The 19 features naturally split into three coherent groups: (1) characteristics of lymphatic flow and blockage, (2) metrics of node size and quantity, and (3) detailed structural alterations of nodes. Each concept contains at least two features and no feature appears in more than one concept.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:03:22.828554+00:00",
+  "success": true,
+  "error": null
+}

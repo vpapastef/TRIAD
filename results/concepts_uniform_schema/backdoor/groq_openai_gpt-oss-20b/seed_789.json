@@ -1,0 +1,83 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Flow_Statistics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sload",
+        "dload",
+        "smean",
+        "dmean",
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "Aggregated packet and byte counts, load, mean rates, and depth of the flow."
+    },
+    {
+      "name": "Timing_and_Jitter",
+      "features": [
+        "dur",
+        "sttl",
+        "dttl",
+        "sjit",
+        "djit",
+        "swin",
+        "dwin",
+        "tcprtt"
+      ],
+      "description": "Duration, TTLs, jitter, window sizes, and round-trip time metrics."
+    },
+    {
+      "name": "Packet_Loss_and_Flags",
+      "features": [
+        "sloss",
+        "dloss",
+        "stcpb",
+        "dtcpb",
+        "synack",
+        "ackdat"
+      ],
+      "description": "Packet loss counts and TCP flag indicators such as SYN/ACK and data acknowledgment."
+    },
+    {
+      "name": "Connection_Identifiers",
+      "features": [
+        "proto",
+        "service",
+        "state",
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst"
+      ],
+      "description": "Protocol, service, state, and various connection-level identifiers and time-to-live metrics."
+    },
+    {
+      "name": "Application_Specific",
+      "features": [
+        "sinpkt",
+        "dinpkt",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Application-layer indicators including FTP login status, FTP commands, HTTP methods, and port-based flags."
+    }
+  ],
+  "reasoning": "Features grouped into five concepts based on flow-level statistics, timing/jitter, packet loss/TCP flags, connection identifiers, and application-layer indicators.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-09-01T09:08:39.980104+00:00",
+  "success": true,
+  "error": null
+}

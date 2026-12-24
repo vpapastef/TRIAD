@@ -1,0 +1,31 @@
+{
+  "source": "UCI/ODDS",
+  "description": "Ann-Thyroid - hyperfunction and subnormal as anomaly",
+  "n_samples": 7200,
+  "n_features": 21,
+  "n_anomalies": 534,
+  "anomaly_ratio": 0.07416666666666667,
+  "feature_names": [
+    "age",
+    "sex",
+    "on_thyroxine",
+    "query_on_thyroxine",
+    "on_antithyroid_medication",
+    "sick",
+    "pregnant",
+    "thyroid_surgery",
+    "I131_treatment",
+    "query_hypothyroid",
+    "query_hyperthyroid",
+    "lithium",
+    "goitre",
+    "tumor",
+    "hypopituitary",
+    "psych",
+    "TSH",
+    "T3",
+    "TT4",
+    "T4U",
+    "FTI"
+  ]
+}

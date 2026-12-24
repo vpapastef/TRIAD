@@ -1,0 +1,57 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high"
+      ],
+      "description": "Geometric extents of the character's bounding rectangle."
+    },
+    {
+      "name": "First_Order_Moments",
+      "features": [
+        "x-bar",
+        "y-bar",
+        "onpix"
+      ],
+      "description": "Centroid coordinates and total pixel count, representing basic shape statistics."
+    },
+    {
+      "name": "Second_Order_Moments",
+      "features": [
+        "x2bar",
+        "y2bar",
+        "xybar"
+      ],
+      "description": "Central second\u2011order moments describing spread and covariance of pixel distribution."
+    },
+    {
+      "name": "Higher_Order_Moments",
+      "features": [
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Mixed third\u2011order moments capturing more complex shape characteristics."
+    },
+    {
+      "name": "Edge_Features",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Edge density and gradient statistics along horizontal and vertical directions."
+    }
+  ],
+  "reasoning": "The 16 features naturally split into five semantic groups: bounding box geometry, basic shape statistics (centroid and pixel count), second\u2011order moments, higher\u2011order mixed moments, and edge/gradient descriptors. Each group contains at least two related features and together they cover the entire feature set without overlap.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:03:02.176976+00:00",
+  "success": true,
+  "error": null
+}

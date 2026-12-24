@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Shape_Parameters",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize"
+      ],
+      "description": "Basic dimensional measurements of the particle shape."
+    },
+    {
+      "name": "Concentration_Metrics",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Concentration or density-related measurements of the particle."
+    },
+    {
+      "name": "Third_Moment_Features",
+      "features": [
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Third moment calculations along longitudinal and transverse axes."
+    },
+    {
+      "name": "Distribution_Characteristics",
+      "features": [
+        "fAsym",
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Asymmetry, alpha parameter, and distance measures describing the particle's distribution profile."
+    }
+  ],
+  "reasoning": "The features are grouped based on their physical interpretation: shape dimensions (fLength, fWidth, fSize), concentration metrics (fConc, fConc1), third-moment directional features (fM3Long, fM3Trans), and distribution characteristics (fAsym, fAlpha, fDist). This grouping aligns with domain-specific measurements of particle properties rather than statistical suffixes.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:13:10.646173+00:00",
+  "success": true,
+  "error": null
+}

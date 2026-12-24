@@ -1,0 +1,126 @@
+dataset,model,n_valid_seeds,n_target_seeds,success_rate
+annthyroid,Llama 3.3 70B,5,5,1.0
+annthyroid,Llama 4 Scout,5,5,1.0
+annthyroid,GPT-OSS 120B,5,5,1.0
+annthyroid,GPT-OSS 20B,5,5,1.0
+annthyroid,Qwen3 32B,5,5,1.0
+arrhythmia,Llama 3.3 70B,5,5,1.0
+arrhythmia,Llama 4 Scout,5,5,1.0
+arrhythmia,GPT-OSS 120B,5,5,1.0
+arrhythmia,GPT-OSS 20B,4,5,0.8
+arrhythmia,Qwen3 32B,0,5,0.0
+backdoor,Llama 3.3 70B,5,5,1.0
+backdoor,Llama 4 Scout,5,5,1.0
+backdoor,GPT-OSS 120B,5,5,1.0
+backdoor,GPT-OSS 20B,5,5,1.0
+backdoor,Qwen3 32B,5,5,1.0
+breast_cancer,Llama 3.3 70B,5,5,1.0
+breast_cancer,Llama 4 Scout,5,5,1.0
+breast_cancer,GPT-OSS 120B,5,5,1.0
+breast_cancer,GPT-OSS 20B,5,5,1.0
+breast_cancer,Qwen3 32B,5,5,1.0
+campaign,Llama 3.3 70B,5,5,1.0
+campaign,Llama 4 Scout,5,5,1.0
+campaign,GPT-OSS 120B,5,5,1.0
+campaign,GPT-OSS 20B,5,5,1.0
+campaign,Qwen3 32B,5,5,1.0
+cardiotocography,Llama 3.3 70B,5,5,1.0
+cardiotocography,Llama 4 Scout,5,5,1.0
+cardiotocography,GPT-OSS 120B,5,5,1.0
+cardiotocography,GPT-OSS 20B,5,5,1.0
+cardiotocography,Qwen3 32B,5,5,1.0
+census,Llama 3.3 70B,5,5,1.0
+census,Llama 4 Scout,5,5,1.0
+census,GPT-OSS 120B,5,5,1.0
+census,GPT-OSS 20B,5,5,1.0
+census,Qwen3 32B,5,5,1.0
+covertype,Llama 3.3 70B,5,5,1.0
+covertype,Llama 4 Scout,5,5,1.0
+covertype,GPT-OSS 120B,5,5,1.0
+covertype,GPT-OSS 20B,5,5,1.0
+covertype,Qwen3 32B,5,5,1.0
+donors,Llama 3.3 70B,5,5,1.0
+donors,Llama 4 Scout,5,5,1.0
+donors,GPT-OSS 120B,5,5,1.0
+donors,GPT-OSS 20B,5,5,1.0
+donors,Qwen3 32B,5,5,1.0
+fault,Llama 3.3 70B,5,5,1.0
+fault,Llama 4 Scout,5,5,1.0
+fault,GPT-OSS 120B,5,5,1.0
+fault,GPT-OSS 20B,5,5,1.0
+fault,Qwen3 32B,5,5,1.0
+glass,Llama 3.3 70B,0,5,0.0
+glass,Llama 4 Scout,5,5,1.0
+glass,GPT-OSS 120B,5,5,1.0
+glass,GPT-OSS 20B,5,5,1.0
+glass,Qwen3 32B,5,5,1.0
+hepatitis,Llama 3.3 70B,0,5,0.0
+hepatitis,Llama 4 Scout,5,5,1.0
+hepatitis,GPT-OSS 120B,5,5,1.0
+hepatitis,GPT-OSS 20B,5,5,1.0
+hepatitis,Qwen3 32B,5,5,1.0
+ionosphere,Llama 3.3 70B,5,5,1.0
+ionosphere,Llama 4 Scout,5,5,1.0
+ionosphere,GPT-OSS 120B,5,5,1.0
+ionosphere,GPT-OSS 20B,5,5,1.0
+ionosphere,Qwen3 32B,5,5,1.0
+letter,Llama 3.3 70B,5,5,1.0
+letter,Llama 4 Scout,5,5,1.0
+letter,GPT-OSS 120B,5,5,1.0
+letter,GPT-OSS 20B,5,5,1.0
+letter,Qwen3 32B,5,5,1.0
+lymphography,Llama 3.3 70B,5,5,1.0
+lymphography,Llama 4 Scout,5,5,1.0
+lymphography,GPT-OSS 120B,5,5,1.0
+lymphography,GPT-OSS 20B,5,5,1.0
+lymphography,Qwen3 32B,5,5,1.0
+magic_gamma,Llama 3.3 70B,5,5,1.0
+magic_gamma,Llama 4 Scout,5,5,1.0
+magic_gamma,GPT-OSS 120B,5,5,1.0
+magic_gamma,GPT-OSS 20B,5,5,1.0
+magic_gamma,Qwen3 32B,5,5,1.0
+mammography,Llama 3.3 70B,5,5,1.0
+mammography,Llama 4 Scout,5,5,1.0
+mammography,GPT-OSS 120B,5,5,1.0
+mammography,GPT-OSS 20B,5,5,1.0
+mammography,Qwen3 32B,5,5,1.0
+page_blocks,Llama 3.3 70B,5,5,1.0
+page_blocks,Llama 4 Scout,5,5,1.0
+page_blocks,GPT-OSS 120B,5,5,1.0
+page_blocks,GPT-OSS 20B,5,5,1.0
+page_blocks,Qwen3 32B,5,5,1.0
+pima_diabetes,Llama 3.3 70B,5,5,1.0
+pima_diabetes,Llama 4 Scout,5,5,1.0
+pima_diabetes,GPT-OSS 120B,5,5,1.0
+pima_diabetes,GPT-OSS 20B,5,5,1.0
+pima_diabetes,Qwen3 32B,5,5,1.0
+shuttle,Llama 3.3 70B,0,5,0.0
+shuttle,Llama 4 Scout,2,5,0.4
+shuttle,GPT-OSS 120B,5,5,1.0
+shuttle,GPT-OSS 20B,5,5,1.0
+shuttle,Qwen3 32B,5,5,1.0
+spambase,Llama 3.3 70B,5,5,1.0
+spambase,Llama 4 Scout,5,5,1.0
+spambase,GPT-OSS 120B,5,5,1.0
+spambase,GPT-OSS 20B,5,5,1.0
+spambase,Qwen3 32B,5,5,1.0
+vertebral,Llama 3.3 70B,0,5,0.0
+vertebral,Llama 4 Scout,5,5,1.0
+vertebral,GPT-OSS 120B,5,5,1.0
+vertebral,GPT-OSS 20B,5,5,1.0
+vertebral,Qwen3 32B,5,5,1.0
+wilt,Llama 3.3 70B,5,5,1.0
+wilt,Llama 4 Scout,5,5,1.0
+wilt,GPT-OSS 120B,5,5,1.0
+wilt,GPT-OSS 20B,5,5,1.0
+wilt,Qwen3 32B,5,5,1.0
+wine,Llama 3.3 70B,5,5,1.0
+wine,Llama 4 Scout,5,5,1.0
+wine,GPT-OSS 120B,5,5,1.0
+wine,GPT-OSS 20B,5,5,1.0
+wine,Qwen3 32B,5,5,1.0
+yeast,Llama 3.3 70B,5,5,1.0
+yeast,Llama 4 Scout,5,5,1.0
+yeast,GPT-OSS 120B,5,5,1.0
+yeast,GPT-OSS 20B,5,5,1.0
+yeast,Qwen3 32B,5,5,1.0

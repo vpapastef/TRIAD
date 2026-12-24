@@ -1,0 +1,29 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Structure_and_Angles",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "sacral_slope",
+        "pelvic_radius"
+      ],
+      "description": "Measurements of pelvic orientation and anatomical dimensions."
+    },
+    {
+      "name": "Spinal_Alignment",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Indicators of lower back curvature and vertebral slippage."
+    }
+  ],
+  "reasoning": "Pelvic_incidence, pelvic_tilt, sacral_slope, and pelvic_radius describe pelvic orientation and anatomical structure. Lumbar_lordosis_angle and degree_spondylolisthesis relate to spinal curvature and vertebral displacement, forming a distinct subsystem.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:27:44.767056+00:00",
+  "success": true,
+  "error": null
+}

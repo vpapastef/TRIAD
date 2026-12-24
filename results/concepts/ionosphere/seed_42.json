@@ -1,0 +1,55 @@
+{
+  "dataset": "ionosphere",
+  "seed": 42,
+  "concepts": [
+    {
+      "name": "Radar Signal Real Components",
+      "features": [
+        "radar_pulse_1_real",
+        "radar_pulse_2_real",
+        "radar_pulse_3_real",
+        "radar_pulse_4_real",
+        "radar_pulse_5_real",
+        "radar_pulse_6_real",
+        "radar_pulse_7_real",
+        "radar_pulse_8_real",
+        "radar_pulse_9_real",
+        "radar_pulse_10_real",
+        "radar_pulse_11_real",
+        "radar_pulse_12_real",
+        "radar_pulse_13_real",
+        "radar_pulse_14_real",
+        "radar_pulse_15_real",
+        "radar_pulse_16_real",
+        "radar_pulse_17_real"
+      ],
+      "description": "These features capture the real (in-phase) components of the 17 radar pulses. Anomalies in this group would indicate unusual behavior in the direct amplitude or strength of the reflected radar signal across the measurement sequence."
+    },
+    {
+      "name": "Radar Signal Imaginary Components",
+      "features": [
+        "radar_pulse_1_imag",
+        "radar_pulse_2_imag",
+        "radar_pulse_3_imag",
+        "radar_pulse_4_imag",
+        "radar_pulse_5_imag",
+        "radar_pulse_6_imag",
+        "radar_pulse_7_imag",
+        "radar_pulse_8_imag",
+        "radar_pulse_9_imag",
+        "radar_pulse_10_imag",
+        "radar_pulse_11_imag",
+        "radar_pulse_12_imag",
+        "radar_pulse_13_imag",
+        "radar_pulse_14_imag",
+        "radar_pulse_15_imag",
+        "radar_pulse_16_imag",
+        "radar_pulse_17_imag"
+      ],
+      "description": "These features capture the imaginary (quadrature) components of the 17 radar pulses. Anomalies in this group would indicate unusual behavior in the phase or reactive aspects of the reflected radar signal across the measurement sequence."
+    }
+  ],
+  "reasoning": "The features represent measurements from 17 radar pulses, each having a 'real' and an 'imaginary' component. Grouping all 'real' components together and all 'imaginary' components together creates two distinct semantic concepts. This approach is based on the fundamental domain meaning of complex signal representation, where real and imaginary parts often convey different physical information (e.g., amplitude/in-phase vs. phase/quadrature). Anomalies in the 'Real Components' would point to issues affecting the direct signal strength, while anomalies in the 'Imaginary Components' would suggest issues related to phase shifts or reactive properties of the ionosphere. This grouping satisfies all constraints: it creates 2 concepts (within the 2-6 range), each concept contains 17 features (more than 2), all 34 features are assigned, and the grouping is based on domain meaning rather than statistical properties or suffixes.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:22:06.299683+00:00"
+}

@@ -1,0 +1,86 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Bounding_Box_Dimensions",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum"
+      ],
+      "description": "Minimum and maximum coordinates defining the spatial extent of the object."
+    },
+    {
+      "name": "Area_Metrics",
+      "features": [
+        "Pixels_Areas",
+        "LogOfAreas",
+        "SigmoidOfAreas",
+        "Log_X_Index",
+        "Log_Y_Index"
+      ],
+      "description": "Quantitative measurements of area and logarithmic transformations of area-related features."
+    },
+    {
+      "name": "Perimeter_Measurements",
+      "features": [
+        "X_Perimeter",
+        "Y_Perimeter"
+      ],
+      "description": "Perimeter lengths along the X and Y axes."
+    },
+    {
+      "name": "Luminosity_Characteristics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Aggregate and extreme values of luminosity measurements."
+    },
+    {
+      "name": "Edge_and_Shape_Indices",
+      "features": [
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index"
+      ],
+      "description": "Indices quantifying edge density, shape regularity, and spatial distribution patterns."
+    },
+    {
+      "name": "Physical_Dimensions",
+      "features": [
+        "Length_of_Conveyer",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Physical measurements of the conveyer system and steel plate."
+    },
+    {
+      "name": "Steel_Type_Indicators",
+      "features": [
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400"
+      ],
+      "description": "Categorical indicators of the steel material type."
+    },
+    {
+      "name": "Orientation_and_Global_Outside_Index",
+      "features": [
+        "Orientation_Index",
+        "Outside_Global_Index"
+      ],
+      "description": "Indices related to object orientation and global spatial distribution."
+    }
+  ],
+  "reasoning": "Features were grouped by their physical/dimensional relationships (e.g., bounding box, perimeter), mathematical transformations (area metrics), categorical properties (steel type), and domain-specific indices (edge/shape, luminosity). Each concept captures a distinct subsystem or measurement type relevant to anomaly detection in steel plate manufacturing.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:05:58.982924+00:00",
+  "success": true,
+  "error": null
+}

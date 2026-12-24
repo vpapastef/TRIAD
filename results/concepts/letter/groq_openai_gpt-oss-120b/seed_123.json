@@ -1,0 +1,45 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Shape_and_Area",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high",
+        "onpix"
+      ],
+      "description": "Geometric bounding box coordinates and pixel count describing the overall size and position of the letter."
+    },
+    {
+      "name": "Moments",
+      "features": [
+        "x-bar",
+        "y-bar",
+        "x2bar",
+        "y2bar",
+        "xybar",
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Statistical moments of pixel distribution capturing shape characteristics."
+    },
+    {
+      "name": "Edge_Density",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Edge density metrics derived from horizontal and vertical edge detection."
+    }
+  ],
+  "reasoning": "Features were grouped by their physical meaning: bounding box geometry and pixel count form a size/area concept, the second\u2011order moments describe shape, and the edge\u2011related features capture edge density. This yields three coherent concepts covering all 16 features.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:03:22.661490+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,60 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Patient age and sex."
+    },
+    {
+      "name": "Treatment",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Medications administered."
+    },
+    {
+      "name": "Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "General patient symptoms."
+    },
+    {
+      "name": "Physical_Exam",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Physical examination findings related to liver and abdominal organs."
+    },
+    {
+      "name": "Laboratory",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Laboratory and histopathology results."
+    }
+  ],
+  "reasoning": "The 19 features are grouped into five clinically relevant concepts: Demographics, Treatment, Symptoms, Physical Exam, and Laboratory. Each concept contains at least two features and covers a distinct domain of hepatitis assessment.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:36:11.111279+00:00",
+  "success": true,
+  "error": null
+}

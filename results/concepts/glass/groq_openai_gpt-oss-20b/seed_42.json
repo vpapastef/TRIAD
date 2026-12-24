@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Optical_and_Chemical_Properties",
+      "features": [
+        "RI",
+        "Na",
+        "Mg",
+        "Ca"
+      ],
+      "description": "Refractive index and key cations affecting optical properties."
+    },
+    {
+      "name": "Silicate_Components",
+      "features": [
+        "Al",
+        "Si",
+        "K"
+      ],
+      "description": "Major silicate elements present in glass."
+    },
+    {
+      "name": "Trace_Elements",
+      "features": [
+        "Ba",
+        "Fe"
+      ],
+      "description": "Trace elements present in glass."
+    }
+  ],
+  "reasoning": "The nine glass composition features are grouped into three concepts: optical/chemical properties (RI, Na, Mg, Ca) that influence refractive index; silicate components (Al, Si, K) that form the glass matrix; and trace elements (Ba, Fe) that are present in small amounts.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:11:46.800047+00:00",
+  "success": true,
+  "error": null
+}

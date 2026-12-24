@@ -1,0 +1,45 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Personal_Demographics",
+      "features": [
+        "age",
+        "marital",
+        "education",
+        "job"
+      ],
+      "description": "Demographic attributes of the client."
+    },
+    {
+      "name": "Financial_Status",
+      "features": [
+        "balance",
+        "default",
+        "housing",
+        "loan"
+      ],
+      "description": "Financial standing and credit status."
+    },
+    {
+      "name": "Campaign_Interaction",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Details of the marketing campaign and client response."
+    }
+  ],
+  "reasoning": "The 16 features are grouped into three coherent concepts: personal demographics, financial status, and campaign interaction.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:06:06.133610+00:00",
+  "success": true,
+  "error": null
+}

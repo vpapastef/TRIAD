@@ -1,0 +1,86 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Spatial_Boundaries",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum"
+      ],
+      "description": "Minimum and maximum coordinates defining spatial boundaries in X and Y axes."
+    },
+    {
+      "name": "Shape_Measurements",
+      "features": [
+        "Pixels_Areas",
+        "X_Perimeter",
+        "Y_Perimeter"
+      ],
+      "description": "Quantitative metrics describing the shape and area of the object."
+    },
+    {
+      "name": "Luminosity_Stats",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity"
+      ],
+      "description": "Aggregate statistics of luminosity values across the object."
+    },
+    {
+      "name": "Conveyor_Steel_Specs",
+      "features": [
+        "Length_of_Conveyer",
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Physical and material specifications of the conveyor and steel plate."
+    },
+    {
+      "name": "Edge_Detection_Indices",
+      "features": [
+        "Edges_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_X_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_Global_Index"
+      ],
+      "description": "Indices derived from edge detection and spatial distribution analysis."
+    },
+    {
+      "name": "Transformed_Area_Metrics",
+      "features": [
+        "LogOfAreas",
+        "SigmoidOfAreas"
+      ],
+      "description": "Nonlinear transformations of area measurements for analytical modeling."
+    },
+    {
+      "name": "Log_Coordinates",
+      "features": [
+        "Log_X_Index",
+        "Log_Y_Index"
+      ],
+      "description": "Logarithmic transformations of coordinate-based indices."
+    },
+    {
+      "name": "Orientation_Luminosity",
+      "features": [
+        "Orientation_Index",
+        "Luminosity_Index"
+      ],
+      "description": "Derived metrics combining orientation and luminosity characteristics."
+    }
+  ],
+  "reasoning": "Features were grouped by physical/dimensional relationships: spatial boundaries (X/Y min/max), shape metrics (area/perimeter), luminosity statistics, steel/conveyor specs, edge detection indices, transformed area metrics, logarithmic coordinate indices, and orientation/luminosity composites. Each concept captures a distinct subsystem or analytical dimension relevant to anomaly detection.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:07:08.030360+00:00",
+  "success": true,
+  "error": null
+}

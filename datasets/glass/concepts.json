@@ -1,0 +1,25 @@
+{
+  "concepts": [
+    {
+      "name": "Optical_Property",
+      "features": [
+        "RI"
+      ],
+      "description": "Measures the refractive index of the glass, indicating how light propagates through the material. This is a key physical property."
+    },
+    {
+      "name": "Chemical_Composition",
+      "features": [
+        "Na",
+        "Mg",
+        "Al",
+        "Si",
+        "K",
+        "Ca",
+        "Ba",
+        "Fe"
+      ],
+      "description": "Represents the percentage by weight of various chemical elements present in the glass sample, defining its elemental makeup."
+    }
+  ]
+}

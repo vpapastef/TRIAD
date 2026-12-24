@@ -1,0 +1,51 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Personal demographic and socioeconomic characteristics of the client."
+    },
+    {
+      "name": "Financial_Status",
+      "features": [
+        "balance",
+        "housing",
+        "loan",
+        "default"
+      ],
+      "description": "Financial condition and credit-related attributes of the client."
+    },
+    {
+      "name": "Communication_Details",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration"
+      ],
+      "description": "Parameters describing the timing and method of communication attempts."
+    },
+    {
+      "name": "Campaign_History",
+      "features": [
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Metrics tracking past and ongoing marketing campaign interactions."
+    }
+  ],
+  "reasoning": "The features split into four coherent domains: personal demographics, financial status, communication timing/method, and campaign interaction history. Each group captures logically related attributes for subsystem-level anomaly detection.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:03:32.900764+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Spatial_Metrics",
+      "features": [
+        "area",
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Geometric and edge-related measurements describing region size and gradient characteristics."
+    },
+    {
+      "name": "Intensity_Statistics",
+      "features": [
+        "gray_level",
+        "mean_square_intensity",
+        "contrast"
+      ],
+      "description": "Statistical descriptors of pixel intensity within the region."
+    }
+  ],
+  "reasoning": "The six features naturally split into two groups: spatial/edge characteristics (area and gradient-based measures) and intensity-based statistics (gray level, mean square intensity, and contrast). Each concept contains at least two features and together cover all features.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:04:04.023057+00:00",
+  "success": true,
+  "error": null
+}

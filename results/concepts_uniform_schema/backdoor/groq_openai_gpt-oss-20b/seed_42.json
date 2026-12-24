@@ -1,0 +1,83 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Parameters",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "rate",
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "Basic connection attributes and overall traffic rate."
+    },
+    {
+      "name": "Packet_Statistics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "sttl",
+        "dttl",
+        "sload",
+        "dload",
+        "sinpkt",
+        "dinpkt"
+      ],
+      "description": "Counts and sizes of packets exchanged between source and destination."
+    },
+    {
+      "name": "Packet_Quality",
+      "features": [
+        "sloss",
+        "dloss",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "Quality metrics of packet transmission such as loss, jitter, window sizes, and TCP timing."
+    },
+    {
+      "name": "Connection_Traffic_Stats",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst"
+      ],
+      "description": "Aggregated connection-level statistics derived from traffic flows."
+    },
+    {
+      "name": "Protocol_Indicators",
+      "features": [
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Indicators related to specific protocols and suspicious activity flags."
+    }
+  ],
+  "reasoning": "The 42 features are grouped into five coherent concepts: Connection_Parameters for core connection attributes, Packet_Statistics for packet counts and sizes, Packet_Quality for loss/jitter/window/TCP timing metrics, Connection_Traffic_Stats for aggregated flow statistics, and Protocol_Indicators for protocol\u2011specific flags. Each concept contains at least two features and all features are uniquely assigned.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-09-01T09:07:45.550693+00:00",
+  "success": true,
+  "error": null
+}

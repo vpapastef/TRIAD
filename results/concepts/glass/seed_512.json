@@ -1,0 +1,30 @@
+{
+  "dataset": "glass",
+  "seed": 512,
+  "concepts": [
+    {
+      "name": "Core_Glass_Composition",
+      "features": [
+        "Si",
+        "Na",
+        "Ca",
+        "Mg",
+        "Al",
+        "K"
+      ],
+      "description": "This concept groups the primary chemical elements that constitute the bulk of most glass types, including the main glass former (Silicon) and common modifiers/stabilizers (Sodium, Calcium, Magnesium, Aluminum, Potassium). Anomalies here would indicate fundamental deviations in the glass's basic chemical structure."
+    },
+    {
+      "name": "Special_Additives_and_Optical_Index",
+      "features": [
+        "Ba",
+        "Fe",
+        "RI"
+      ],
+      "description": "This concept combines elements often added for specific purposes (e.g., Barium for optical properties, Iron as an impurity or colorant) with the Refractive Index (RI), a key optical property directly influenced by the overall composition. Anomalies in this group could point to specialized glass formulations or unusual optical characteristics."
+    }
+  ],
+  "reasoning": "The features represent the chemical composition (elements) and one physical property (Refractive Index) of glass. To create meaningful semantic concepts for anomaly detection, I grouped them based on their role in glass chemistry and properties. 'Core_Glass_Composition' includes the most common glass-forming and modifying elements, representing the fundamental structure. 'Special_Additives_and_Optical_Index' groups elements often added for specific effects (like Barium for optical properties, Iron as a colorant/impurity) with the Refractive Index, which is a direct physical consequence of the overall composition and often a target property for specialized glass. This split creates two distinct concepts, each with multiple features, and ensures all features are assigned, adhering to the specified constraints.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:18:50.008935+00:00"
+}

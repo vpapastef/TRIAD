@@ -1,0 +1,43 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Mitochondrial_Localization",
+      "features": [
+        "mcg",
+        "mit"
+      ],
+      "description": "Protein localization to mitochondrial compartments."
+    },
+    {
+      "name": "Vacuole_Related",
+      "features": [
+        "gvh",
+        "vac"
+      ],
+      "description": "Protein localization to vacuole and associated hydrolase pathways."
+    },
+    {
+      "name": "ER_and_Peroxisome",
+      "features": [
+        "erl",
+        "pox"
+      ],
+      "description": "Protein localization to endoplasmic reticulum and peroxisome compartments."
+    },
+    {
+      "name": "Nucleus_and_Cytoplasm",
+      "features": [
+        "alm",
+        "nuc"
+      ],
+      "description": "Protein localization to nucleus and cytoplasmic regions."
+    }
+  ],
+  "reasoning": "Grouped features by yeast cellular localization domains: mitochondrial (mcg, mit), vacuole-related (gvh, vac), endoplasmic reticulum/peroxisome (erl, pox), and nucleus/cytoplasm (alm, nuc). This reflects biological compartmentalization patterns in yeast cells.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:30:32.397137+00:00",
+  "success": true,
+  "error": null
+}

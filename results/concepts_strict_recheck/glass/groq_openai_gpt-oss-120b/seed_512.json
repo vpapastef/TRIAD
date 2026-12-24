@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Optical_Silicon",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silicon content, key determinants of glass optical behavior."
+    },
+    {
+      "name": "Alkali_Metals",
+      "features": [
+        "Na",
+        "K"
+      ],
+      "description": "Concentrations of alkali metals sodium and potassium."
+    },
+    {
+      "name": "Alkaline_Earth_Transition_Metals",
+      "features": [
+        "Mg",
+        "Al",
+        "Ca",
+        "Ba",
+        "Fe"
+      ],
+      "description": "Levels of alkaline earth and transition metals influencing glass structure."
+    }
+  ],
+  "reasoning": "The nine chemical features are grouped by their chemical role: RI with Si form the optical property concept, Na and K are the primary alkali metals, and the remaining Mg, Al, Ca, Ba, and Fe are alkaline earth or transition metals that affect glass network formation.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T15:08:17.977198+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Mitochondrial_Markers",
+      "features": [
+        "mcg",
+        "mit"
+      ],
+      "description": "Indicators of mitochondrial localization."
+    },
+    {
+      "name": "Nuclear_Markers",
+      "features": [
+        "nuc",
+        "gvh"
+      ],
+      "description": "Indicators of nuclear localization."
+    },
+    {
+      "name": "Peroxisomal_Markers",
+      "features": [
+        "pox",
+        "alm"
+      ],
+      "description": "Indicators of peroxisomal localization."
+    },
+    {
+      "name": "Endomembrane_Markers",
+      "features": [
+        "vac",
+        "erl"
+      ],
+      "description": "Indicators of vacuolar and endoplasmic reticulum localization."
+    }
+  ],
+  "reasoning": "The eight yeast features are grouped by subcellular localization: mitochondrial (mcg, mit), nuclear (nuc, gvh), peroxisomal (pox, alm), and endomembrane (vac, erl). Each concept contains at least two related features, satisfying the partitioning rules.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T15:16:45.456494+00:00",
+  "success": true,
+  "error": null
+}

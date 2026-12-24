@@ -1,0 +1,39 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Spatial_Geometry",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize",
+        "fDist"
+      ],
+      "description": "Physical dimensions and overall size of the gamma event."
+    },
+    {
+      "name": "Concentration_Metrics",
+      "features": [
+        "fConc",
+        "fConc1",
+        "fAsym"
+      ],
+      "description": "Measures of concentration and asymmetry of the energy deposition."
+    },
+    {
+      "name": "Higher_Order_Moments",
+      "features": [
+        "fM3Long",
+        "fM3Trans",
+        "fAlpha"
+      ],
+      "description": "Third\u2011order moment features describing longitudinal, transverse shape and orientation."
+    }
+  ],
+  "reasoning": "The ten features naturally split into three coherent groups: spatial geometry (length, width, size, distance), concentration metrics (two concentration measures and asymmetry), and higher\u2011order moments (longitudinal and transverse third moments plus the alpha angle). Each group contains at least two features and together they cover all features without overlap.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:04:39.050766+00:00",
+  "success": true,
+  "error": null
+}

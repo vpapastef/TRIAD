@@ -1,0 +1,44 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Radiator_Flow_Control",
+      "features": [
+        "radiator_flow_cmd",
+        "radiator_flow_rate",
+        "time_stamp"
+      ],
+      "description": "Commands and rates for radiator flow, including timestamp."
+    },
+    {
+      "name": "Freon_Flow_Control",
+      "features": [
+        "freon_flow_cmd",
+        "freon_flow_rate"
+      ],
+      "description": "Commands and rates for freon flow."
+    },
+    {
+      "name": "Radiator_Temperature",
+      "features": [
+        "radiator_evap_temp",
+        "radiator_cond_temp"
+      ],
+      "description": "Evaporator and condenser temperatures of the radiator."
+    },
+    {
+      "name": "Freon_Temperature",
+      "features": [
+        "freon_evap_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Evaporator and condenser temperatures of the freon system."
+    }
+  ],
+  "reasoning": "Grouped features by subsystem: radiator flow, freon flow, radiator temperature, freon temperature. time_stamp is attached to radiator flow control as it is the only timestamp feature.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:40:04.985244+00:00",
+  "success": true,
+  "error": null
+}

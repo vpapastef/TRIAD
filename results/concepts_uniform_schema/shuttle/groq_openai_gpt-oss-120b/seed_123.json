@@ -1,0 +1,32 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Radiator_System",
+      "features": [
+        "time_stamp",
+        "radiator_flow_cmd",
+        "radiator_flow_rate",
+        "radiator_evap_temp",
+        "radiator_cond_temp"
+      ],
+      "description": "Timestamp and all radiator\u2011related control commands, flow measurements, and temperature readings."
+    },
+    {
+      "name": "Freon_System",
+      "features": [
+        "freon_flow_cmd",
+        "freon_flow_rate",
+        "freon_evap_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Freon\u2011related flow commands, flow rates, and evaporator/condenser temperature measurements."
+    }
+  ],
+  "reasoning": "The dataset splits naturally into two subsystems: radiator and freon. Each subsystem includes its command, rate, and temperature sensors. The only remaining feature, time_stamp, is a global temporal marker and is attached to the radiator concept to avoid a singleton, yielding two coherent concepts with at least two features each.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:04:57.040239+00:00",
+  "success": true,
+  "error": null
+}

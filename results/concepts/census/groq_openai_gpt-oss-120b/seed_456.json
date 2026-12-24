@@ -1,0 +1,42 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country"
+      ],
+      "description": "Basic demographic attributes of the individual."
+    },
+    {
+      "name": "Socioeconomic_Status",
+      "features": [
+        "workclass",
+        "education",
+        "education_num",
+        "marital_status",
+        "occupation",
+        "relationship"
+      ],
+      "description": "Socio\u2011economic and household characteristics."
+    },
+    {
+      "name": "Financial_Activity",
+      "features": [
+        "capital_gain",
+        "capital_loss",
+        "hours_per_week"
+      ],
+      "description": "Financial earnings and work time indicators."
+    }
+  ],
+  "reasoning": "The features naturally split into three groups: demographic attributes, socio\u2011economic/household characteristics, and financial/work activity indicators. Each group contains at least two related features and together cover all 13 variables.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T19:59:42.084573+00:00",
+  "success": true,
+  "error": null
+}

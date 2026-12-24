@@ -1,0 +1,31 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Metabolic_Measures",
+      "features": [
+        "glucose",
+        "insulin",
+        "bmi",
+        "skin_thickness",
+        "blood_pressure"
+      ],
+      "description": "Measures related to glucose metabolism and body composition."
+    },
+    {
+      "name": "Risk_Factors",
+      "features": [
+        "n_pregnancies",
+        "age",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Demographic and family history factors influencing diabetes risk."
+    }
+  ],
+  "reasoning": "All eight features are partitioned into two coherent concepts, each containing at least two features. \"Metabolic_Measures\" groups physiological indicators of glucose regulation and body composition, while \"Risk_Factors\" aggregates reproductive history, age, and family pedigree information that contribute to diabetes risk.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T10:01:01.005793+00:00",
+  "success": true,
+  "error": null
+}

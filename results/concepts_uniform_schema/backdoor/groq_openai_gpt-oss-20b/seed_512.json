@@ -1,0 +1,83 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Timing",
+      "features": [
+        "dur",
+        "rate",
+        "tcprtt",
+        "trans_depth"
+      ],
+      "description": "Measures of connection duration and timing characteristics such as duration, data rate, round\u2011trip time, and transaction depth."
+    },
+    {
+      "name": "Packet_Statistics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "dwin",
+        "stcpb",
+        "dtcpb",
+        "ackdat",
+        "synack",
+        "smean",
+        "dmean"
+      ],
+      "description": "Detailed packet\u2011level statistics for source and destination, including packet counts, byte counts, load, loss, jitter, window sizes, TCP packet counts, acknowledgments, and mean packet sizes."
+    },
+    {
+      "name": "Network_TTL",
+      "features": [
+        "sttl",
+        "dttl",
+        "ct_state_ttl"
+      ],
+      "description": "Time\u2011to\u2011live values for source and destination packets and related state TTL counts."
+    },
+    {
+      "name": "Service_and_Protocol",
+      "features": [
+        "proto",
+        "service",
+        "state",
+        "is_ftp_login",
+        "is_sm_ips_ports",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "ct_srv_dst",
+        "ct_srv_src",
+        "response_body_len"
+      ],
+      "description": "Protocol and service identifiers, connection state flags, FTP login status, HTTP method counts, FTP command counts, service destination counts, and response body length."
+    },
+    {
+      "name": "Connection_Counts",
+      "features": [
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm"
+      ],
+      "description": "Counts of connections or flows over the last minute for various endpoints and ports."
+    }
+  ],
+  "reasoning": "The 42 features are grouped into five coherent concepts that reflect physical and domain meaning: timing, packet statistics, TTL, service/protocol details, and connection counts. Each concept contains at least two features and all features are uniquely assigned.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-09-01T09:08:35.970214+00:00",
+  "success": true,
+  "error": null
+}

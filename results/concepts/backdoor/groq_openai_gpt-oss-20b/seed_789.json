@@ -1,0 +1,84 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Identifiers",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "ct_srv_src",
+        "ct_srv_dst",
+        "ct_src_ltm",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_state_ttl",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Metadata about the connection, protocol, and service-level attributes."
+    },
+    {
+      "name": "Packet_Statistics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sinpkt",
+        "dinpkt",
+        "sbytes",
+        "dbytes"
+      ],
+      "description": "Counts and sizes of packets sent and received."
+    },
+    {
+      "name": "Traffic_Rate_and_Load",
+      "features": [
+        "rate",
+        "sload",
+        "dload",
+        "smean",
+        "dmean",
+        "sttl",
+        "dttl",
+        "swin",
+        "dwin",
+        "stcpb",
+        "dtcpb",
+        "tcprtt",
+        "synack",
+        "ackdat"
+      ],
+      "description": "Throughput, load, and timing metrics for the connection."
+    },
+    {
+      "name": "Loss_and_Jitter",
+      "features": [
+        "sloss",
+        "dloss",
+        "sjit",
+        "djit"
+      ],
+      "description": "Packet loss and jitter statistics for source and destination."
+    },
+    {
+      "name": "Application_Payload",
+      "features": [
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "Application-layer payload depth and response body length."
+    }
+  ],
+  "reasoning": "The 42 features were grouped into five concepts based on their domain semantics: Connection_Identifiers captures metadata about the connection and protocol; Packet_Statistics aggregates packet counts and sizes; Traffic_Rate_and_Load covers throughput, load, and timing metrics; Loss_and_Jitter groups packet loss and jitter statistics; Application_Payload contains application-layer depth and response size. Each concept has at least two features and all features are included exactly once.",
+  "seed": 789,
+  "model": "openrouter:openai/gpt-oss-20b",
+  "generated_at": "2026-08-31T17:31:08.984022+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

@@ -1,0 +1,38 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Radiator_Control",
+      "features": [
+        "radiator_flow_cmd",
+        "radiator_flow_rate"
+      ],
+      "description": "Command and actual flow rate for the radiator coolant."
+    },
+    {
+      "name": "Freon_Control",
+      "features": [
+        "freon_flow_cmd",
+        "freon_flow_rate"
+      ],
+      "description": "Command and actual flow rate for the Freon refrigerant."
+    },
+    {
+      "name": "Temperature_Measurements",
+      "features": [
+        "time_stamp",
+        "radiator_evap_temp",
+        "freon_evap_temp",
+        "radiator_cond_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Timestamped temperature readings from radiator and Freon evaporator and condenser."
+    }
+  ],
+  "reasoning": "All nine features are partitioned into three semantically coherent concepts, each containing at least two features. The control commands and rates are grouped separately for radiator and Freon, while all temperature measurements\u2014including the timestamp\u2014are grouped together to reflect their shared temporal context.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-22T11:22:42.591929+00:00",
+  "success": true,
+  "error": null
+}

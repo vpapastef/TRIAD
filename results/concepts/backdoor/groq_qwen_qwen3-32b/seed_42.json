@@ -1,0 +1,102 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Metadata",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "is_sm_ips_ports"
+      ],
+      "description": "Basic connection metadata including duration, protocol, service type, state, and IP/port symmetry."
+    },
+    {
+      "name": "Traffic_Volume",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes"
+      ],
+      "description": "Total packet and byte counts for source and destination."
+    },
+    {
+      "name": "Traffic_Load_and_Loss",
+      "features": [
+        "rate",
+        "sttl",
+        "dttl",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt"
+      ],
+      "description": "Traffic load metrics and packet loss rates for source and destination."
+    },
+    {
+      "name": "Network_Performance_Metrics",
+      "features": [
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat"
+      ],
+      "description": "Network performance indicators including jitter, window sizes, TCP timing, and handshake metrics."
+    },
+    {
+      "name": "Average_Packet_Size",
+      "features": [
+        "smean",
+        "dmean"
+      ],
+      "description": "Average packet sizes for source and destination traffic."
+    },
+    {
+      "name": "Application_Layer_Transactions",
+      "features": [
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "Application-layer transaction depth and response body length."
+    },
+    {
+      "name": "Connection_Counts_and_Timings",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst"
+      ],
+      "description": "Counts and timing metrics for connection states, services, and port interactions."
+    },
+    {
+      "name": "Application_Specific_Connections",
+      "features": [
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd"
+      ],
+      "description": "Application-specific connection flags for FTP and HTTP methods."
+    }
+  ],
+  "reasoning": "Features were grouped by their network and application-layer semantics. Connection metadata includes basic connection properties. Traffic volume/load metrics capture sender/receiver traffic patterns. Network performance metrics focus on timing and reliability. Application-specific features isolate protocol-level behaviors. Connection counts track temporal and service-specific interactions.",
+  "seed": 42,
+  "model": "openrouter:qwen/qwen3-32b",
+  "generated_at": "2026-08-31T17:30:02.255136+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

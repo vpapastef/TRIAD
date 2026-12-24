@@ -1,0 +1,39 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Geometry_Metrics",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize",
+        "fDist"
+      ],
+      "description": "Measurements of the object's size and spatial extent."
+    },
+    {
+      "name": "Concentration_Metrics",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Concentration values derived from the object's composition."
+    },
+    {
+      "name": "Shape_Moments",
+      "features": [
+        "fM3Long",
+        "fM3Trans",
+        "fAlpha",
+        "fAsym"
+      ],
+      "description": "Higher\u2011order shape descriptors capturing asymmetry and orientation."
+    }
+  ],
+  "reasoning": "Grouped features by physical meaning: geometry (size and distance), concentration (two related metrics), and shape moments (longitudinal/transverse moments, angle, and asymmetry). Each concept contains at least two features and all features are assigned exactly once.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T07:33:41.258795+00:00",
+  "success": true,
+  "error": null
+}

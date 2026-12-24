@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Shape_Metrics",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize"
+      ],
+      "description": "Basic geometric measurements of the gamma event."
+    },
+    {
+      "name": "Concentration_Metrics",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Measures of concentration or intensity of the gamma event."
+    },
+    {
+      "name": "Asymmetry_and_Moments",
+      "features": [
+        "fAsym",
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Metrics describing the asymmetry and higher moments of the gamma event distribution."
+    },
+    {
+      "name": "Orientation_and_Distance",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Orientation and distance metrics of the gamma event."
+    }
+  ],
+  "reasoning": "The features group into concepts based on related physical or geometric properties of the gamma events. Shape metrics include basic dimensions, concentration metrics relate to intensity, asymmetry and moments describe the distribution shape, and orientation and distance provide directional and spatial information.",
+  "seed": 456,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:03:54.273648+00:00",
+  "success": true,
+  "error": null
+}

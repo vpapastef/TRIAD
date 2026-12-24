@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Patient_History_and_Demographics",
+      "features": [
+        "n_pregnancies",
+        "age",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Reproductive history, age, and genetic risk factors for diabetes."
+    },
+    {
+      "name": "Metabolic_Profile",
+      "features": [
+        "glucose",
+        "insulin"
+      ],
+      "description": "Blood glucose levels and insulin regulation metrics."
+    },
+    {
+      "name": "Cardiovascular_and_Body_Metrics",
+      "features": [
+        "blood_pressure",
+        "bmi",
+        "skin_thickness"
+      ],
+      "description": "Blood pressure, body mass index, and subcutaneous fat measurements."
+    }
+  ],
+  "reasoning": "Grouped features by clinical relevance: patient history (pregnancies, age, genetics), metabolic indicators (glucose, insulin), and cardiovascular/body metrics (blood pressure, BMI, skin thickness). All features are included with no overlaps, and singleton concepts are avoided by merging related physiological measurements.",
+  "seed": 456,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:15:39.560063+00:00",
+  "success": true,
+  "error": null
+}

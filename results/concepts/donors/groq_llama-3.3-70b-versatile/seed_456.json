@@ -1,0 +1,40 @@
+{
+  "dataset": "donors",
+  "concepts": [
+    {
+      "name": "Donor_Referral_Status",
+      "features": [
+        "at_least_1_teacher_referred_donor",
+        "teacher_referred_count",
+        "non_teacher_referred_count",
+        "three_or_more_non_teacher_referred_donors",
+        "one_non_teacher_referred_donor_giving_100_plus"
+      ],
+      "description": "Features related to the referral status of donors."
+    },
+    {
+      "name": "Donation_Quality",
+      "features": [
+        "great_chat",
+        "great_messages_proportion",
+        "donation_from_thoughtful_donor"
+      ],
+      "description": "Features related to the quality of donations."
+    },
+    {
+      "name": "Project_Funding",
+      "features": [
+        "fully_funded",
+        "at_least_1_green_donation"
+      ],
+      "description": "Features related to the funding status of projects."
+    }
+  ],
+  "reasoning": "The features were grouped based on their relation to donor referral status, donation quality, and project funding status. Each group contains features that are semantically related, allowing for a clear understanding of the concepts.",
+  "seed": 456,
+  "model": "openrouter:meta-llama/llama-3.3-70b-instruct",
+  "generated_at": "2026-08-31T17:31:19.293712+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

@@ -1,0 +1,65 @@
+{
+  "dataset": "breast_cancer",
+  "concepts": [
+    {
+      "name": "Size_Metrics",
+      "features": [
+        "mean radius",
+        "radius error",
+        "worst radius",
+        "mean perimeter",
+        "perimeter error",
+        "worst perimeter",
+        "mean area",
+        "area error",
+        "worst area"
+      ],
+      "description": "Measurements related to overall tumor size and extent."
+    },
+    {
+      "name": "Texture_Metrics",
+      "features": [
+        "mean texture",
+        "texture error",
+        "worst texture"
+      ],
+      "description": "Statistical texture characteristics of the tumor."
+    },
+    {
+      "name": "Smoothness_Metrics",
+      "features": [
+        "mean smoothness",
+        "smoothness error",
+        "worst smoothness",
+        "mean compactness",
+        "compactness error",
+        "worst compactness",
+        "mean symmetry",
+        "symmetry error",
+        "worst symmetry",
+        "mean fractal dimension",
+        "fractal dimension error",
+        "worst fractal dimension"
+      ],
+      "description": "Features describing surface smoothness and regularity."
+    },
+    {
+      "name": "Complexity_Metrics",
+      "features": [
+        "mean concavity",
+        "concavity error",
+        "worst concavity",
+        "mean concave points",
+        "concave points error",
+        "worst concave points"
+      ],
+      "description": "Indicators of shape complexity and irregular contours."
+    }
+  ],
+  "reasoning": "Features were grouped by the physical property they describe: size (radius, perimeter, area), texture, smoothness/regularity, and shape complexity (concavity). Each concept contains all three statistical variants (mean, error, worst) for its properties, ensuring every feature appears once and each concept has at least two features.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T19:57:32.761753+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,78 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Network_Traffic_Characteristics",
+      "features": [
+        "dur",
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "Quantitative aspects of network traffic."
+    },
+    {
+      "name": "Connection_State_and_Properties",
+      "features": [
+        "proto",
+        "service",
+        "state",
+        "sttl",
+        "dttl",
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "Properties and states of network connections."
+    },
+    {
+      "name": "Flow_and_Session_Context",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst"
+      ],
+      "description": "Contextual information about flows and sessions."
+    },
+    {
+      "name": "Security_and_Application_Context",
+      "features": [
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Security and application-specific features."
+    }
+  ],
+  "reasoning": "The 41 features can be partitioned into 4 concepts based on their physical and domain meaning. Each concept groups related features, enabling focused analysis and explanation of anomaly-detection alerts.",
+  "seed": 456,
+  "model": "openrouter:meta-llama/llama-4-scout",
+  "generated_at": "2026-08-31T17:29:03.144845+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

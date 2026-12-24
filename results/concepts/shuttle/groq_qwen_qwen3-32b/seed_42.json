@@ -1,0 +1,38 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "System_Operational_Parameters",
+      "features": [
+        "time_stamp",
+        "radiator_flow_cmd",
+        "radiator_flow_rate",
+        "freon_flow_cmd",
+        "freon_flow_rate"
+      ],
+      "description": "Timestamp and flow control parameters for radiator and freon systems."
+    },
+    {
+      "name": "Radiator_Temperatures",
+      "features": [
+        "radiator_evap_temp",
+        "radiator_cond_temp"
+      ],
+      "description": "Evaporator and condenser temperatures of the radiator system."
+    },
+    {
+      "name": "Freon_Temperatures",
+      "features": [
+        "freon_evap_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Evaporator and condenser temperatures of the freon system."
+    }
+  ],
+  "reasoning": "The timestamp is grouped with flow commands and rates as operational parameters. Radiator and freon temperatures are separated into distinct concepts based on their system components.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:16:03.948102+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,60 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Patient_Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Basic demographic information of the patient."
+    },
+    {
+      "name": "Medications",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Medications administered to the patient."
+    },
+    {
+      "name": "Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "Subjective symptoms reported by the patient."
+    },
+    {
+      "name": "Physical_Exam_Findings",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Physical examination findings related to liver and abdominal abnormalities."
+    },
+    {
+      "name": "Liver_Function_Tests",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Blood tests and histology results assessing liver function and damage."
+    }
+  ],
+  "reasoning": "Features were grouped based on clinical relevance: demographics, medications, symptoms, physical exam findings, and liver function tests (including histology). Histology was merged with liver function tests as it provides diagnostic context for liver health.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:09:34.435673+00:00",
+  "success": true,
+  "error": null
+}

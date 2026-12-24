@@ -1,0 +1,25 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Cell_Location",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm",
+        "mit",
+        "erl",
+        "pox",
+        "vac",
+        "nuc"
+      ],
+      "description": "Measurements related to cell location."
+    }
+  ],
+  "reasoning": "Given the lack of clear categorization among the features, they are grouped into a single concept, Cell_Location, as they are all related to the location of the cell in the yeast dataset.",
+  "seed": 42,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-24T17:28:36.583716+00:00",
+  "success": true,
+  "error": null
+}

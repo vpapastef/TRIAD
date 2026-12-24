@@ -1,0 +1,20 @@
+{
+  "name": "shuttle",
+  "source": "OpenML/NASA",
+  "description": "NASA Shuttle - non-normal radiator states as anomaly",
+  "n_samples": 58000,
+  "n_features": 9,
+  "feature_names": [
+    "time_stamp",
+    "radiator_flow_cmd",
+    "radiator_flow_rate",
+    "freon_flow_cmd",
+    "freon_flow_rate",
+    "radiator_evap_temp",
+    "freon_evap_temp",
+    "radiator_cond_temp",
+    "freon_cond_temp"
+  ],
+  "target_name": "target",
+  "anomaly_ratio": 0.2140344827586207
+}

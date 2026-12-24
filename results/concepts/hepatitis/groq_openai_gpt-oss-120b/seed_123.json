@@ -1,0 +1,60 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Patient age and sex."
+    },
+    {
+      "name": "Treatment",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Medications administered for hepatitis."
+    },
+    {
+      "name": "Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "Reported clinical symptoms."
+    },
+    {
+      "name": "Physical_Exam",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Findings from physical examination of the abdomen and skin."
+    },
+    {
+      "name": "Lab_and_Histology",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Laboratory test results and histological assessment of liver tissue."
+    }
+  ],
+  "reasoning": "The features were grouped by their clinical domain: demographics, treatment, patient\u2011reported symptoms, physical examination findings, and laboratory/histology results. Each group contains at least two related features and together they cover all variables.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:02:05.758107+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Mitochondrial_Function",
+      "features": [
+        "mit",
+        "mcg"
+      ],
+      "description": "Features related to mitochondrial activity and concentration."
+    },
+    {
+      "name": "ER_and_Nuclear_Structures",
+      "features": [
+        "erl",
+        "nuc"
+      ],
+      "description": "Features associated with endoplasmic reticulum and nuclear components."
+    },
+    {
+      "name": "Peroxisome_Vacuole_Group",
+      "features": [
+        "pox",
+        "vac"
+      ],
+      "description": "Features linked to peroxisomal and vacuolar processes."
+    },
+    {
+      "name": "Membrane_Cellular_Structures",
+      "features": [
+        "alm",
+        "gvh"
+      ],
+      "description": "Features potentially related to cellular membrane or Golgi/vacuole hybrid structures."
+    }
+  ],
+  "reasoning": "The features were grouped based on likely organelle or cellular component associations. Mitochondrial (mit, mcg), endoplasmic reticulum/nuclear (erl, nuc), peroxisome/vacuole (pox, vac), and membrane/Golgi-related (alm, gvh) clusters align with yeast cellular biology domains.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:29:50.004144+00:00",
+  "success": true,
+  "error": null
+}

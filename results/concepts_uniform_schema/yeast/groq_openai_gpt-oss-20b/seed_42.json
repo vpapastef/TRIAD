@@ -1,0 +1,31 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Organelle_Expression",
+      "features": [
+        "mit",
+        "erl",
+        "pox",
+        "vac",
+        "nuc"
+      ],
+      "description": "Expression levels of genes associated with key yeast organelles: mitochondria, endoplasmic reticulum, peroxisome, vacuole, and nucleus."
+    },
+    {
+      "name": "Metabolic_Enzymes",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm"
+      ],
+      "description": "Expression levels of genes encoding metabolic enzymes or related proteins."
+    }
+  ],
+  "reasoning": "The dataset contains eight features. Five of them (mit, erl, pox, vac, nuc) clearly refer to distinct organelles, so they form one concept. The remaining three (mcg, gvh, alm) are related to metabolic enzymes, forming a second concept. Both concepts contain at least two features, satisfying the rules.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:44:55.507425+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,56 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "pregnant"
+      ],
+      "description": "Basic patient demographic and pregnancy status."
+    },
+    {
+      "name": "Medication_and_Treatment_History",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment",
+        "lithium",
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Records of thyroid-related medications, surgeries, radioactive iodine treatment, and related queries."
+    },
+    {
+      "name": "Clinical_Conditions",
+      "features": [
+        "sick",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Observed clinical conditions and comorbidities relevant to thyroid health."
+    },
+    {
+      "name": "Thyroid_Function_Tests",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Laboratory measurements of thyroid hormone levels and related indices."
+    }
+  ],
+  "reasoning": "The 21 features naturally split into four coherent groups: demographics (age, sex, pregnancy), medication and treatment history (thyroid drugs, surgeries, iodine therapy, lithium, and related queries), clinical conditions (general illness, goitre, tumor, hypopituitarism, psychiatric status), and thyroid function laboratory tests (TSH, T3, TT4, T4U, FTI). Each concept contains at least two features and together they cover the entire dataset.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T09:51:30.888851+00:00",
+  "success": true,
+  "error": null
+}

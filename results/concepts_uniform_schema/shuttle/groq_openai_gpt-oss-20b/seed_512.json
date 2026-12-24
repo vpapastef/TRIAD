@@ -1,0 +1,32 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Radiator_Subsystem",
+      "features": [
+        "time_stamp",
+        "radiator_flow_cmd",
+        "radiator_flow_rate",
+        "radiator_evap_temp",
+        "radiator_cond_temp"
+      ],
+      "description": "Radiator subsystem measurements and control commands, including timestamp."
+    },
+    {
+      "name": "Freon_Subsystem",
+      "features": [
+        "freon_flow_cmd",
+        "freon_flow_rate",
+        "freon_evap_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Freon coolant subsystem measurements and control commands."
+    }
+  ],
+  "reasoning": "Grouped features by physical subsystem: radiator and freon. The timestamp is attached to the radiator group to avoid a singleton concept, satisfying the rule that each concept has at least two features.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:40:02.438203+00:00",
+  "success": true,
+  "error": null
+}

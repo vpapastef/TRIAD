@@ -1,0 +1,31 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Gene_Expression",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm",
+        "mit",
+        "erl",
+        "pox"
+      ],
+      "description": "Measurements of gene expression levels."
+    },
+    {
+      "name": "Cellular_Processes",
+      "features": [
+        "vac",
+        "nuc"
+      ],
+      "description": "Measurements related to cellular processes and nucleus."
+    }
+  ],
+  "reasoning": "The eight features can be grouped into two coherent concepts. Gene_Expression includes six features likely related to gene expression levels, while Cellular_Processes includes two features related to cellular functions and the nucleus.",
+  "seed": 512,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:14:27.549898+00:00",
+  "success": true,
+  "error": null
+}

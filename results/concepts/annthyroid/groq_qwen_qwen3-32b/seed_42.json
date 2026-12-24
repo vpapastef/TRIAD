@@ -1,0 +1,56 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographic_and_General_Health",
+      "features": [
+        "age",
+        "sex",
+        "sick",
+        "pregnant",
+        "psych"
+      ],
+      "description": "Basic demographic and general health status indicators."
+    },
+    {
+      "name": "Thyroid_Medical_Treatments",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Current or past medical treatments and medications related to thyroid conditions."
+    },
+    {
+      "name": "Thyroid_Condition_Status",
+      "features": [
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Physical manifestations and self-reported thyroid condition queries."
+    },
+    {
+      "name": "Thyroid_Lab_Results",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Quantitative laboratory measurements of thyroid hormone levels and related indices."
+    }
+  ],
+  "reasoning": "Features were grouped into four concepts based on domain semantics: demographic/health status, medical treatments, physical/condition status, and lab results. Each concept captures a distinct subsystem relevant to thyroid health analysis.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T19:53:10.673539+00:00",
+  "success": true,
+  "error": null
+}

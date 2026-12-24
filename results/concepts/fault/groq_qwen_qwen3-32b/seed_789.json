@@ -1,0 +1,80 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Bounding_Box_Dimensions",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum",
+        "Orientation_Index"
+      ],
+      "description": "Measurements of the bounding box dimensions and orientation."
+    },
+    {
+      "name": "Area_Transformations",
+      "features": [
+        "Pixels_Areas",
+        "LogOfAreas",
+        "SigmoidOfAreas",
+        "Log_X_Index",
+        "Log_Y_Index"
+      ],
+      "description": "Area measurements and their logarithmic/sigmoid transformations."
+    },
+    {
+      "name": "Perimeter_Measurements",
+      "features": [
+        "X_Perimeter",
+        "Y_Perimeter"
+      ],
+      "description": "Perimeter measurements along the X and Y axes."
+    },
+    {
+      "name": "Luminosity_Characteristics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Aggregate and extreme luminosity values with an index metric."
+    },
+    {
+      "name": "Steel_Plate_Attributes",
+      "features": [
+        "Length_of_Conveyer",
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Physical properties of the steel plate and conveyor system."
+    },
+    {
+      "name": "Image_Edge_Metrics",
+      "features": [
+        "Edges_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_X_Index",
+        "Outside_Global_Index"
+      ],
+      "description": "Edge detection and boundary metrics for image analysis."
+    },
+    {
+      "name": "Image_Structure_Indices",
+      "features": [
+        "Square_Index",
+        "Empty_Index"
+      ],
+      "description": "Structural indices describing image content distribution."
+    }
+  ],
+  "reasoning": "Features were grouped by physical/dimensional measurements (bounding box, perimeter), area transformations, luminosity properties, steel plate attributes, edge detection metrics, and structural indices. Orientation_Index was attached to Bounding_Box_Dimensions to avoid singleton concepts.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:07:19.821737+00:00",
+  "success": true,
+  "error": null
+}

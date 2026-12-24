@@ -1,0 +1,4 @@
+kind,mean,size
+control_vs_control,0.6877777777777778,5400
+llm_vs_control,0.6672149744753262,17630
+llm_vs_llm,0.32984901277584205,8610

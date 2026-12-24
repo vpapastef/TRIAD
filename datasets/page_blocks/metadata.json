@@ -1,0 +1,21 @@
+{
+  "name": "page_blocks",
+  "source": "UCI",
+  "description": "Page blocks - non-text blocks as anomaly",
+  "n_samples": 5473,
+  "n_features": 10,
+  "feature_names": [
+    "height",
+    "length",
+    "area",
+    "eccen",
+    "p_black",
+    "p_and",
+    "mean_tr",
+    "blackpix",
+    "blackand",
+    "wb_trans"
+  ],
+  "target_name": "target",
+  "anomaly_ratio": 0.10232048236798831
+}

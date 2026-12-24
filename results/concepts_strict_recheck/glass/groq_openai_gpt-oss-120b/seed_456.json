@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Optical_Silica",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silica content influencing optical properties of glass."
+    },
+    {
+      "name": "Alkali_Metals",
+      "features": [
+        "Na",
+        "K"
+      ],
+      "description": "Concentrations of alkali metals sodium and potassium."
+    },
+    {
+      "name": "Metal_Cations",
+      "features": [
+        "Mg",
+        "Ca",
+        "Ba",
+        "Fe",
+        "Al"
+      ],
+      "description": "Major metal cation constituents including alkaline earth, transition, and aluminum."
+    }
+  ],
+  "reasoning": "The nine chemical features naturally split into three coherent groups: optical/silica properties (RI and Si), alkali metal content (Na and K), and the remaining metal cations (Mg, Ca, Ba, Fe, Al). Each group contains at least two features and together cover all features without overlap.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T15:08:04.254933+00:00",
+  "success": true,
+  "error": null
+}

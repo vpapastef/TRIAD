@@ -1,0 +1,59 @@
+{
+  "dataset": "breast_cancer",
+  "concepts": [
+    {
+      "name": "Mean_Morphology",
+      "features": [
+        "mean radius",
+        "mean texture",
+        "mean perimeter",
+        "mean area",
+        "mean smoothness",
+        "mean compactness",
+        "mean concavity",
+        "mean concave points",
+        "mean symmetry",
+        "mean fractal dimension"
+      ],
+      "description": "Mean morphological measurements of tumor cells."
+    },
+    {
+      "name": "Mean_Error",
+      "features": [
+        "radius error",
+        "texture error",
+        "perimeter error",
+        "area error",
+        "smoothness error",
+        "compactness error",
+        "concavity error",
+        "concave points error",
+        "symmetry error",
+        "fractal dimension error"
+      ],
+      "description": "Standard deviation of mean measurements across cells."
+    },
+    {
+      "name": "Worst_Metrics",
+      "features": [
+        "worst radius",
+        "worst texture",
+        "worst perimeter",
+        "worst area",
+        "worst smoothness",
+        "worst compactness",
+        "worst concavity",
+        "worst concave points",
+        "worst symmetry",
+        "worst fractal dimension"
+      ],
+      "description": "Worst-case measurements of tumor cells."
+    }
+  ],
+  "reasoning": "Grouped features by measurement type: mean, error, and worst-case, each containing at least two features and covering all 30 features.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T12:41:45.892822+00:00",
+  "success": true,
+  "error": null
+}

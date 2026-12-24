@@ -1,0 +1,31 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Cell_Membrane",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm"
+      ],
+      "description": "Features related to cell membrane components."
+    },
+    {
+      "name": "Cell_Organelles",
+      "features": [
+        "mit",
+        "erl",
+        "pox",
+        "vac",
+        "nuc"
+      ],
+      "description": "Features related to various cell organelles."
+    }
+  ],
+  "reasoning": "The features are grouped based on their relation to cell membrane components and cell organelles, providing a clear distinction between the two concepts.",
+  "seed": 456,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-24T17:28:55.861449+00:00",
+  "success": true,
+  "error": null
+}

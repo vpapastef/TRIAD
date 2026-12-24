@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymph_Node_Changes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "defect in node",
+        "changes in node",
+        "changes in node.1"
+      ],
+      "description": "Features related to changes in lymph nodes."
+    },
+    {
+      "name": "Lymphatic_System",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates"
+      ],
+      "description": "Features describing the lymphatic system and its blockages."
+    },
+    {
+      "name": "Lymph_Node_Structure",
+      "features": [
+        "regeneration of",
+        "early uptake in",
+        "changes in lym",
+        "no. of nodes in"
+      ],
+      "description": "Features related to the structure and function of lymph nodes."
+    },
+    {
+      "name": "Special_Conditions",
+      "features": [
+        "special forms",
+        "dislocation of",
+        "exclusion of no",
+        "changes in stru"
+      ],
+      "description": "Features describing special conditions or changes in lymphatic structures."
+    }
+  ],
+  "reasoning": "The features were grouped based on their relation to lymph nodes, the lymphatic system, and special conditions. Each concept contains features that are semantically coherent and related to a specific aspect of lymphography.",
+  "seed": 42,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-21T16:36:46.871634+00:00",
+  "success": true,
+  "error": null
+}

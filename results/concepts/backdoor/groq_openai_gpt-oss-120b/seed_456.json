@@ -1,0 +1,84 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Attributes",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state"
+      ],
+      "description": "Basic connection metadata such as duration, protocol, service type, and state."
+    },
+    {
+      "name": "Traffic_Volume",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sinpkt",
+        "dinpkt",
+        "smean",
+        "dmean"
+      ],
+      "description": "Counts and sizes of packets and bytes transferred in each direction, including packet rates and mean sizes."
+    },
+    {
+      "name": "Timing_and_RTT",
+      "features": [
+        "sttl",
+        "dttl",
+        "sjit",
+        "djit",
+        "tcprtt",
+        "synack",
+        "ackdat"
+      ],
+      "description": "Timing-related metrics including TTL, jitter, round\u2011trip time and handshake timestamps."
+    },
+    {
+      "name": "Load_Window_Loss",
+      "features": [
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "swin",
+        "dwin",
+        "stcpb",
+        "dtcpb"
+      ],
+      "description": "Load, loss, window size, and TCP buffer usage for source and destination."
+    },
+    {
+      "name": "Content_and_Connection_Traits",
+      "features": [
+        "trans_depth",
+        "response_body_len",
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_sm_ips_ports"
+      ],
+      "description": "Higher\u2011level connection traits and content characteristics such as transaction depth, response length, connection timestamps, FTP login flag, HTTP method, and suspicious IP/port combinations."
+    }
+  ],
+  "reasoning": "The 42 features naturally split into five coherent groups: basic connection attributes, traffic volume statistics, timing and round\u2011trip metrics, load/window/loss indicators, and higher\u2011level content or connection traits. Each group contains related features and respects the requirement that every feature appears once and no concept is a singleton.",
+  "seed": 456,
+  "model": "openrouter:openai/gpt-oss-120b",
+  "generated_at": "2026-08-31T17:29:21.621827+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

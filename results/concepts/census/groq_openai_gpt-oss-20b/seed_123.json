@@ -1,0 +1,42 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographic_Information",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "marital_status",
+        "relationship",
+        "native_country"
+      ],
+      "description": "Basic demographic attributes of the individual."
+    },
+    {
+      "name": "Employment_Information",
+      "features": [
+        "workclass",
+        "occupation",
+        "hours_per_week",
+        "education",
+        "education_num"
+      ],
+      "description": "Employment and education details."
+    },
+    {
+      "name": "Income_Information",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Financial income from capital gains and losses."
+    }
+  ],
+  "reasoning": "Grouped features by domain: demographics, employment/education, and income. Each concept has at least two features and all features are included exactly once.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:09:50.981011+00:00",
+  "success": true,
+  "error": null
+}

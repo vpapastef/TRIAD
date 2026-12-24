@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymph_Nodes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "no. of nodes in"
+      ],
+      "description": "Characteristics and conditions of lymph nodes."
+    },
+    {
+      "name": "Lymphatic_System",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates"
+      ],
+      "description": "Features related to the structure and function of the lymphatic system."
+    },
+    {
+      "name": "Lymphatic_Response",
+      "features": [
+        "regeneration of",
+        "early uptake in",
+        "changes in lym"
+      ],
+      "description": "Features describing the lymphatic system's response and changes."
+    },
+    {
+      "name": "Abnormalities_and_Structure",
+      "features": [
+        "changes in stru",
+        "special forms",
+        "dislocation of",
+        "exclusion of no"
+      ],
+      "description": "Features related to abnormalities and structural changes in the lymphatic system."
+    }
+  ],
+  "reasoning": "The features are grouped based on their relation to lymph nodes, the lymphatic system itself, the system's response, and observed abnormalities and structural changes. This partition aims to provide a clear and actionable understanding of the dataset's concepts.",
+  "seed": 123,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-21T16:36:53.188566+00:00",
+  "success": true,
+  "error": null
+}

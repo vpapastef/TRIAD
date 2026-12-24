@@ -1,0 +1,41 @@
+{
+  "concepts": [
+    {
+      "name": "Acid_and_Mineral_Profile",
+      "features": [
+        "Malicacid",
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium"
+      ],
+      "description": "This concept groups features related to the organic acid content, overall mineral composition, and alkalinity of the wine, which are crucial for its taste balance, pH, and stability."
+    },
+    {
+      "name": "Phenolic_Compounds_and_Spectra",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "This concept encompasses various phenolic compounds that contribute significantly to the wine's color, aroma, taste (bitterness, astringency), and antioxidant properties. The OD280/OD315 measurement is a spectrophotometric indicator often correlated with the concentration and maturity of these phenolic compounds."
+    },
+    {
+      "name": "Visual_Color_Attributes",
+      "features": [
+        "Color_intensity",
+        "Hue"
+      ],
+      "description": "These features describe the direct visual characteristics of the wine, specifically its color depth and shade, which are key indicators of grape variety, ripeness, and aging."
+    },
+    {
+      "name": "Core_Fermentation_and_Amino_Acids",
+      "features": [
+        "Alcohol",
+        "Proline"
+      ],
+      "description": "This concept includes the primary product of fermentation (alcohol), which defines the wine's strength, and proline, an amino acid often linked to grape ripeness and yeast metabolism during winemaking."
+    }
+  ]
+}

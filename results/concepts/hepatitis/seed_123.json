@@ -1,0 +1,52 @@
+{
+  "dataset": "hepatitis",
+  "seed": 123,
+  "concepts": [
+    {
+      "name": "Patient Demographics & Treatment History",
+      "features": [
+        "Age",
+        "Sex",
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "These features describe the patient's basic demographic information and their history of receiving specific treatments for hepatitis. Anomalies in this group might indicate an unusual patient profile or treatment regimen."
+    },
+    {
+      "name": "Subjective Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "This concept groups symptoms reported by the patient, reflecting their general well-being and specific discomforts associated with hepatitis. Anomalies here could point to an unusual severity or presentation of symptoms."
+    },
+    {
+      "name": "Objective Physical Signs",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "These features represent objective findings from a physical examination, indicating specific manifestations or complications of liver disease. Anomalies in this group would highlight unusual physical signs observed during examination."
+    },
+    {
+      "name": "Laboratory & Histopathological Findings",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "This concept includes results from blood tests that assess liver function and a histopathological finding from a biopsy. Anomalies in these features would indicate unusual liver function, blood clotting, or structural changes in the liver tissue."
+    }
+  ],
+  "reasoning": "I grouped the features into four semantic concepts based on their domain meaning in the context of hepatitis. 'Patient Demographics & Treatment History' captures background information. 'Subjective Symptoms' groups patient-reported feelings. 'Objective Physical Signs' includes observable clinical signs from physical examination. 'Laboratory & Histopathological Findings' combines quantitative lab results and a diagnostic biopsy finding, as both are objective clinical measurements of the disease state. This grouping ensures all features are assigned, each concept has at least two features, and anomalies within each concept provide specific, actionable insights into different aspects of the patient's condition.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:20:26.025584+00:00"
+}

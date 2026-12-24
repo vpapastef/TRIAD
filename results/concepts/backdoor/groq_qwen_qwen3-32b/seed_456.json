@@ -1,0 +1,90 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Metadata",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "is_sm_ips_ports"
+      ],
+      "description": "Basic connection attributes including duration, protocol, service type, connection state, and IP/port similarity."
+    },
+    {
+      "name": "Traffic_Volume_and_Rate",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate"
+      ],
+      "description": "Measures of packet and byte counts for sender and receiver, along with overall traffic rate."
+    },
+    {
+      "name": "Network_Load_and_Loss",
+      "features": [
+        "sttl",
+        "dttl",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss"
+      ],
+      "description": "Time-to-live (TTL) values and load/loss metrics for sender and receiver traffic."
+    },
+    {
+      "name": "TCP_Connection_Parameters",
+      "features": [
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "TCP-specific parameters including inter-arrival times, jitter, window sizes, and round-trip time metrics."
+    },
+    {
+      "name": "Connection_Counts_and_Timings",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst"
+      ],
+      "description": "Counts and time-based metrics tracking connection states, source-destination relationships, and service interactions."
+    },
+    {
+      "name": "Application_Layer_Activity",
+      "features": [
+        "trans_depth",
+        "response_body_len",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd"
+      ],
+      "description": "Application-layer features including transaction depth, HTTP methods, FTP activity, and response body size."
+    }
+  ],
+  "reasoning": "Features were grouped by their network and application-layer semantics: connection metadata, traffic volume/rate, network load/loss, TCP parameters, connection counts/timings, and application-layer activity. Each group captures related metrics for subsystem-level anomaly detection.",
+  "seed": 456,
+  "model": "openrouter:qwen/qwen3-32b",
+  "generated_at": "2026-08-31T17:30:16.663660+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

@@ -1,0 +1,62 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Signal_Statistics",
+      "features": [
+        "Mean",
+        "Median",
+        "Mode",
+        "Variance"
+      ],
+      "description": "Central tendency and dispersion metrics of the signal."
+    },
+    {
+      "name": "Signal_Extremes",
+      "features": [
+        "Min",
+        "Max",
+        "Nmax"
+      ],
+      "description": "Extreme values and their counts in the signal."
+    },
+    {
+      "name": "Signal_Variability",
+      "features": [
+        "Width",
+        "Tendency"
+      ],
+      "description": "Measures of signal variability and trend."
+    },
+    {
+      "name": "Fetal_Activity",
+      "features": [
+        "LB",
+        "AC",
+        "FM",
+        "UC"
+      ],
+      "description": "Fetal activity and movement indicators."
+    },
+    {
+      "name": "Signal_Characteristics",
+      "features": [
+        "DL",
+        "DS",
+        "DP",
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV",
+        "Nzeros"
+      ],
+      "description": "Detailed characteristics and counts of signal features."
+    }
+  ],
+  "reasoning": "The features partitioned into five coherent groups related to signal statistics, extremes, variability, fetal activity, and detailed signal characteristics.",
+  "seed": 42,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:57:57.013538+00:00",
+  "success": true,
+  "error": null
+}

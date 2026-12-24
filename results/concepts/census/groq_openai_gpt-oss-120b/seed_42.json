@@ -1,0 +1,42 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country",
+        "marital_status"
+      ],
+      "description": "Basic personal attributes describing the individual's identity and background."
+    },
+    {
+      "name": "Socioeconomic",
+      "features": [
+        "workclass",
+        "education",
+        "education_num",
+        "occupation",
+        "relationship",
+        "hours_per_week"
+      ],
+      "description": "Attributes related to employment, education, and work intensity."
+    },
+    {
+      "name": "Financial",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Attributes representing monetary gains and losses."
+    }
+  ],
+  "reasoning": "The 13 census features naturally split into three coherent groups: Demographics (age, sex, race, native country, marital status) capture personal background; Socioeconomic (workclass, education, education_num, occupation, relationship, hours per week) capture employment and education context; Financial (capital_gain, capital_loss) capture monetary outcomes. Each concept contains at least two features and together they cover all features without overlap.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T19:59:27.910152+00:00",
+  "success": true,
+  "error": null
+}

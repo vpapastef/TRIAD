@@ -1,0 +1,29 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Spatial_and_Gradient",
+      "features": [
+        "area",
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Spatial area and gradient magnitude measures."
+    },
+    {
+      "name": "Intensity_Metrics",
+      "features": [
+        "gray_level",
+        "mean_square_intensity",
+        "contrast"
+      ],
+      "description": "Intensity-based statistics of the mammogram image."
+    }
+  ],
+  "reasoning": "Grouped features into spatial/gradient and intensity metrics, each containing at least two related features.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T08:15:15.054024+00:00",
+  "success": true,
+  "error": null
+}

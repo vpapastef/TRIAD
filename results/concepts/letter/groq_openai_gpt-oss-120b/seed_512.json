@@ -1,0 +1,45 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high"
+      ],
+      "description": "Position and size of the character's bounding box."
+    },
+    {
+      "name": "Shape_Moments",
+      "features": [
+        "x-bar",
+        "y-bar",
+        "x2bar",
+        "y2bar",
+        "xybar",
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Centroid coordinates and second\u2011order moments describing the character's shape."
+    },
+    {
+      "name": "Edge_and_Pixel_Stats",
+      "features": [
+        "onpix",
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Pixel count and edge\u2011derived statistics capturing contour characteristics."
+    }
+  ],
+  "reasoning": "The 16 features naturally split into three coherent groups: (1) bounding\u2011box geometry, (2) shape moments derived from the centroid and second\u2011order moments, and (3) pixel\u2011count plus edge features. Each concept contains at least two features and together they cover the entire feature set.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:03:37.813991+00:00",
+  "success": true,
+  "error": null
+}

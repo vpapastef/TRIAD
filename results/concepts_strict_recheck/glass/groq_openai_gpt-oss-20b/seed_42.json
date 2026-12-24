@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Refractive_Index_and_Alkali",
+      "features": [
+        "RI",
+        "Na",
+        "K"
+      ],
+      "description": "Refractive index and major alkali elements (sodium and potassium) that influence optical properties of glass."
+    },
+    {
+      "name": "Major_Silicate_Elements",
+      "features": [
+        "Mg",
+        "Al",
+        "Si",
+        "Ca"
+      ],
+      "description": "Key silicate constituents (magnesium, aluminum, silicon, calcium) that define the glass matrix."
+    },
+    {
+      "name": "Trace_Elements",
+      "features": [
+        "Ba",
+        "Fe"
+      ],
+      "description": "Trace elements (barium, iron) present in small amounts affecting color and durability."
+    }
+  ],
+  "reasoning": "The nine glass composition features are grouped into three coherent concepts: refractive index with alkali elements, major silicate constituents, and trace elements, each containing at least two features.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T15:53:25.955441+00:00",
+  "success": true,
+  "error": null
+}

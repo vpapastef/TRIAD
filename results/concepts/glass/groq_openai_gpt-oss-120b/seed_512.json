@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Silica_Optics",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silica content governing optical behavior."
+    },
+    {
+      "name": "Alkali_Alkaline_Earth",
+      "features": [
+        "Na",
+        "K",
+        "Mg",
+        "Ca",
+        "Ba"
+      ],
+      "description": "Alkali and alkaline\u2011earth metal concentrations influencing glass chemistry."
+    },
+    {
+      "name": "Transition_Aluminum",
+      "features": [
+        "Fe",
+        "Al"
+      ],
+      "description": "Transition metal iron and aluminum affecting color and durability."
+    }
+  ],
+  "reasoning": "The nine glass features naturally split into three coherent groups: optical properties (RI and Si), alkali/alkaline\u2011earth elements (Na, K, Mg, Ca, Ba), and transition/major metal components (Fe, Al). Each group contains at least two features and covers distinct physical or chemical aspects of the glass.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:01:43.539570+00:00",
+  "success": true,
+  "error": null
+}

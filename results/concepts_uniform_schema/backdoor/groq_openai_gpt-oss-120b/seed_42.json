@@ -1,0 +1,77 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Basics",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state"
+      ],
+      "description": "Fundamental connection identifiers and state information."
+    },
+    {
+      "name": "Traffic_Volume",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt"
+      ],
+      "description": "Counts, byte volumes, rates, and loss metrics describing the amount of traffic in each direction."
+    },
+    {
+      "name": "TCP_Timing_Metrics",
+      "features": [
+        "sttl",
+        "dttl",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "Timing, TTL, window, and other TCP-level performance measurements."
+    },
+    {
+      "name": "Application_Content",
+      "features": [
+        "trans_depth",
+        "response_body_len",
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Higher\u2011level protocol, content, and service\u2011specific counters and flags."
+    }
+  ],
+  "reasoning": "The 42 features naturally split into four semantic groups: basic connection identifiers, volume/byte statistics, TCP timing/behavior metrics, and application/content\u2011level attributes. Each group contains at least two features and together they cover the entire feature set without overlap.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-09-01T09:05:06.300096+00:00",
+  "success": true,
+  "error": null
+}

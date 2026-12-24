@@ -1,0 +1,96 @@
+{
+  "dataset": "spambase",
+  "seed": 789,
+  "concepts": [
+    {
+      "name": "Promotional_Financial_Language",
+      "features": [
+        "word_freq_make",
+        "word_freq_all",
+        "word_freq_our",
+        "word_freq_over",
+        "word_freq_remove",
+        "word_freq_order",
+        "word_freq_receive",
+        "word_freq_will",
+        "word_freq_people",
+        "word_freq_report",
+        "word_freq_free",
+        "word_freq_business",
+        "word_freq_you",
+        "word_freq_credit",
+        "word_freq_your",
+        "word_freq_000",
+        "word_freq_money",
+        "word_freq_direct"
+      ],
+      "description": "Features representing words commonly used in promotional offers, financial solicitations, or calls to action, often characteristic of spam messages."
+    },
+    {
+      "name": "Communication_Contact_Information",
+      "features": [
+        "word_freq_address",
+        "word_freq_addresses",
+        "word_freq_internet",
+        "word_freq_mail",
+        "word_freq_email",
+        "word_freq_re"
+      ],
+      "description": "Features related to the act of sending and receiving messages, including references to contact details and communication mediums."
+    },
+    {
+      "name": "Technical_Professional_Context",
+      "features": [
+        "word_freq_3d",
+        "word_freq_hp",
+        "word_freq_hpl",
+        "word_freq_lab",
+        "word_freq_labs",
+        "word_freq_telnet",
+        "word_freq_data",
+        "word_freq_technology",
+        "word_freq_parts",
+        "word_freq_pm",
+        "word_freq_cs",
+        "word_freq_meeting",
+        "word_freq_original",
+        "word_freq_project",
+        "word_freq_edu",
+        "word_freq_table",
+        "word_freq_conference"
+      ],
+      "description": "Features representing words typically found in technical, academic, or professional communications, often indicating legitimate content."
+    },
+    {
+      "name": "Specific_Identifiers_Numbers",
+      "features": [
+        "word_freq_george",
+        "word_freq_650",
+        "word_freq_857",
+        "word_freq_415",
+        "word_freq_85",
+        "word_freq_1999"
+      ],
+      "description": "Features representing specific names, numbers, or years that can act as unique identifiers or contextual markers, sometimes indicating non-spam."
+    },
+    {
+      "name": "Text_Formatting_Punctuation",
+      "features": [
+        "word_freq_font",
+        "char_freq_;",
+        "char_freq_(",
+        "char_freq_[",
+        "char_freq_!",
+        "char_freq_$",
+        "char_freq_#",
+        "capital_run_length_average",
+        "capital_run_length_longest",
+        "capital_run_length_total"
+      ],
+      "description": "Features describing the stylistic and structural aspects of the email text, including the use of special characters and capitalization patterns, which can be indicative of spam."
+    }
+  ],
+  "reasoning": "The features were grouped into five semantic concepts based on their domain meaning within the context of email classification (spam vs. legitimate). 'Promotional_Financial_Language' captures words frequently used in spam to entice recipients. 'Communication_Contact_Information' groups terms related to the act of sending/receiving mail and contact details. 'Technical_Professional_Context' includes words common in legitimate, work-related, or academic discussions. 'Specific_Identifiers_Numbers' groups unique names or numerical references that can serve as contextual markers. Finally, 'Text_Formatting_Punctuation' encompasses features related to the visual presentation and use of special characters, which are often exaggerated in spam. This grouping ensures each concept has at least two features, all features are assigned, and the concepts are useful for interpreting anomalies in email content.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:53:45.441701+00:00"
+}

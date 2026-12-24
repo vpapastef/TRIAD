@@ -1,0 +1,39 @@
+{
+  "dataset": "page_blocks",
+  "concepts": [
+    {
+      "name": "Geometric_Shape",
+      "features": [
+        "height",
+        "length",
+        "area",
+        "eccen"
+      ],
+      "description": "Basic geometric measurements of the page block's shape and size."
+    },
+    {
+      "name": "Pixel_Density",
+      "features": [
+        "p_black",
+        "p_and",
+        "blackpix",
+        "blackand"
+      ],
+      "description": "Proportions and counts of black pixel patterns in the page block."
+    },
+    {
+      "name": "Transition_Features",
+      "features": [
+        "mean_tr",
+        "wb_trans"
+      ],
+      "description": "Metrics describing transitions between black/white pixels in the page block."
+    }
+  ],
+  "reasoning": "The features split into three coherent groups: geometric shape measurements (height, length, area, eccentricity), pixel density metrics (black pixel proportions and counts), and transition-based features (mean transitions and white-black transitions). This grouping aligns with physical/digital image analysis patterns.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:14:51.008199+00:00",
+  "success": true,
+  "error": null
+}

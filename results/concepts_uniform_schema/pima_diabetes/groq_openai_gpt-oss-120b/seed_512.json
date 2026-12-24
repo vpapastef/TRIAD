@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "n_pregnancies"
+      ],
+      "description": "Basic demographic information including patient age and number of pregnancies."
+    },
+    {
+      "name": "Clinical_Measures",
+      "features": [
+        "glucose",
+        "blood_pressure",
+        "skin_thickness",
+        "bmi"
+      ],
+      "description": "Direct clinical measurements taken during the exam."
+    },
+    {
+      "name": "Diabetes_Risk_Factors",
+      "features": [
+        "insulin",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Laboratory and genetic indicators of diabetes risk."
+    }
+  ],
+  "reasoning": "The eight features naturally split into three coherent groups: demographic risk factors (age, pregnancies), clinical exam measurements (glucose, blood pressure, skin thickness, BMI), and diabetes-specific risk indicators (insulin level and pedigree function). Each concept contains at least two features, satisfying the required constraints.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:04:46.622012+00:00",
+  "success": true,
+  "error": null
+}

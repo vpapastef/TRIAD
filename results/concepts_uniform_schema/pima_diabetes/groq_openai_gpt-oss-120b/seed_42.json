@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Risk_Factors",
+      "features": [
+        "n_pregnancies",
+        "diabetes_pedigree_function",
+        "age"
+      ],
+      "description": "Patient characteristics influencing diabetes risk, including pregnancy history, genetic predisposition, and age."
+    },
+    {
+      "name": "Metabolic_Measures",
+      "features": [
+        "glucose",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Measurements related to glucose metabolism and body composition."
+    },
+    {
+      "name": "Physiological_Measures",
+      "features": [
+        "blood_pressure",
+        "skin_thickness"
+      ],
+      "description": "Basic physiological indicators such as blood pressure and skinfold thickness."
+    }
+  ],
+  "reasoning": "The eight features naturally split into three coherent groups: risk\u2011factor demographics, metabolic indicators, and basic physiological measurements. Each group contains at least two features, satisfying the schema requirements.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:04:34.558644+00:00",
+  "success": true,
+  "error": null
+}

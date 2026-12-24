@@ -1,0 +1,50 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Fetal_Movement_and_Uterine_Contraction",
+      "features": [
+        "FM",
+        "UC",
+        "AC",
+        "DP",
+        "DL",
+        "DS",
+        "LB"
+      ],
+      "description": "Measures related to fetal movement and uterine contraction characteristics."
+    },
+    {
+      "name": "Heart_Rate_Variability",
+      "features": [
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV",
+        "Variance",
+        "Mean",
+        "Median",
+        "Mode",
+        "Tendency"
+      ],
+      "description": "Statistical measures of fetal heart rate variability over short and long term."
+    },
+    {
+      "name": "Signal_Extremes_and_Width",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros"
+      ],
+      "description": "Signal width, extreme values, and zero crossings."
+    }
+  ],
+  "reasoning": "Grouped features by physiological domain: fetal movement and uterine contraction, heart rate variability, and signal extremes/width.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:09:21.796691+00:00",
+  "success": true,
+  "error": null
+}

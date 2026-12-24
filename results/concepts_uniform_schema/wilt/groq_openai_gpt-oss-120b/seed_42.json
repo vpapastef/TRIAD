@@ -1,0 +1,28 @@
+{
+  "dataset": "wilt",
+  "concepts": [
+    {
+      "name": "Pan_Band_Statistics",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Texture and variability metrics derived from the panchromatic band."
+    },
+    {
+      "name": "Spectral_Mean_Reflectance",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Average reflectance values for the green, red, and near\u2011infrared spectral bands."
+    }
+  ],
+  "reasoning": "The dataset contains two distinct measurement types: (1) statistics describing the panchromatic band (GLCM_pan and SD_pan), grouped as Pan_Band_Statistics; (2) mean reflectance values for individual spectral bands (Mean_Green, Mean_Red, Mean_NIR), grouped as Spectral_Mean_Reflectance. This creates two coherent concepts, each with at least two features, satisfying all partition rules.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:06:11.555283+00:00",
+  "success": true,
+  "error": null
+}

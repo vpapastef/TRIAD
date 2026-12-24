@@ -1,0 +1,48 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Alcohol_and_Acid_Content",
+      "features": [
+        "Alcohol",
+        "Malicacid"
+      ],
+      "description": "Alcohol content and malic acid levels in wine."
+    },
+    {
+      "name": "Ash_and_Mineral_Profile",
+      "features": [
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium"
+      ],
+      "description": "Mineral content and ash-related properties of wine."
+    },
+    {
+      "name": "Phenolic_Content",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins",
+        "Proline"
+      ],
+      "description": "Phenolic compounds and related amino acids affecting wine color and taste."
+    },
+    {
+      "name": "Color_Characteristics",
+      "features": [
+        "Color_intensity",
+        "Hue",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Spectral and visual color properties of wine."
+    }
+  ],
+  "reasoning": "Features were grouped by chemical class: alcohol/acid, ash/minerals, phenolics (including amino acid Proline as a related compound), and color metrics. All features are assigned to coherent groups without singletons.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:29:40.583029+00:00",
+  "success": true,
+  "error": null
+}

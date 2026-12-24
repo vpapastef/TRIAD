@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Vessel_Integrity",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates",
+        "regeneration of",
+        "early uptake in"
+      ],
+      "description": "Imaging characteristics of lymphatic vessels, including blockages, bypasses, extravasation, and early uptake."
+    },
+    {
+      "name": "Node_Size_Changes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "no. of nodes in"
+      ],
+      "description": "Quantitative changes in lymph node size and count."
+    },
+    {
+      "name": "Node_Qualitative_Changes",
+      "features": [
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "special forms",
+        "dislocation of",
+        "exclusion of no"
+      ],
+      "description": "Qualitative alterations in node structure, form, and displacement."
+    },
+    {
+      "name": "Node_Defect",
+      "features": [
+        "defect in node",
+        "changes in lym"
+      ],
+      "description": "Defects and lymphatic changes affecting node integrity."
+    }
+  ],
+  "reasoning": "The 19 features were grouped into four coherent concepts: vessel integrity, node size, node qualitative changes, and node defects, each containing at least two features and covering distinct physical aspects of lymphography.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T07:02:08.674854+00:00",
+  "success": true,
+  "error": null
+}

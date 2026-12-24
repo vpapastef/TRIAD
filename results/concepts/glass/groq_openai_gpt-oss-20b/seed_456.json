@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Refractive_Index_and_Silica",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silica content, both related to optical properties of glass."
+    },
+    {
+      "name": "Major_Cations",
+      "features": [
+        "Na",
+        "Mg",
+        "Al",
+        "K",
+        "Ca"
+      ],
+      "description": "Major cationic elements contributing to glass composition."
+    },
+    {
+      "name": "Trace_Elements",
+      "features": [
+        "Ba",
+        "Fe"
+      ],
+      "description": "Trace elements present in glass, often used for classification."
+    }
+  ],
+  "reasoning": "The nine features are grouped into three concepts: refractive index with silica (optical property), major cations (Na, Mg, Al, K, Ca), and trace elements (Ba, Fe). Each concept contains at least two features and reflects physical or compositional meaning.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:12:00.007482+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,68 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Spatial_Extents",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum"
+      ],
+      "description": "Minimum and maximum coordinates defining the bounding box of the observed area."
+    },
+    {
+      "name": "Geometric_Measures",
+      "features": [
+        "Pixels_Areas",
+        "X_Perimeter",
+        "Y_Perimeter",
+        "LogOfAreas",
+        "SigmoidOfAreas"
+      ],
+      "description": "Area and perimeter related measurements, including transformed area representations."
+    },
+    {
+      "name": "Luminosity_Metrics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Statistics and derived index describing the brightness of the steel surface."
+    },
+    {
+      "name": "Material_Properties",
+      "features": [
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness",
+        "Length_of_Conveyer"
+      ],
+      "description": "Attributes describing the steel type, its thickness, and the conveyor length in the production line."
+    },
+    {
+      "name": "Defect_Indices",
+      "features": [
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "Orientation_Index"
+      ],
+      "description": "Indices that capture various defect patterns, edge characteristics, and orientation information."
+    }
+  ],
+  "reasoning": "The 27 features naturally split into five coherent groups: spatial extents of the image, geometric shape measures, luminosity statistics, material\u2011related properties, and a collection of defect\u2011related indices. Each group contains at least two features and together they cover all features without overlap.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:01:30.318181+00:00",
+  "success": true,
+  "error": null
+}

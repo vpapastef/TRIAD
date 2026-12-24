@@ -1,0 +1,29 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Alignment",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "sacral_slope",
+        "pelvic_radius"
+      ],
+      "description": "Measurements describing the alignment and geometry of the pelvis."
+    },
+    {
+      "name": "Spinal_Deformity",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Measurements describing spinal deformity and abnormality."
+    }
+  ],
+  "reasoning": "The six features naturally group into two concepts: one related to pelvic alignment with four features, and another related to spinal deformity with two features.",
+  "seed": 123,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:10:22.196112+00:00",
+  "success": true,
+  "error": null
+}

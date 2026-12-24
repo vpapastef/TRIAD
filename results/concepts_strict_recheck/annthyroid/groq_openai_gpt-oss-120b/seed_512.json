@@ -1,0 +1,56 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "description": "Patient age and sex."
+    },
+    {
+      "name": "Medication_Therapy",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Current thyroid-related medication and treatment status."
+    },
+    {
+      "name": "Clinical_Conditions",
+      "features": [
+        "sick",
+        "pregnant",
+        "thyroid_surgery",
+        "query_hypothyroid",
+        "query_hyperthyroid",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Medical history and conditions related to thyroid disease and other relevant health factors."
+    },
+    {
+      "name": "Lab_Results",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Measured thyroid hormone and related laboratory values."
+    }
+  ],
+  "reasoning": "The features naturally separate into four semantic groups: basic patient demographics, medication/treatment indicators, broader clinical history and conditions, and the laboratory hormone measurements. Each group contains at least two features and together they cover all 21 variables without overlap.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T15:09:06.497856+00:00",
+  "success": true,
+  "error": null
+}

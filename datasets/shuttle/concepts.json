@@ -1,0 +1,31 @@
+{
+  "concepts": [
+    {
+      "name": "Observation_Time",
+      "features": [
+        "time_stamp"
+      ],
+      "description": "Represents the exact moment in time when the sensor readings were recorded, providing temporal context for the system's state."
+    },
+    {
+      "name": "Fluid_Circulation",
+      "features": [
+        "radiator_flow_cmd",
+        "radiator_flow_rate",
+        "freon_flow_cmd",
+        "freon_flow_rate"
+      ],
+      "description": "Groups features related to the commanded and actual flow rates of the radiator and freon systems, which are critical for the movement of heat exchange fluids. Anomalies here could indicate pump failures, blockages, or control system malfunctions affecting fluid transport."
+    },
+    {
+      "name": "Heat_Exchange_Temperatures",
+      "features": [
+        "radiator_evap_temp",
+        "freon_evap_temp",
+        "radiator_cond_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Encompasses the evaporation and condensation temperatures within both the radiator and freon thermal control loops. These temperatures are direct indicators of the efficiency and state of the heat transfer processes. Anomalies could point to issues with heat exchangers, refrigerant levels, or overall thermal regulation."
+    }
+  ]
+}

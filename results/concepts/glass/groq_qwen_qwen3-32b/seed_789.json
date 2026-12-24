@@ -1,0 +1,44 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Refractive_Index_and_Silica",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silica content, key physical and compositional properties of glass."
+    },
+    {
+      "name": "Alkali_Metals",
+      "features": [
+        "Na",
+        "K"
+      ],
+      "description": "Sodium and potassium, common alkali metal oxides in glass composition."
+    },
+    {
+      "name": "Alkaline_Earth_Metals",
+      "features": [
+        "Mg",
+        "Ca",
+        "Ba"
+      ],
+      "description": "Magnesium, calcium, and barium, typical alkaline earth metal oxides in glass."
+    },
+    {
+      "name": "Other_Metallic_Components",
+      "features": [
+        "Al",
+        "Fe"
+      ],
+      "description": "Aluminum and iron, secondary metallic components in glass formulations."
+    }
+  ],
+  "reasoning": "Grouped features by their chemical roles in glass composition: alkali metals (Na, K), alkaline earth metals (Mg, Ca, Ba), and other metallic components (Al, Fe). RI was paired with Si because silica (SiO2) is the primary component influencing refractive index in glass. This satisfies the 2-4 concept range for 9 features while maintaining domain coherence.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:09:14.172841+00:00",
+  "success": true,
+  "error": null
+}

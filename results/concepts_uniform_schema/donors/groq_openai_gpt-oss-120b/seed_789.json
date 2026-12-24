@@ -1,0 +1,45 @@
+{
+  "dataset": "donors",
+  "concepts": [
+    {
+      "name": "Teacher_Referral_Metrics",
+      "features": [
+        "at_least_1_teacher_referred_donor",
+        "teacher_referred_count"
+      ],
+      "description": "Indicators of donors who were referred by teachers, including presence and count."
+    },
+    {
+      "name": "Non_Teacher_Referral_Metrics",
+      "features": [
+        "three_or_more_non_teacher_referred_donors",
+        "one_non_teacher_referred_donor_giving_100_plus",
+        "non_teacher_referred_count"
+      ],
+      "description": "Metrics describing donors not referred by teachers, their quantity and high-value contributions."
+    },
+    {
+      "name": "Engagement_Quality",
+      "features": [
+        "great_chat",
+        "great_messages_proportion",
+        "donation_from_thoughtful_donor"
+      ],
+      "description": "Measures of donor communication quality and thoughtful giving behavior."
+    },
+    {
+      "name": "Funding_Status_and_Type",
+      "features": [
+        "fully_funded",
+        "at_least_1_green_donation"
+      ],
+      "description": "Overall funding outcome and presence of environmentally\u2011focused (green) donations."
+    }
+  ],
+  "reasoning": "The ten features naturally split into four coherent groups: teacher\u2011referral indicators, non\u2011teacher referral indicators, donor engagement/communication quality, and overall funding status plus special donation type. Each concept contains at least two features and no feature appears in more than one concept.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-09-01T09:06:12.190256+00:00",
+  "success": true,
+  "error": null
+}

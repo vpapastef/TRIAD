@@ -1,0 +1,20 @@
+{
+  "name": "glass",
+  "source": "UCI",
+  "description": "Glass identification - tableware glass as anomaly",
+  "n_samples": 214,
+  "n_features": 9,
+  "feature_names": [
+    "RI",
+    "Na",
+    "Mg",
+    "Al",
+    "Si",
+    "K",
+    "Ca",
+    "Ba",
+    "Fe"
+  ],
+  "target_name": "target",
+  "anomaly_ratio": 0.04205607476635514
+}

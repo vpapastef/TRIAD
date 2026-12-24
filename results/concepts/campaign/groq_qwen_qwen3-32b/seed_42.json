@@ -1,0 +1,51 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Personal demographic and socioeconomic characteristics of the individual."
+    },
+    {
+      "name": "Financial_Status",
+      "features": [
+        "default",
+        "balance",
+        "housing",
+        "loan"
+      ],
+      "description": "Financial attributes including credit status, account balance, and loan information."
+    },
+    {
+      "name": "Communication_Details",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration"
+      ],
+      "description": "Details about the timing and method of communication attempts."
+    },
+    {
+      "name": "Campaign_History",
+      "features": [
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Metrics tracking past marketing campaign interactions and outcomes."
+    }
+  ],
+  "reasoning": "The features were grouped by domain relevance: demographics (age, job, marital, education), financial status (default, balance, housing, loan), communication details (contact, day, month, duration), and campaign history (campaign, pdays, previous, poutcome). Each concept captures a distinct subsystem of the marketing campaign dataset.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:03:07.299798+00:00",
+  "success": true,
+  "error": null
+}

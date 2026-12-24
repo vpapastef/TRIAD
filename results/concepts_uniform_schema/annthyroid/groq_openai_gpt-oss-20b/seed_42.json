@@ -1,0 +1,56 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics_and_Health",
+      "features": [
+        "age",
+        "sex",
+        "sick",
+        "pregnant"
+      ],
+      "description": "Patient age, sex, general health status, and pregnancy information."
+    },
+    {
+      "name": "Thyroid_Treatment_and_Medication",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "lithium",
+        "I131_treatment",
+        "thyroid_surgery"
+      ],
+      "description": "Medications and procedures related to thyroid management, including thyroid hormone therapy, antithyroid drugs, lithium, radioactive iodine, and surgery."
+    },
+    {
+      "name": "Thyroid_Pathology_and_Symptoms",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Indicators of thyroid disease and related conditions such as hypothyroidism, hyperthyroidism, goitre, tumors, pituitary dysfunction, and psychiatric symptoms."
+    },
+    {
+      "name": "Thyroid_Lab_Measurements",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Laboratory measurements of thyroid function: TSH, T3, total T4, free T4, and free T3 index."
+    }
+  ],
+  "reasoning": "The 21 features are grouped into four coherent concepts: demographics and health, thyroid treatment and medication, thyroid pathology and symptoms, and thyroid lab measurements, each containing at least two features and covering related clinical aspects.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:07:09.163940+00:00",
+  "success": true,
+  "error": null
+}

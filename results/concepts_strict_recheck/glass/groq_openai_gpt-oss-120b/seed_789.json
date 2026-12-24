@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Optical_Index",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silicon content, which together influence the glass's optical properties."
+    },
+    {
+      "name": "Alkali_Earth_Metals",
+      "features": [
+        "Na",
+        "K",
+        "Ca",
+        "Ba"
+      ],
+      "description": "Concentrations of alkali and alkaline earth metals affecting glass chemistry."
+    },
+    {
+      "name": "Other_Elements",
+      "features": [
+        "Mg",
+        "Al",
+        "Fe"
+      ],
+      "description": "Contents of magnesium, aluminum, and iron, representing additional compositional factors."
+    }
+  ],
+  "reasoning": "The nine chemical composition features are grouped by their role in glass properties: RI and Si drive optical behavior, Na/K/Ca/Ba are the major alkali/alkaline\u2011earth constituents, and Mg/Al/Fe are other influential elements. Each concept contains at least two features and together cover all features without overlap.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T15:08:22.430364+00:00",
+  "success": true,
+  "error": null
+}

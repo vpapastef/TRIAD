@@ -1,0 +1,39 @@
+{
+  "dataset": "page_blocks",
+  "concepts": [
+    {
+      "name": "Geometry",
+      "features": [
+        "height",
+        "length",
+        "area",
+        "eccen"
+      ],
+      "description": "Measurements describing the shape and size of the page block."
+    },
+    {
+      "name": "Pixel_Statistics",
+      "features": [
+        "p_black",
+        "blackpix",
+        "blackand",
+        "p_and"
+      ],
+      "description": "Statistics derived from pixel intensity and distribution within the block."
+    },
+    {
+      "name": "Texture",
+      "features": [
+        "mean_tr",
+        "wb_trans"
+      ],
+      "description": "Texture-related metrics capturing trace patterns and white-black transitions."
+    }
+  ],
+  "reasoning": "The ten features are grouped into three coherent concepts: Geometry (size and shape), Pixel_Statistics (pixel intensity metrics), and Texture (trace and transition metrics).",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-22T09:23:56.540458+00:00",
+  "success": true,
+  "error": null
+}

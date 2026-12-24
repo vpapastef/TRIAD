@@ -1,0 +1,62 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographic_Information",
+      "features": [
+        "age",
+        "sex",
+        "pregnant"
+      ],
+      "description": "Patient demographic information."
+    },
+    {
+      "name": "Thyroid_Treatment_History",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Patient's history of thyroid treatments."
+    },
+    {
+      "name": "Symptoms_and_Conditions",
+      "features": [
+        "sick",
+        "psych",
+        "goitre",
+        "tumor",
+        "hypopituitary"
+      ],
+      "description": "Patient's symptoms and related conditions."
+    },
+    {
+      "name": "Thyroid_Test_Results",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Results of thyroid function tests."
+    },
+    {
+      "name": "Thyroid_Related_Queries",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Queries related to thyroid conditions."
+    }
+  ],
+  "reasoning": "The features group into demographic information, thyroid treatment history, symptoms and conditions, thyroid test results, and thyroid-related queries. Some features like 'on_thyroxine' and 'query_on_thyroxine' seem related but were kept separate based on their distinct meanings.",
+  "seed": 42,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:53:07.900866+00:00",
+  "success": true,
+  "error": null
+}

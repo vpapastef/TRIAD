@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Anthropometric_Data",
+      "features": [
+        "age",
+        "n_pregnancies"
+      ],
+      "description": "Patient demographic and historical data."
+    },
+    {
+      "name": "Glucose_and_Metabolic_Indicators",
+      "features": [
+        "glucose",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Indicators of glucose regulation and metabolism."
+    },
+    {
+      "name": "Physiological_and_Genetic_Risk_Factors",
+      "features": [
+        "blood_pressure",
+        "skin_thickness",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Physiological measurements and genetic risk factors for diabetes."
+    }
+  ],
+  "reasoning": "The eight features can be grouped into three coherent concepts: patient demographics and history, indicators of glucose regulation and metabolism, and physiological and genetic risk factors for diabetes.",
+  "seed": 789,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:07:25.837293+00:00",
+  "success": true,
+  "error": null
+}

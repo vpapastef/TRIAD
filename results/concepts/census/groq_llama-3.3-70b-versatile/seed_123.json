@@ -1,0 +1,42 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country"
+      ],
+      "description": "Features describing the individual's personal characteristics."
+    },
+    {
+      "name": "Socioeconomic_Status",
+      "features": [
+        "workclass",
+        "education",
+        "education_num",
+        "occupation",
+        "relationship",
+        "marital_status"
+      ],
+      "description": "Features describing the individual's social and economic standing."
+    },
+    {
+      "name": "Economic_Activity",
+      "features": [
+        "capital_gain",
+        "capital_loss",
+        "hours_per_week"
+      ],
+      "description": "Features describing the individual's economic activity and income."
+    }
+  ],
+  "reasoning": "The features were grouped into three concepts: Demographics, Socioeconomic_Status, and Economic_Activity. This partitioning allows for a clear understanding of the individual's personal characteristics, social and economic standing, and economic activity.",
+  "seed": 123,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-21T16:27:34.920848+00:00",
+  "success": true,
+  "error": null
+}

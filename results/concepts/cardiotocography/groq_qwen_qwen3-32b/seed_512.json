@@ -1,0 +1,56 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Fetal_Heart_Rate_Patterns",
+      "features": [
+        "LB",
+        "AC",
+        "FM",
+        "UC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Fetal heart rate patterns and uterine contraction indicators."
+    },
+    {
+      "name": "Heart_Rate_Variability",
+      "features": [
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Short-term and long-term variability metrics of fetal heart rate."
+    },
+    {
+      "name": "Signal_Amplitude_Characteristics",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros"
+      ],
+      "description": "Amplitude-related features describing signal shape and extrema."
+    },
+    {
+      "name": "Statistical_Summary_Metrics",
+      "features": [
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Central tendency and dispersion statistics of fetal heart rate signals."
+    }
+  ],
+  "reasoning": "The features were grouped based on their domain interpretation: fetal heart rate patterns (LB, AC, FM, UC, DL, DS, DP) represent direct physiological measurements; variability metrics (ASTV, MSTV, ALTV, MLTV) capture temporal fluctuations; amplitude characteristics (Width, Min, Max, Nmax, Nzeros) describe signal morphology; and statistical summaries (Mode, Mean, Median, Variance, Tendency) provide distributional properties. All groups align with clinical CTG analysis frameworks.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:04:25.266690+00:00",
+  "success": true,
+  "error": null
+}

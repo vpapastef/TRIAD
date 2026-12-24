@@ -1,0 +1,51 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high"
+      ],
+      "description": "Coordinates and dimensions of the letter's bounding box."
+    },
+    {
+      "name": "Pixel_Statistics",
+      "features": [
+        "onpix",
+        "x-bar",
+        "y-bar"
+      ],
+      "description": "Overall pixel count and centroid coordinates of the letter."
+    },
+    {
+      "name": "Second_Order_Moments",
+      "features": [
+        "x2bar",
+        "y2bar",
+        "xybar",
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Second\u2011order and mixed moments describing shape spread."
+    },
+    {
+      "name": "Edge_Features",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Edge\u2011related measurements capturing gradient information."
+    }
+  ],
+  "reasoning": "The 16 features naturally split into four physical groups: bounding\u2011box geometry, basic pixel statistics (count and centroid), higher\u2011order shape moments, and edge/gradient descriptors. Each group contains at least two related features and together they cover all provided attributes.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:02:59.306078+00:00",
+  "success": true,
+  "error": null
+}

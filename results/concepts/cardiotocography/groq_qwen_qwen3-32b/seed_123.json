@@ -1,0 +1,56 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Fetal_Heart_Rate_Patterns",
+      "features": [
+        "LB",
+        "AC",
+        "FM",
+        "UC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Baseline fetal heart rate patterns and accelerations/decelerations."
+    },
+    {
+      "name": "Short_and_Long_Term_Variability",
+      "features": [
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Short-term and long-term variability metrics of fetal heart rate."
+    },
+    {
+      "name": "Histogram_Characteristics",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros"
+      ],
+      "description": "Histogram-based features describing distribution shape and extremes."
+    },
+    {
+      "name": "Statistical_Descriptors",
+      "features": [
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Central tendency and dispersion measures of fetal heart rate data."
+    }
+  ],
+  "reasoning": "Grouped by domain semantics: fetal heart rate patterns (LB, AC, etc.), variability metrics (ASTV, ALTV), histogram features (Width, Min), and statistical descriptors (Mode, Mean). All features are assigned to coherent subsystems without statistical suffix bias.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:04:09.919436+00:00",
+  "success": true,
+  "error": null
+}

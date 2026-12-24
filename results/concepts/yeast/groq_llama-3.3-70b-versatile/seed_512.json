@@ -1,0 +1,31 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Cell_Membrane",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm"
+      ],
+      "description": "Features related to cell membrane components"
+    },
+    {
+      "name": "Cell_Organelles",
+      "features": [
+        "mit",
+        "erl",
+        "pox",
+        "vac",
+        "nuc"
+      ],
+      "description": "Features related to cell organelles"
+    }
+  ],
+  "reasoning": "The eight features can be grouped into cell membrane components and cell organelles, each with related features.",
+  "seed": 512,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-23T04:47:41.598752+00:00",
+  "success": true,
+  "error": null
+}

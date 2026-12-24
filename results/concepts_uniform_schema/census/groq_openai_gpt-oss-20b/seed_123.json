@@ -1,0 +1,42 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "marital_status",
+        "relationship",
+        "native_country"
+      ],
+      "description": "Basic personal attributes of individuals."
+    },
+    {
+      "name": "Employment",
+      "features": [
+        "workclass",
+        "occupation",
+        "hours_per_week",
+        "education",
+        "education_num"
+      ],
+      "description": "Work-related attributes and education level."
+    },
+    {
+      "name": "Income",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Financial gains and losses from capital."
+    }
+  ],
+  "reasoning": "The 13 census features are grouped into three coherent concepts: Demographics (personal attributes), Employment (work and education), and Income (capital gains/losses). Each concept contains at least two features and all features are included exactly once.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:33:40.169178+00:00",
+  "success": true,
+  "error": null
+}

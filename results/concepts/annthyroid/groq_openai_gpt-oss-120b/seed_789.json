@@ -1,0 +1,62 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "pregnant"
+      ],
+      "description": "Basic patient demographic and pregnancy status."
+    },
+    {
+      "name": "Medication_and_Treatment",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Current thyroid-related medications and treatments."
+    },
+    {
+      "name": "Clinical_History",
+      "features": [
+        "sick",
+        "thyroid_surgery",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Historical clinical conditions and comorbidities."
+    },
+    {
+      "name": "Thyroid_Function_Tests",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Laboratory measurements of thyroid hormone levels."
+    },
+    {
+      "name": "Diagnostic_Queries",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Flags indicating whether a hypothyroid or hyperthyroid condition is being queried."
+    }
+  ],
+  "reasoning": "Features were grouped by their clinical domain: demographics, medication/treatment, clinical history, lab tests, and query flags. This yields five coherent concepts, each with at least two features, covering all 21 variables.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T19:53:39.786586+00:00",
+  "success": true,
+  "error": null
+}

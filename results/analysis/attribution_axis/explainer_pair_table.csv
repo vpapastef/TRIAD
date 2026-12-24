@@ -1,0 +1,7 @@
+pair,top1_flip_rate,disagree_rate_jac_lt_0p5,mean_jaccard,n
+Permutation vs LIME,0.296,0.296,0.704,250
+KernelSHAP vs LIME,0.292,0.292,0.708,250
+TreeSHAP vs LIME,0.284,0.284,0.716,250
+KernelSHAP vs Permutation,0.096,0.096,0.904,250
+TreeSHAP vs Permutation,0.068,0.068,0.932,250
+TreeSHAP vs KernelSHAP,0.036,0.036,0.964,250

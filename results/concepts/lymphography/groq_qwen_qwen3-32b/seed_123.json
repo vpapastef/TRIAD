@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Structural_Changes",
+      "features": [
+        "changes in lym",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru"
+      ],
+      "description": "Morphological and structural abnormalities in lymphatic tissue and nodes."
+    },
+    {
+      "name": "Lymphatic_Flow_Blockage",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates"
+      ],
+      "description": "Obstructions, bypasses, and flow disruptions in lymphatic pathways and vessels."
+    },
+    {
+      "name": "Lymph_Node_Presence_Location",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "special forms",
+        "dislocation of",
+        "exclusion of no",
+        "no. of nodes in"
+      ],
+      "description": "Quantitative and positional characteristics of lymph nodes, including size and distribution."
+    },
+    {
+      "name": "Lymphatic_Regeneration_Uptake",
+      "features": [
+        "regeneration of",
+        "early uptake in"
+      ],
+      "description": "Physiological processes of lymphatic tissue regeneration and tracer uptake dynamics."
+    }
+  ],
+  "reasoning": "Features were grouped by their relationship to lymphatic system structure (morphological changes), flow dynamics (blockages and bypasses), node presence/positioning, and physiological processes (regeneration/uptake). Each concept captures distinct subsystems relevant to lymphography analysis.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:12:32.516342+00:00",
+  "success": true,
+  "error": null
+}

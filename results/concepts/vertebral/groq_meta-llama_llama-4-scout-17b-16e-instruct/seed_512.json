@@ -1,0 +1,29 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Geometry",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "sacral_slope",
+        "pelvic_radius"
+      ],
+      "description": "Measurements of the pelvic region."
+    },
+    {
+      "name": "Spinal_Characteristics",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Characteristics of the spine."
+    }
+  ],
+  "reasoning": "The features grouped into two concepts related to pelvic geometry and spinal characteristics, which are closely related to vertebral analysis.",
+  "seed": 512,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:10:39.913413+00:00",
+  "success": true,
+  "error": null
+}

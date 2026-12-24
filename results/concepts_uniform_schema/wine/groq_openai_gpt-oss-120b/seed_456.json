@@ -1,0 +1,48 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Basic_Chemistry",
+      "features": [
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium"
+      ],
+      "description": "Measures of ash composition and its alkalinity."
+    },
+    {
+      "name": "Phenolic_Compounds",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Concentrations of phenolic substances influencing taste and antioxidant properties."
+    },
+    {
+      "name": "Color_and_Clarity",
+      "features": [
+        "Color_intensity",
+        "Hue",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Optical properties related to wine color and clarity."
+    },
+    {
+      "name": "Alcohol_and_Acidity",
+      "features": [
+        "Alcohol",
+        "Malicacid",
+        "Proline"
+      ],
+      "description": "Primary fermentation product and related organic acids/amino acids."
+    }
+  ],
+  "reasoning": "The 13 wine features naturally split into four domain\u2011related groups: basic ash chemistry, phenolic content, optical/color characteristics, and the main fermentation product with associated acids/amino acids. Each concept contains at least two features and together they cover all features without overlap.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:06:37.687469+00:00",
+  "success": true,
+  "error": null
+}

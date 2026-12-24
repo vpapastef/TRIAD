@@ -1,0 +1,32 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Radiator_Operation",
+      "features": [
+        "time_stamp",
+        "radiator_flow_cmd",
+        "radiator_flow_rate",
+        "radiator_evap_temp",
+        "radiator_cond_temp"
+      ],
+      "description": "Timestamp and flow/temperature measurements related to the radiator subsystem."
+    },
+    {
+      "name": "Freon_Operation",
+      "features": [
+        "freon_flow_cmd",
+        "freon_flow_rate",
+        "freon_evap_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Flow commands, rates, and temperature readings for the freon subsystem."
+    }
+  ],
+  "reasoning": "All features describe two physical subsystems (radiator and freon). The timestamp is naturally associated with the radiator measurements, so it is included in the Radiator_Operation concept. This yields two coherent concepts, each with at least two features, satisfying the required grouping.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:07:30.468195+00:00",
+  "success": true,
+  "error": null
+}

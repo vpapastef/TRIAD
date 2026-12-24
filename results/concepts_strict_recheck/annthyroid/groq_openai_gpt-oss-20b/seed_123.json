@@ -1,0 +1,56 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "description": "Patient age and sex information."
+    },
+    {
+      "name": "Treatment_History",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Medications and procedures related to thyroid management."
+    },
+    {
+      "name": "Clinical_Indicators",
+      "features": [
+        "sick",
+        "pregnant",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych",
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Clinical conditions and diagnostic queries relevant to thyroid disease."
+    },
+    {
+      "name": "Thyroid_Function_Tests",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Laboratory measurements of thyroid hormone levels."
+    }
+  ],
+  "reasoning": "The 21 features are grouped into four coherent concepts: Demographics, Treatment History, Clinical Indicators, and Thyroid Function Tests, each containing at least two features and covering distinct aspects of thyroid disease data.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T18:27:22.002423+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,44 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "System_Timestamp_and_Flow_Commands",
+      "features": [
+        "time_stamp",
+        "radiator_flow_cmd",
+        "freon_flow_cmd"
+      ],
+      "description": "Timestamp and flow control commands for radiator and freon systems."
+    },
+    {
+      "name": "Flow_Rates",
+      "features": [
+        "radiator_flow_rate",
+        "freon_flow_rate"
+      ],
+      "description": "Measured flow rates of radiator and freon systems."
+    },
+    {
+      "name": "Evaporation_Temperatures",
+      "features": [
+        "radiator_evap_temp",
+        "freon_evap_temp"
+      ],
+      "description": "Evaporator temperatures for radiator and freon systems."
+    },
+    {
+      "name": "Condensation_Temperatures",
+      "features": [
+        "radiator_cond_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Condenser temperatures for radiator and freon systems."
+    }
+  ],
+  "reasoning": "The timestamp is grouped with flow commands as operational metadata. Flow rates, evaporation, and condensation temperatures are grouped by their physical roles in the thermal system. Radiator and freon components are paired to reflect their parallel subsystems.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:20:20.043717+00:00",
+  "success": true,
+  "error": null
+}

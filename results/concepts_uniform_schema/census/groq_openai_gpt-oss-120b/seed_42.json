@@ -1,0 +1,54 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographic_Attributes",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country"
+      ],
+      "description": "Basic personal demographics describing who the individual is."
+    },
+    {
+      "name": "Education",
+      "features": [
+        "education",
+        "education_num"
+      ],
+      "description": "Formal schooling information, both categorical and numeric level."
+    },
+    {
+      "name": "Employment",
+      "features": [
+        "workclass",
+        "occupation",
+        "hours_per_week"
+      ],
+      "description": "Work\u2011related characteristics indicating job type and time commitment."
+    },
+    {
+      "name": "Economic_Financial",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Financial gains and losses from capital sources."
+    },
+    {
+      "name": "Family_Status",
+      "features": [
+        "marital_status",
+        "relationship"
+      ],
+      "description": "Social relationship indicators describing family and household role."
+    }
+  ],
+  "reasoning": "The 13 census features naturally split into five coherent groups: demographics (age, sex, race, native country), education level, employment details, capital financials, and family/social status. Each concept contains at least two features and no feature is duplicated.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:00:27.649010+00:00",
+  "success": true,
+  "error": null
+}

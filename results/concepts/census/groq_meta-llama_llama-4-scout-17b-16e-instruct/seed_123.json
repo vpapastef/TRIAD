@@ -1,0 +1,48 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographic_Profile",
+      "features": [
+        "age",
+        "sex",
+        "race"
+      ],
+      "description": "Basic demographic information."
+    },
+    {
+      "name": "Socioeconomic_Status",
+      "features": [
+        "education",
+        "education_num",
+        "workclass",
+        "occupation"
+      ],
+      "description": "Indicators of socioeconomic status."
+    },
+    {
+      "name": "Personal_Life",
+      "features": [
+        "marital_status",
+        "relationship",
+        "native_country"
+      ],
+      "description": "Aspects of personal life and background."
+    },
+    {
+      "name": "Financial_Information",
+      "features": [
+        "capital_gain",
+        "capital_loss",
+        "hours_per_week"
+      ],
+      "description": "Financial and employment details."
+    }
+  ],
+  "reasoning": "The 13 features can be grouped into 4 concepts that cover demographic profile, socioeconomic status, personal life, and financial information. This grouping seems to align well with the types of questions one might ask about census data and allows for meaningful interpretation of anomaly-detection alerts.",
+  "seed": 123,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:58:39.466432+00:00",
+  "success": true,
+  "error": null
+}

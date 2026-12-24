@@ -1,0 +1,43 @@
+{
+  "dataset": "campaign",
+  "seed": 456,
+  "concepts": [
+    {
+      "name": "Client_Demographics",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Features describing the client's personal background and demographic information, such as age, occupation, marital status, and education level."
+    },
+    {
+      "name": "Client_Financials",
+      "features": [
+        "balance",
+        "housing",
+        "loan",
+        "default"
+      ],
+      "description": "Features related to the client's financial assets, liabilities, and credit history, including their average yearly balance, housing loan status, personal loan status, and credit default status."
+    },
+    {
+      "name": "Campaign_Interaction_History",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Features detailing the history and specifics of marketing campaign contacts with the client, such as the contact type, date of last contact, duration of last contact, number of contacts in the current campaign, days since previous campaign contact, number of previous contacts, and the outcome of the previous campaign."
+    }
+  ],
+  "reasoning": "The features were grouped into three distinct semantic concepts based on their domain meaning. 'Client_Demographics' captures personal background information. 'Client_Financials' focuses on the client's economic standing and credit. 'Campaign_Interaction_History' encompasses all aspects related to the marketing campaign's contact with the client, both current and previous. This grouping ensures that each concept represents a coherent aspect of the client or their interaction with the campaign, making it useful for understanding anomalies. Every feature is assigned to exactly one concept, and each concept contains at least two features, adhering to all specified constraints.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:12:32.383432+00:00"
+}

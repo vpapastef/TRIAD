@@ -1,0 +1,45 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high"
+      ],
+      "description": "Position and size of the character's bounding box."
+    },
+    {
+      "name": "Pixel_Statistics",
+      "features": [
+        "onpix",
+        "x-bar",
+        "y-bar",
+        "x2bar",
+        "y2bar",
+        "xybar",
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Statistical moments and pixel count describing the distribution of foreground pixels within the character."
+    },
+    {
+      "name": "Edge_Features",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Edge\u2011related measurements derived from gradient information of the character image."
+    }
+  ],
+  "reasoning": "The 16 features naturally split into three semantic groups: (1) bounding\u2011box geometry (coordinates and dimensions), (2) pixel\u2011level statistics (pixel count and moments that capture shape and mass distribution), and (3) edge descriptors (gradient\u2011based edge features). Each group contains at least two features and together they cover all features without overlap.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:03:15.399435+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Size_Measurements",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize"
+      ],
+      "description": "Linear dimensions and overall size of the particle track."
+    },
+    {
+      "name": "Concentration_Profile",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Concentration metrics describing the density distribution of the particle track."
+    },
+    {
+      "name": "Third_Moments",
+      "features": [
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Third-order statistical moments along longitudinal and transverse axes."
+    },
+    {
+      "name": "Shape_Parameters",
+      "features": [
+        "fAsym",
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Asymmetry, angular distribution, and spatial distance parameters characterizing the particle track's morphology."
+    }
+  ],
+  "reasoning": "The features are grouped based on their physical interpretation: size measurements (length/width/size), concentration metrics, third-order moments, and shape-related parameters (asymmetry, alpha, distance). This partitioning aligns with domain concepts in particle physics where these features describe track geometry, density distribution, and statistical properties.",
+  "seed": 456,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:13:27.849998+00:00",
+  "success": true,
+  "error": null
+}

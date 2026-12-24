@@ -1,0 +1,52 @@
+{
+  "concepts": [
+    {
+      "name": "Cell_Size_and_Extent",
+      "features": [
+        "mean radius",
+        "mean perimeter",
+        "mean area",
+        "radius error",
+        "perimeter error",
+        "area error",
+        "worst radius",
+        "worst perimeter",
+        "worst area"
+      ],
+      "description": "Features describing the overall dimensions and magnitude of the cell nucleus, such as its size and boundary length."
+    },
+    {
+      "name": "Cell_Shape_and_Contour",
+      "features": [
+        "mean smoothness",
+        "mean compactness",
+        "mean concavity",
+        "mean concave points",
+        "mean symmetry",
+        "mean fractal dimension",
+        "smoothness error",
+        "compactness error",
+        "concavity error",
+        "concave points error",
+        "symmetry error",
+        "fractal dimension error",
+        "worst smoothness",
+        "worst compactness",
+        "worst concavity",
+        "worst concave points",
+        "worst symmetry",
+        "worst fractal dimension"
+      ],
+      "description": "Features related to the geometric form, regularity, and complexity of the cell nucleus boundary, including its smoothness, compactness, and presence of indentations."
+    },
+    {
+      "name": "Cell_Texture",
+      "features": [
+        "mean texture",
+        "texture error",
+        "worst texture"
+      ],
+      "description": "Features representing the standard deviation of gray-scale values within the cell nucleus, indicating its surface roughness or internal homogeneity."
+    }
+  ]
+}

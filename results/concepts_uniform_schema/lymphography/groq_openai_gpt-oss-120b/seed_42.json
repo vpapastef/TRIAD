@@ -1,0 +1,48 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Vessel_Characteristics",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates",
+        "regeneration of",
+        "early uptake in"
+      ],
+      "description": "Characteristics of lymphatic vessels and flow, including blockages, bypasses, extravasation, regeneration, and early tracer uptake."
+    },
+    {
+      "name": "Node_Morphology",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "defect in node",
+        "special forms",
+        "dislocation of",
+        "exclusion of no",
+        "changes in stru"
+      ],
+      "description": "Morphological attributes of lymph nodes such as size alterations, defects, special forms, dislocation, exclusion, and structural changes."
+    },
+    {
+      "name": "Node_Functional_Changes",
+      "features": [
+        "changes in lym",
+        "changes in node",
+        "changes in node.1",
+        "no. of nodes in"
+      ],
+      "description": "Overall functional changes and quantitative measures of lymph nodes, including changes in lymph, node changes, and node count."
+    }
+  ],
+  "reasoning": "The 19 features naturally split into three coherent groups: (1) vessel\u2011related properties describing flow obstructions, bypasses and tracer behavior; (2) node\u2011related morphology covering size, defects and structural alterations; and (3) functional and quantitative node changes. Each concept contains at least two features and together they cover all features without overlap.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:03:06.935115+00:00",
+  "success": true,
+  "error": null
+}

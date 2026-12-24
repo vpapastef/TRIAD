@@ -1,0 +1,78 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Network_Traffic_Characteristics",
+      "features": [
+        "dur",
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "Quantitative aspects of network traffic."
+    },
+    {
+      "name": "Connection_State_and_Properties",
+      "features": [
+        "proto",
+        "service",
+        "state",
+        "sttl",
+        "dttl",
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "Properties and states of network connections."
+    },
+    {
+      "name": "Traffic_Statistics_and_Counts",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst"
+      ],
+      "description": "Counts and statistical aggregations of network traffic."
+    },
+    {
+      "name": "Security_and_Application_Indicators",
+      "features": [
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Indicators related to security and specific applications."
+    }
+  ],
+  "reasoning": "The features were grouped based on their physical or domain meaning. The first concept, 'Network_Traffic_Characteristics', includes features that describe quantitative aspects of the traffic. The second concept, 'Connection_State_and_Properties', comprises features related to connection properties and states. The third concept, 'Traffic_Statistics_and_Counts', involves statistical counts and aggregations of the traffic. The fourth concept, 'Security_and_Application_Indicators', contains features that indicate specific security and application-related information.",
+  "seed": 789,
+  "model": "openrouter:meta-llama/llama-4-scout",
+  "generated_at": "2026-08-31T17:29:06.764583+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

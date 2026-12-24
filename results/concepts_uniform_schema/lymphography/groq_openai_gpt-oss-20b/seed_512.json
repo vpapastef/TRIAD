@@ -1,0 +1,48 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Vessel_Integrity_and_Flow",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates",
+        "regeneration of",
+        "special forms",
+        "dislocation of"
+      ],
+      "description": "Assessments of lymphatic vessel structure, flow, and integrity, including blockages, bypasses, extravasation, regeneration, and morphological variations."
+    },
+    {
+      "name": "Lymph_Node_Morphology",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "no. of nodes in",
+        "exclusion of no"
+      ],
+      "description": "Indicators of lymph node size, shape, and pathology, covering enlargement, diminution, defects, changes, node count, and exclusion."
+    },
+    {
+      "name": "Lymphatic_Structural_Changes",
+      "features": [
+        "changes in lym",
+        "changes in stru",
+        "early uptake in"
+      ],
+      "description": "Dynamic changes in lymphatic uptake and structural alterations, including early uptake, changes in lymphatics, and changes in overall structure."
+    }
+  ],
+  "reasoning": "The 19 features were grouped into three coherent concepts: vessel integrity and flow, node morphology, and structural changes, each containing at least two features and covering related physical or domain aspects of lymphography.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:37:59.552691+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,31 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Physiological_Measurements",
+      "features": [
+        "glucose",
+        "blood_pressure",
+        "skin_thickness",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Measurements of physiological parameters related to diabetes."
+    },
+    {
+      "name": "Demographic_And_Family_History",
+      "features": [
+        "n_pregnancies",
+        "age",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Features related to demographic information and family history of diabetes."
+    }
+  ],
+  "reasoning": "The features are grouped into physiological measurements and demographic and family history, as these are two distinct aspects of diabetes diagnosis and monitoring.",
+  "seed": 42,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-22T17:49:33.009463+00:00",
+  "success": true,
+  "error": null
+}

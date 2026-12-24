@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Refractive_Silicon",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silicon concentration, key optical properties."
+    },
+    {
+      "name": "Alkali_Earth_Metals",
+      "features": [
+        "Na",
+        "K",
+        "Mg",
+        "Ca",
+        "Ba"
+      ],
+      "description": "Concentrations of alkali and alkaline\u2011earth elements influencing glass chemistry."
+    },
+    {
+      "name": "Minor_Elements",
+      "features": [
+        "Al",
+        "Fe"
+      ],
+      "description": "Aluminum and iron contents, affecting color and durability."
+    }
+  ],
+  "reasoning": "The nine glass features naturally split into three groups: optical property (RI and Si), major alkali/alkaline\u2011earth constituents, and minor elements (Al and Fe). Each group contains at least two features and together cover all features.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:01:36.167432+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Reproductive_and_Demographic",
+      "features": [
+        "n_pregnancies",
+        "age"
+      ],
+      "description": "Number of pregnancies and age of the patient, reflecting reproductive history and demographic context."
+    },
+    {
+      "name": "Metabolic_and_Body_Composition",
+      "features": [
+        "glucose",
+        "insulin",
+        "bmi",
+        "skin_thickness"
+      ],
+      "description": "Measures of glucose metabolism, insulin levels, body mass index, and skin thickness, indicating metabolic health and body composition."
+    },
+    {
+      "name": "Blood_Pressure_and_Pedigree",
+      "features": [
+        "blood_pressure",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Systolic blood pressure and diabetes pedigree function, representing cardiovascular status and genetic predisposition."
+    }
+  ],
+  "reasoning": "The eight features are grouped into three coherent concepts: reproductive/demographic, metabolic/body composition, and blood pressure/family history, each containing at least two related features.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:39:30.243021+00:00",
+  "success": true,
+  "error": null
+}

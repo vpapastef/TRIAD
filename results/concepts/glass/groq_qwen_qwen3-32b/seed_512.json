@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Refractive_Index_and_Silicon",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silicon content, key properties of glass composition."
+    },
+    {
+      "name": "Alkali_and_Alkaline_Earth_Metals",
+      "features": [
+        "Na",
+        "K",
+        "Mg",
+        "Ca"
+      ],
+      "description": "Common alkali and alkaline earth metal oxides in glass formulation."
+    },
+    {
+      "name": "Minor_Metal_Components",
+      "features": [
+        "Al",
+        "Ba",
+        "Fe"
+      ],
+      "description": "Trace or minor metallic elements present in glass composition."
+    }
+  ],
+  "reasoning": "RI is grouped with Si as silicon content directly affects refractive index in glass. Alkali (Na, K) and alkaline earth (Mg, Ca) metals form a natural chemical grouping. Remaining metals (Al, Ba, Fe) represent minor constituents. This satisfies the 2-4 concept range for 9 features while maintaining domain coherence.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:08:51.674578+00:00",
+  "success": true,
+  "error": null
+}

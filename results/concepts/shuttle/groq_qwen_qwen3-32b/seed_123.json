@@ -1,0 +1,32 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Flow_Control_Commands_and_Rates",
+      "features": [
+        "radiator_flow_cmd",
+        "radiator_flow_rate",
+        "freon_flow_cmd",
+        "freon_flow_rate",
+        "time_stamp"
+      ],
+      "description": "Commands and flow rates for radiator and freon systems, including timestamp for operational context."
+    },
+    {
+      "name": "Evaporation_and_Condensation_Temperatures",
+      "features": [
+        "radiator_evap_temp",
+        "freon_evap_temp",
+        "radiator_cond_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Temperature measurements at evaporation and condensation stages for radiator and freon systems."
+    }
+  ],
+  "reasoning": "The features are grouped into two concepts: one combining flow control commands, rates, and timestamp (as operational context), and another grouping temperature measurements by their thermodynamic stage (evaporation/condensation) across both systems. The timestamp is attached to flow control features as it provides temporal context for system operations.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:17:12.333741+00:00",
+  "success": true,
+  "error": null
+}

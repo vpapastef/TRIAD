@@ -1,0 +1,4 @@
+explainer,detector,feat_disagree_macro
+native,ecod,0.41612402116402114
+native,iforest,0.3997108994708995
+native,ocsvm,0.32265396825396825

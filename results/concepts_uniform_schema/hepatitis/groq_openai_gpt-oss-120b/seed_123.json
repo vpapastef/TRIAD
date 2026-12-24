@@ -1,0 +1,60 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Basic patient demographic information."
+    },
+    {
+      "name": "Treatment",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Therapeutic interventions administered to the patient."
+    },
+    {
+      "name": "Clinical_Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "Patient-reported symptoms commonly associated with hepatitis."
+    },
+    {
+      "name": "Physical_Exam",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Findings from the physical examination of the abdomen and skin."
+    },
+    {
+      "name": "Lab_And_Histology",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Laboratory test results and histological assessment of liver tissue."
+    }
+  ],
+  "reasoning": "The 19 features naturally separate into five coherent groups: demographics, treatment, reported symptoms, physical examination findings, and laboratory/histology results. Each group contains at least two features and reflects a distinct clinical domain, satisfying the required concept count for a dataset of this size.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:02:00.877020+00:00",
+  "success": true,
+  "error": null
+}

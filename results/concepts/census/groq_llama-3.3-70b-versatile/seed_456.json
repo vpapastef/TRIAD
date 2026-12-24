@@ -1,0 +1,42 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country"
+      ],
+      "description": "Basic demographic information about an individual."
+    },
+    {
+      "name": "Socioeconomic_Status",
+      "features": [
+        "workclass",
+        "education",
+        "education_num",
+        "occupation",
+        "relationship",
+        "marital_status"
+      ],
+      "description": "Features related to an individual's social and economic standing."
+    },
+    {
+      "name": "Economic_Activity",
+      "features": [
+        "capital_gain",
+        "capital_loss",
+        "hours_per_week"
+      ],
+      "description": "Features related to an individual's economic activity and income."
+    }
+  ],
+  "reasoning": "The features were grouped based on their relevance to demographic information, socioeconomic status, and economic activity. This partitioning allows for a clear understanding of the different aspects of an individual's life and can help in identifying patterns and anomalies in the data.",
+  "seed": 456,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-21T16:27:41.269483+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,62 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Patient_Demographics",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "description": "Basic demographic information about the patient."
+    },
+    {
+      "name": "Thyroid_Medications",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "lithium"
+      ],
+      "description": "Current or historical use of thyroid-related medications."
+    },
+    {
+      "name": "Thyroid_Medical_History",
+      "features": [
+        "sick",
+        "pregnant",
+        "thyroid_surgery",
+        "I131_treatment",
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Medical history and interventions related to thyroid conditions."
+    },
+    {
+      "name": "Thyroid_Physical_Conditions",
+      "features": [
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Physical and psychological conditions associated with thyroid health."
+    },
+    {
+      "name": "Thyroid_Function_Lab_Results",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Laboratory measurements of thyroid hormone levels and related indices."
+    }
+  ],
+  "reasoning": "Features were grouped by domain relevance: demographics (age, sex), medications (thyroid drugs), medical history (treatments/conditions), physical/psychological conditions (goitre, tumor, etc.), and lab results (hormone levels). Each concept aligns with clinical subsystems for actionable anomaly detection.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T19:54:28.250097+00:00",
+  "success": true,
+  "error": null
+}

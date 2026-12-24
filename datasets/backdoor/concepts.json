@@ -1,0 +1,76 @@
+{
+  "concepts": [
+    {
+      "name": "Basic_Flow_Metadata",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state"
+      ],
+      "description": "Fundamental identifiers and status of the network flow."
+    },
+    {
+      "name": "Packet_Byte_Statistics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "smean",
+        "dmean"
+      ],
+      "description": "Quantitative measures of packets, bytes, and data transfer rates for both source and destination."
+    },
+    {
+      "name": "Network_Timing_TCP_Control",
+      "features": [
+        "sttl",
+        "dttl",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat"
+      ],
+      "description": "Features related to network latency, jitter, TCP windowing, connection establishment timings, and time-to-live values."
+    },
+    {
+      "name": "Connection_Tracking_Context",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_sm_ips_ports"
+      ],
+      "description": "Features derived from tracking connections over time and across different source/destination pairs, providing contextual information about related flows."
+    },
+    {
+      "name": "Application_Layer_Details",
+      "features": [
+        "trans_depth",
+        "response_body_len",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd"
+      ],
+      "description": "Specific attributes related to application-level protocols like HTTP and FTP, detailing transaction depth, response size, and command usage."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymph_Node_Changes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "changes in lym"
+      ],
+      "description": "Changes in lymph nodes."
+    },
+    {
+      "name": "Node_Structure_Changes",
+      "features": [
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru"
+      ],
+      "description": "Changes in node structure."
+    },
+    {
+      "name": "Lymphatic_System_Function",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates",
+        "regeneration of",
+        "early uptake in"
+      ],
+      "description": "Lymphatic system function and related features."
+    },
+    {
+      "name": "Lymphography_Classification",
+      "features": [
+        "special forms",
+        "dislocation of",
+        "exclusion of no",
+        "no. of nodes in"
+      ],
+      "description": "Features related to lymphography classification."
+    }
+  ],
+  "reasoning": "The 18 features were grouped into 4 concepts based on their physical or domain meaning. The groups are lymph node changes, node structure changes, lymphatic system function, and lymphography classification.",
+  "seed": 42,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:03:05.003698+00:00",
+  "success": true,
+  "error": null
+}

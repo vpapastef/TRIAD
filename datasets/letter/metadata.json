@@ -1,0 +1,27 @@
+{
+  "source": "UCI/ODDS",
+  "description": "Letter Recognition - minority letter (H) as anomaly",
+  "anomaly_definition": "Classes ['H'] as anomalies",
+  "n_samples": 20000,
+  "n_features": 16,
+  "n_anomalies": 734,
+  "anomaly_ratio": 0.0367,
+  "feature_names": [
+    "x-box",
+    "y-box",
+    "width",
+    "high",
+    "onpix",
+    "x-bar",
+    "y-bar",
+    "x2bar",
+    "y2bar",
+    "xybar",
+    "x2ybr",
+    "xy2br",
+    "x-ege",
+    "xegvy",
+    "y-ege",
+    "yegvx"
+  ]
+}

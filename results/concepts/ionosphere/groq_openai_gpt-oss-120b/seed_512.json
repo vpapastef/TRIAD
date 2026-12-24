@@ -1,0 +1,63 @@
+{
+  "dataset": "ionosphere",
+  "concepts": [
+    {
+      "name": "Early_Pulse_Complex",
+      "features": [
+        "radar_pulse_1_real",
+        "radar_pulse_1_imag",
+        "radar_pulse_2_real",
+        "radar_pulse_2_imag",
+        "radar_pulse_3_real",
+        "radar_pulse_3_imag",
+        "radar_pulse_4_real",
+        "radar_pulse_4_imag",
+        "radar_pulse_5_real",
+        "radar_pulse_5_imag",
+        "radar_pulse_6_real",
+        "radar_pulse_6_imag"
+      ],
+      "description": "Complex-valued measurements (real and imaginary) for the first six radar pulses."
+    },
+    {
+      "name": "Mid_Pulse_Complex",
+      "features": [
+        "radar_pulse_7_real",
+        "radar_pulse_7_imag",
+        "radar_pulse_8_real",
+        "radar_pulse_8_imag",
+        "radar_pulse_9_real",
+        "radar_pulse_9_imag",
+        "radar_pulse_10_real",
+        "radar_pulse_10_imag",
+        "radar_pulse_11_real",
+        "radar_pulse_11_imag",
+        "radar_pulse_12_real",
+        "radar_pulse_12_imag"
+      ],
+      "description": "Complex-valued measurements for radar pulses seven through twelve."
+    },
+    {
+      "name": "Late_Pulse_Complex",
+      "features": [
+        "radar_pulse_13_real",
+        "radar_pulse_13_imag",
+        "radar_pulse_14_real",
+        "radar_pulse_14_imag",
+        "radar_pulse_15_real",
+        "radar_pulse_15_imag",
+        "radar_pulse_16_real",
+        "radar_pulse_16_imag",
+        "radar_pulse_17_real",
+        "radar_pulse_17_imag"
+      ],
+      "description": "Complex-valued measurements for the final five radar pulses."
+    }
+  ],
+  "reasoning": "The 34 radar pulse features represent complex-valued measurements for 17 sequential pulses. Grouping them by contiguous pulse ranges (early, mid, late) keeps related real and imag components together while limiting the number of concepts to three, which fits the recommended 3\u20116 concepts for a dataset of this size.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:02:59.721029+00:00",
+  "success": true,
+  "error": null
+}

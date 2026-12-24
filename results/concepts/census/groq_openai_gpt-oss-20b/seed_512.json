@@ -1,0 +1,48 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographic_Profile",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "marital_status",
+        "native_country"
+      ],
+      "description": "Basic demographic attributes of the individual."
+    },
+    {
+      "name": "Employment_Information",
+      "features": [
+        "workclass",
+        "occupation",
+        "relationship",
+        "hours_per_week"
+      ],
+      "description": "Employment status, job role, family role in workplace, and weekly working hours."
+    },
+    {
+      "name": "Educational_Background",
+      "features": [
+        "education",
+        "education_num"
+      ],
+      "description": "Formal education level and its numeric representation."
+    },
+    {
+      "name": "Income_Components",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Capital gains and losses contributing to overall income."
+    }
+  ],
+  "reasoning": "The 13 census features are grouped into four coherent concepts: demographics, employment details, education, and income components, each containing at least two related attributes.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:10:13.902170+00:00",
+  "success": true,
+  "error": null
+}

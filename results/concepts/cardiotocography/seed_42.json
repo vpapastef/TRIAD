@@ -1,0 +1,53 @@
+{
+  "dataset": "cardiotocography",
+  "seed": 42,
+  "concepts": [
+    {
+      "name": "Fetal Heart Rate Baseline and Events",
+      "features": [
+        "LB",
+        "AC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "These features describe the fundamental baseline fetal heart rate and significant transient events like accelerations and decelerations, which are critical indicators of fetal well-being."
+    },
+    {
+      "name": "Fetal Heart Rate Variability",
+      "features": [
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "These features quantify the short-term and long-term fluctuations in the fetal heart rate, which are crucial for assessing the health and neurological status of the fetus."
+    },
+    {
+      "name": "Fetal Heart Rate Histogram Distribution",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "This concept encompasses various statistical and morphological characteristics derived from the FHR histogram, providing a comprehensive view of the FHR distribution over the monitoring period."
+    },
+    {
+      "name": "Fetal and Uterine Activity",
+      "features": [
+        "FM",
+        "UC"
+      ],
+      "description": "These features represent the frequency of fetal movements and uterine contractions, which are external factors that can influence fetal heart rate patterns and overall fetal status."
+    }
+  ],
+  "reasoning": "I grouped the features into four semantic concepts based on their domain meaning in cardiotocography. 'Fetal Heart Rate Baseline and Events' captures the core FHR and critical transient changes. 'Fetal Heart Rate Variability' focuses on the fluctuations in FHR, which are distinct from baseline and events. 'Fetal Heart Rate Histogram Distribution' groups all features that describe the statistical properties and shape of the FHR histogram. Finally, 'Fetal and Uterine Activity' combines the external factors of fetal movement and uterine contractions. This grouping ensures all features are assigned, each concept has at least two features, and the concepts are meaningful for anomaly detection, allowing a domain expert to understand what aspect of the entity is unusual if a concept is flagged.",
+  "generated_at": "2026-02-07T18:38:33.578266+00:00"
+}

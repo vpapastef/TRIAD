@@ -1,0 +1,35 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Size_and_Contrast",
+      "features": [
+        "area",
+        "contrast"
+      ],
+      "description": "Overall lesion size and visual contrast between tissue and background."
+    },
+    {
+      "name": "Intensity_Stats",
+      "features": [
+        "gray_level",
+        "mean_square_intensity"
+      ],
+      "description": "Statistical measures of pixel intensity within the region."
+    },
+    {
+      "name": "Gradient_Metrics",
+      "features": [
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Quantities describing edge strength and gradient variation."
+    }
+  ],
+  "reasoning": "Features were grouped by their physical meaning: size and contrast form a spatial\u2011visual concept, gray level and mean\u2011square intensity capture intensity statistics, and gradient strength with its squared root capture edge\u2011related texture information.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:05:21.239709+00:00",
+  "success": true,
+  "error": null
+}

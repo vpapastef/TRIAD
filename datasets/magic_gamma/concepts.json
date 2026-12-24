@@ -1,0 +1,32 @@
+{
+  "concepts": [
+    {
+      "name": "Shower_Image_Extent",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize"
+      ],
+      "description": "These features describe the overall physical dimensions (length, width) and total intensity or magnitude (size) of the gamma-ray shower image as detected by the telescope. Anomalies here would indicate an event with unusually large, small, elongated, or compact overall dimensions or energy deposition."
+    },
+    {
+      "name": "Shower_Image_Morphology",
+      "features": [
+        "fConc",
+        "fConc1",
+        "fAsym",
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "This concept groups features related to the internal shape, concentration of light, and symmetry properties of the shower image. 'fConc' and 'fConc1' measure light concentration, 'fAsym' measures asymmetry, and 'fM3Long'/'fM3Trans' are third moments describing skewness along and perpendicular to the major axis. Anomalies would suggest an event with an unusual distribution of light, peculiar asymmetry, or atypical higher-order shape moments."
+    },
+    {
+      "name": "Shower_Image_Position_Orientation",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "These features describe the angular orientation of the shower image's major axis ('fAlpha') and its radial distance from the camera's center ('fDist'). Anomalies in this concept could point to unusual event arrival angles or positions on the detector, potentially indicating a misaligned event or an unusual source direction."
+    }
+  ]
+}

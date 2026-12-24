@@ -1,0 +1,30 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Texture_and_Intensity",
+      "features": [
+        "gray_level",
+        "mean_square_intensity",
+        "contrast"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Gradient_and_Shape",
+      "features": [
+        "area",
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    }
+  ],
+  "reasoning": "Hierarchical average-linkage clustering on the feature co-occurrence matrix aggregated from 25 partitions (5 LLMs x up to 5 seeds). Target K = 3 (median across input partitions).",
+  "seed": 0,
+  "model": "consensus:hierarchical-avg-linkage",
+  "generated_at": "",
+  "success": true,
+  "n_input_partitions": 25,
+  "target_k": 3
+}

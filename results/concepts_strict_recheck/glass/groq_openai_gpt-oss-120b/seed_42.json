@@ -1,0 +1,32 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Optical_and_Silicon",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silicon content, reflecting optical properties of glass."
+    },
+    {
+      "name": "Chemical_Composition_Others",
+      "features": [
+        "Na",
+        "Mg",
+        "Al",
+        "K",
+        "Ca",
+        "Ba",
+        "Fe"
+      ],
+      "description": "Concentrations of other elemental oxides influencing glass chemistry."
+    }
+  ],
+  "reasoning": "RI measures optical property while Si is the primary glass former; grouping them highlights optical characteristics. The remaining elements are oxide concentrations that define the chemical composition, so they form a separate concept.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T15:07:56.039698+00:00",
+  "success": true,
+  "error": null
+}

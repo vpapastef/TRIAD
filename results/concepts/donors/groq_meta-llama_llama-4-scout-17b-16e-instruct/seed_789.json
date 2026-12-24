@@ -1,0 +1,46 @@
+{
+  "dataset": "donors",
+  "concepts": [
+    {
+      "name": "Teacher_Referred_Donations",
+      "features": [
+        "at_least_1_teacher_referred_donor",
+        "teacher_referred_count"
+      ],
+      "description": "Metrics related to donations referred by teachers."
+    },
+    {
+      "name": "Non_Teacher_Referred_Donations",
+      "features": [
+        "three_or_more_non_teacher_referred_donors",
+        "one_non_teacher_referred_donor_giving_100_plus",
+        "non_teacher_referred_count"
+      ],
+      "description": "Metrics related to donations not referred by teachers."
+    },
+    {
+      "name": "Donation_Quality",
+      "features": [
+        "at_least_1_green_donation",
+        "donation_from_thoughtful_donor",
+        "great_messages_proportion"
+      ],
+      "description": "Indicators of high-quality or impactful donations."
+    },
+    {
+      "name": "Fundraising_Status",
+      "features": [
+        "fully_funded",
+        "great_chat"
+      ],
+      "description": "Status and engagement metrics for fundraising campaigns."
+    }
+  ],
+  "reasoning": "The features partitioned into four concepts based on their thematic relationships: teacher-referred donations, non-teacher-referred donations, donation quality, and fundraising status. This grouping facilitates understanding and acting on anomaly-detection alerts at the subsystem level.",
+  "seed": 789,
+  "model": "openrouter:meta-llama/llama-4-scout",
+  "generated_at": "2026-08-31T17:31:33.539542+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

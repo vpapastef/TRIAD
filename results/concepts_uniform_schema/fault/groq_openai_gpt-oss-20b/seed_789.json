@@ -1,0 +1,68 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum"
+      ],
+      "description": "Minimum and maximum X and Y coordinates defining the object's bounding rectangle."
+    },
+    {
+      "name": "Conveyor_and_Orientation",
+      "features": [
+        "Length_of_Conveyer",
+        "Orientation_Index"
+      ],
+      "description": "Length of the conveyor and orientation index of the object."
+    },
+    {
+      "name": "Steel_Properties",
+      "features": [
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Steel type indicators and plate thickness."
+    },
+    {
+      "name": "Luminosity_Stats",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Statistical measures of luminosity and its index."
+    },
+    {
+      "name": "Shape_Indices",
+      "features": [
+        "Pixels_Areas",
+        "X_Perimeter",
+        "Y_Perimeter",
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "LogOfAreas",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "SigmoidOfAreas"
+      ],
+      "description": "Various shape-related indices, area, perimeter, and log-transformed metrics."
+    }
+  ],
+  "reasoning": "Grouped features by physical or domain meaning: bounding box coordinates, conveyor length with orientation, steel properties, luminosity statistics, and a comprehensive set of shape indices.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:35:33.991394+00:00",
+  "success": true,
+  "error": null
+}

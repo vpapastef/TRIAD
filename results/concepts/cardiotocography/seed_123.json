@@ -1,0 +1,47 @@
+{
+  "dataset": "cardiotocography",
+  "seed": 123,
+  "concepts": [
+    {
+      "name": "Fetal Heart Rate Pattern & Events",
+      "features": [
+        "LB",
+        "AC",
+        "DL",
+        "DS",
+        "DP",
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "This concept encompasses the baseline fetal heart rate, its short-term and long-term variability, and specific events like accelerations and decelerations. Anomalies here would indicate issues with the fundamental rhythm and responsiveness of the fetal heart."
+    },
+    {
+      "name": "FHR Histogram Distribution",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "This concept describes the statistical distribution and shape of the fetal heart rate histogram. Anomalies in these features would suggest an unusual overall pattern or spread of heart rates over the monitoring period."
+    },
+    {
+      "name": "Fetal & Uterine Activity",
+      "features": [
+        "FM",
+        "UC"
+      ],
+      "description": "This concept includes measures related to fetal movement and uterine contractions. Anomalies in these features could indicate unusual fetal activity levels or abnormal uterine contraction patterns, which are crucial for assessing fetal well-being and labor progression."
+    }
+  ],
+  "reasoning": "I grouped the features into three semantic concepts based on their domain meaning in cardiotocography. 'Fetal Heart Rate Pattern & Events' captures the core FHR characteristics, including baseline, variability, accelerations, and decelerations. 'FHR Histogram Distribution' groups all features that describe the statistical properties and shape of the FHR histogram. 'Fetal & Uterine Activity' combines fetal movement and uterine contractions, which are external but critical indicators. This grouping ensures each concept has at least two features, all features are assigned, and the concepts are distinct and meaningful for anomaly detection, avoiding statistical suffix-based grouping.",
+  "generated_at": "2026-02-07T18:45:42.263314+00:00"
+}

@@ -1,0 +1,60 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Patient demographic information."
+    },
+    {
+      "name": "Treatments",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Therapeutic interventions administered."
+    },
+    {
+      "name": "Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "Subjective clinical symptoms reported by the patient."
+    },
+    {
+      "name": "Physical_Exam",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Physical examination findings indicating organ enlargement, vascular changes, and fluid accumulation."
+    },
+    {
+      "name": "Diagnostic_Tests",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Laboratory and histopathological tests used to assess liver function and disease severity."
+    }
+  ],
+  "reasoning": "Grouped features by domain meaning: demographics, treatments, symptoms, physical exam findings, and diagnostic tests. Each concept contains at least two features and all 19 features are included exactly once.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:36:38.269332+00:00",
+  "success": true,
+  "error": null
+}

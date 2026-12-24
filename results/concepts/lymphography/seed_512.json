@@ -1,0 +1,40 @@
+{
+  "dataset": "lymphography",
+  "seed": 512,
+  "concepts": [
+    {
+      "name": "Lymphatic_Vessel_Dynamics",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates",
+        "regeneration of",
+        "early uptake in"
+      ],
+      "description": "This concept describes the state, patency, flow, and integrity of the lymphatic vessels. It includes features related to blockages, bypasses, leakage of lymph fluid, regeneration of vessels, and the speed of contrast uptake, which indicates the functional status of the lymphatic drainage system. Anomalies in this group would point to issues directly affecting the lymphatic pathways."
+    },
+    {
+      "name": "Lymph_Node_Morphology_and_Involvement",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "changes in lym",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "special forms",
+        "dislocation of",
+        "exclusion of no",
+        "no. of nodes in"
+      ],
+      "description": "This concept encompasses features related to the physical attributes, structural integrity, size, position, and overall involvement of the lymph nodes. Anomalies in this group would indicate structural abnormalities, changes in size (diminished or enlarged), altered distribution, or impaired visualization of the lymph nodes, which are critical indicators of disease progression or response."
+    }
+  ],
+  "reasoning": "The features were grouped into two primary semantic concepts based on their domain meaning in lymphography: those related to the lymphatic vessels themselves and their function (Lymphatic_Vessel_Dynamics), and those related to the lymph nodes' physical characteristics and involvement (Lymph_Node_Morphology_and_Involvement). This distinction is fundamental in understanding lymphatic system pathology. 'Early uptake in' was placed with vessel dynamics as it reflects the rate of flow through the vessels into the nodes. 'Changes in stru', 'special forms', 'dislocation of', 'exclusion of no', and 'no. of nodes in' were all assigned to the lymph node concept as they describe various aspects of node pathology, morphology, or quantitative involvement. Each concept contains multiple features, and every feature from the original list has been assigned to exactly one concept, ensuring comprehensive coverage and meaningful anomaly detection.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:27:28.198785+00:00"
+}

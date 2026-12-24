@@ -1,0 +1,77 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Metadata",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "is_sm_ips_ports"
+      ],
+      "description": "Basic connection identifiers and protocol attributes."
+    },
+    {
+      "name": "Traffic_Stats",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sttl",
+        "dttl",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt",
+        "stcpb",
+        "dtcpb"
+      ],
+      "description": "Counts, sizes, loads, losses and TTL information for source and destination traffic."
+    },
+    {
+      "name": "Timing_TCP_Metrics",
+      "features": [
+        "sjit",
+        "djit",
+        "swin",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "Inter\u2011arrival, window, round\u2011trip and other timing metrics of the TCP flow."
+    },
+    {
+      "name": "Content_Application_Indicators",
+      "features": [
+        "trans_depth",
+        "response_body_len",
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd"
+      ],
+      "description": "Features describing payload characteristics, service\u2011specific counters and application\u2011level flags."
+    }
+  ],
+  "reasoning": "The 42 features naturally split into four semantic groups: (1) connection identifiers, (2) raw traffic volume and loss statistics, (3) timing and TCP\u2011specific metrics, and (4) content/application indicators such as HTTP/FTP counters and payload lengths. Each group contains at least two features and together they cover the entire feature set without overlap.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-09-01T09:05:15.128337+00:00",
+  "success": true,
+  "error": null
+}

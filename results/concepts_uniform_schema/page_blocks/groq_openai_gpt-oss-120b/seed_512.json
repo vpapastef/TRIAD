@@ -1,0 +1,39 @@
+{
+  "dataset": "page_blocks",
+  "concepts": [
+    {
+      "name": "Geometric_Shape",
+      "features": [
+        "height",
+        "length",
+        "area",
+        "eccen"
+      ],
+      "description": "Physical size and shape measurements of a page block."
+    },
+    {
+      "name": "Black_Pixel_Statistics",
+      "features": [
+        "blackpix",
+        "p_black",
+        "blackand",
+        "p_and"
+      ],
+      "description": "Counts and proportions of black pixels within the block."
+    },
+    {
+      "name": "Texture_Transitions",
+      "features": [
+        "mean_tr",
+        "wb_trans"
+      ],
+      "description": "Metrics describing pixel intensity transitions and white\u2011black texture."
+    }
+  ],
+  "reasoning": "The features naturally split into three groups: geometric dimensions (height, length, area, eccentricity), black\u2011pixel related statistics (pixel counts and proportions), and texture/transition measures (mean transition and white\u2011black transition). Each concept contains at least two features and together they cover all ten features.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:04:25.340510+00:00",
+  "success": true,
+  "error": null
+}

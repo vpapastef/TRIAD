@@ -1,0 +1,59 @@
+{
+  "dataset": "breast_cancer",
+  "concepts": [
+    {
+      "name": "Size_Measures",
+      "features": [
+        "mean radius",
+        "radius error",
+        "worst radius",
+        "mean perimeter",
+        "perimeter error",
+        "worst perimeter",
+        "mean area",
+        "area error",
+        "worst area"
+      ],
+      "description": "Measurements related to overall tumor size, including radius, perimeter, and area in their mean, error, and worst forms."
+    },
+    {
+      "name": "Texture_Measures",
+      "features": [
+        "mean texture",
+        "texture error",
+        "worst texture"
+      ],
+      "description": "Statistical texture characteristics of the tumor cells, captured as mean, error, and worst values."
+    },
+    {
+      "name": "Shape_Measures",
+      "features": [
+        "mean smoothness",
+        "smoothness error",
+        "worst smoothness",
+        "mean compactness",
+        "compactness error",
+        "worst compactness",
+        "mean concavity",
+        "concavity error",
+        "worst concavity",
+        "mean concave points",
+        "concave points error",
+        "worst concave points",
+        "mean symmetry",
+        "symmetry error",
+        "worst symmetry",
+        "mean fractal dimension",
+        "fractal dimension error",
+        "worst fractal dimension"
+      ],
+      "description": "Features describing tumor shape and border irregularities, covering smoothness, compactness, concavity, concave points, symmetry, and fractal dimension across mean, error, and worst metrics."
+    }
+  ],
+  "reasoning": "The 30 features naturally fall into three physical groups: size\u2011related dimensions (radius, perimeter, area), texture, and shape\u2011related characteristics. Grouping each physical quantity\u2019s mean, error, and worst variants together keeps concepts coherent and satisfies the requirement of at least two features per concept while staying within the recommended 3\u20116 concepts for a 30\u2011feature dataset.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T15:09:29.303839+00:00",
+  "success": true,
+  "error": null
+}

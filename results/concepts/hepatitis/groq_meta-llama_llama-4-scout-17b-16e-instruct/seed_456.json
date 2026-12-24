@@ -1,0 +1,60 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Patient_Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Patient's age and sex."
+    },
+    {
+      "name": "Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "Symptoms reported by the patient."
+    },
+    {
+      "name": "Physical_Examination",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Physical examination findings."
+    },
+    {
+      "name": "Lab_Tests",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Laboratory test results."
+    },
+    {
+      "name": "Treatment",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Treatment information."
+    }
+  ],
+  "reasoning": "The 20 features can be grouped into 5 concepts based on their physical or domain meaning: patient demographics, symptoms, physical examination findings, laboratory test results, and treatment information.",
+  "seed": 456,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:01:27.795317+00:00",
+  "success": true,
+  "error": null
+}

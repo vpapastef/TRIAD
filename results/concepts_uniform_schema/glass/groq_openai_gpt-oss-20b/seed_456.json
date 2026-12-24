@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Refractive_Index_and_Metal_Oxides",
+      "features": [
+        "RI",
+        "Ba",
+        "Fe"
+      ],
+      "description": "Refractive index and heavy metal oxides influencing optical properties."
+    },
+    {
+      "name": "Major_Silicate_Oxides",
+      "features": [
+        "Si",
+        "Al",
+        "Na",
+        "K"
+      ],
+      "description": "Major silicate network oxides contributing to glass structure."
+    },
+    {
+      "name": "Alkaline_Earth_Oxides",
+      "features": [
+        "Ca",
+        "Mg"
+      ],
+      "description": "Alkaline earth metal oxides affecting glass durability."
+    }
+  ],
+  "reasoning": "Grouped by chemical role: refractive index with heavy metals, major silicate network oxides, and alkaline earth oxides.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:35:52.112140+00:00",
+  "success": true,
+  "error": null
+}

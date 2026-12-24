@@ -1,0 +1,51 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high"
+      ],
+      "description": "Measurements of the letter's bounding box."
+    },
+    {
+      "name": "Bar_Center_of_Gravity",
+      "features": [
+        "x-bar",
+        "y-bar",
+        "x2bar",
+        "y2bar",
+        "xybar"
+      ],
+      "description": "Center of gravity and bar measurements."
+    },
+    {
+      "name": "Higher_Order_Moments",
+      "features": [
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Higher order moments of the letter's shape."
+    },
+    {
+      "name": "Edge_and_Pixel_Density",
+      "features": [
+        "onpix",
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Measurements of edge and pixel density."
+    }
+  ],
+  "reasoning": "The 16 features group into concepts related to the bounding box, center of gravity and bar measurements, higher order moments, and edge and pixel density.",
+  "seed": 42,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:02:22.141251+00:00",
+  "success": true,
+  "error": null
+}

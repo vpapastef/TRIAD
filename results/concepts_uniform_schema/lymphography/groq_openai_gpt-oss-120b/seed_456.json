@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_System_Integrity",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "by pass",
+        "extravasates",
+        "regeneration of",
+        "early uptake in"
+      ],
+      "description": "Indicators of overall lymphatic flow and functional integrity, including blockages, bypasses, leakage, and regenerative activity."
+    },
+    {
+      "name": "Lymphatic_Blockage_Details",
+      "features": [
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "changes in lym"
+      ],
+      "description": "Specific observations of blockages within lymphatic channels and associated morphological changes."
+    },
+    {
+      "name": "Lymph_Node_Size",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar"
+      ],
+      "description": "Direct measurements of lymph node size reduction or enlargement."
+    },
+    {
+      "name": "Lymph_Node_Morphology",
+      "features": [
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "special forms",
+        "dislocation of",
+        "exclusion of no",
+        "no. of nodes in"
+      ],
+      "description": "Structural and qualitative alterations of lymph nodes, including defects, shape changes, special forms, displacements, and count."
+    }
+  ],
+  "reasoning": "The 19 features naturally separate into four coherent groups: (1) overall lymphatic system integrity, (2) detailed blockage observations, (3) size alterations of nodes, and (4) broader morphological changes of nodes. Each concept contains at least two features and no feature appears in more than one group, satisfying the required constraints.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:03:17.430207+00:00",
+  "success": true,
+  "error": null
+}

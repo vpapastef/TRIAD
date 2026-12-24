@@ -1,0 +1,43 @@
+{
+  "dataset": "letter",
+  "seed": 42,
+  "concepts": [
+    {
+      "name": "Bounding Box and Pixel Density",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high",
+        "onpix"
+      ],
+      "description": "These features describe the overall rectangular region occupied by the letter, its position on the image, and the total number of 'on' pixels that constitute the letter. Anomalies in this concept could indicate a letter that is unusually large, small, misplaced, or has an abnormal pixel density relative to its bounding box."
+    },
+    {
+      "name": "Pixel Shape Moments",
+      "features": [
+        "x-bar",
+        "y-bar",
+        "x2bar",
+        "y2bar",
+        "xybar",
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "These features represent various statistical moments of the 'on' pixels' distribution, capturing the letter's central tendency, spread, skewness, and orientation. Anomalies in these features would suggest a distorted or malformed character shape, independent of its overall size or position."
+    },
+    {
+      "name": "Edge Characteristics",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "These features quantify the number and distribution of edges along the horizontal and vertical axes, including weighted counts. They are crucial for defining the letter's contours and structural complexity. Anomalies here might indicate blurry, broken, or unusually complex edges, affecting the letter's recognizability."
+    }
+  ],
+  "reasoning": "The features were grouped into three semantic concepts based on their domain meaning in character recognition. 'Bounding Box and Pixel Density' combines features describing the letter's overall extent, position, and total pixel count. 'Pixel Shape Moments' groups features that statistically describe the internal distribution and shape of the pixels. 'Edge Characteristics' consolidates features related to the letter's contours and boundary information. This grouping ensures each feature is assigned, each concept has at least two features, and the concepts are distinct and meaningful for identifying specific types of anomalies in letter images.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:24:04.971315+00:00"
+}

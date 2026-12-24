@@ -1,0 +1,48 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Alcohol_and_Malic_Acid",
+      "features": [
+        "Alcohol",
+        "Malicacid"
+      ],
+      "description": "Primary alcohol content and the main organic acid in wine."
+    },
+    {
+      "name": "Ash_Alkalinity_and_Magnesium",
+      "features": [
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium"
+      ],
+      "description": "Measures of ash residue, its alkalinity, and magnesium concentration."
+    },
+    {
+      "name": "Phenolic_Compounds",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Phenolic constituents influencing taste, bitterness, and antioxidant properties."
+    },
+    {
+      "name": "Color_and_Aroma_Markers",
+      "features": [
+        "Color_intensity",
+        "Hue",
+        "0D280_0D315_of_diluted_wines",
+        "Proline"
+      ],
+      "description": "Color metrics and related chemical markers, including proline, that affect wine appearance and aroma."
+    }
+  ],
+  "reasoning": "The 13 wine chemistry features naturally split into four coherent groups: alcohol and malic acid describe the basic alcohol\u2011acid balance; ash, its alkalinity and magnesium capture mineral residue; phenolic compounds cover the various phenols that drive flavor and antioxidant activity; and color intensity, hue, the 0\u2011280/0\u2011315 ratio and proline together represent visual and aroma\u2011related chemistry. Each concept contains at least two features and no feature appears in more than one group.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:10:06.016565+00:00",
+  "success": true,
+  "error": null
+}

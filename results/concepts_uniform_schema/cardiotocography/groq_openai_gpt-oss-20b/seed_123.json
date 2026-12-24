@@ -1,0 +1,50 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Fetal_Movement",
+      "features": [
+        "LB",
+        "AC",
+        "FM"
+      ],
+      "description": "Indicators of fetal movements and acceleration patterns."
+    },
+    {
+      "name": "Uterine_Contraction",
+      "features": [
+        "UC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Measures of uterine contraction activity and deceleration characteristics."
+    },
+    {
+      "name": "Heart_Rate_Variability",
+      "features": [
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV",
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Statistical and variability metrics describing fetal heart rate dynamics."
+    }
+  ],
+  "reasoning": "The 20 features naturally separate into fetal movement, uterine contraction, and heart\u2011rate variability domains, each containing at least two related metrics.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T14:15:25.203643+00:00",
+  "success": true,
+  "error": null
+}

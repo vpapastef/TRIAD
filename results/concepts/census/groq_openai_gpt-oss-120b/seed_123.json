@@ -1,0 +1,42 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country"
+      ],
+      "description": "Basic personal attributes describing the individual\u2019s age, gender, race, and country of origin."
+    },
+    {
+      "name": "Socioeconomic_Status",
+      "features": [
+        "workclass",
+        "education",
+        "education_num",
+        "marital_status",
+        "occupation",
+        "relationship"
+      ],
+      "description": "Attributes related to employment, education level, marital situation, and household role."
+    },
+    {
+      "name": "Financial_Activity",
+      "features": [
+        "capital_gain",
+        "capital_loss",
+        "hours_per_week"
+      ],
+      "description": "Financial and work effort indicators including earnings from capital and weekly working hours."
+    }
+  ],
+  "reasoning": "The features naturally split into three coherent groups: Demographics capture personal identity, Socioeconomic_Status captures employment and education context, and Financial_Activity captures earnings and work intensity. This partition respects the rule of at least two features per concept and uses 3 concepts appropriate for a 13\u2011feature dataset.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T19:59:35.283396+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,83 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Timing",
+      "features": [
+        "dur",
+        "rate",
+        "tcprtt",
+        "trans_depth"
+      ],
+      "description": "Measures duration, throughput, round\u2011trip time, and transaction depth of the connection."
+    },
+    {
+      "name": "Packet_Transfer_Stats",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "sload",
+        "dload",
+        "sinpkt",
+        "dinpkt",
+        "smean",
+        "dmean",
+        "stcpb",
+        "dtcpb",
+        "swin",
+        "dwin",
+        "sloss",
+        "dloss",
+        "sjit",
+        "djit",
+        "synack",
+        "ackdat"
+      ],
+      "description": "Aggregates packet counts, byte volumes, load, jitter, loss, and TCP control metrics."
+    },
+    {
+      "name": "Protocol_and_Service",
+      "features": [
+        "proto",
+        "service",
+        "state",
+        "is_ftp_login",
+        "is_sm_ips_ports"
+      ],
+      "description": "Defines the protocol, service type, connection state, and flags for FTP login and suspicious IP/port activity."
+    },
+    {
+      "name": "TTL_and_State_TTL",
+      "features": [
+        "sttl",
+        "dttl",
+        "ct_state_ttl"
+      ],
+      "description": "Source and destination TTL values and state TTL count."
+    },
+    {
+      "name": "Flow_Counts_and_Response",
+      "features": [
+        "ct_srv_src",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "response_body_len"
+      ],
+      "description": "Counts of various flow\u2011related metrics and response body length."
+    }
+  ],
+  "reasoning": "The 42 features are grouped into five coherent concepts: Connection_Timing, Packet_Transfer_Stats, Protocol_and_Service, TTL_and_State_TTL, and Flow_Counts_and_Response. Each concept contains at least two features, covers a distinct physical or domain aspect of the network connection, and together they cover all features exactly once.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-09-01T09:08:31.676563+00:00",
+  "success": true,
+  "error": null
+}

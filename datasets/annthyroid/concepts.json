@@ -1,0 +1,49 @@
+{
+  "concepts": [
+    {
+      "name": "Patient_Profile",
+      "features": [
+        "age",
+        "sex",
+        "pregnant"
+      ],
+      "description": "Basic demographic and physiological characteristics of the patient."
+    },
+    {
+      "name": "Medical_History_and_Medications",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Past and current medical interventions, treatments, and relevant medications the patient is taking or has undergone."
+    },
+    {
+      "name": "Clinical_Signs_and_Symptoms",
+      "features": [
+        "sick",
+        "query_hypothyroid",
+        "query_hyperthyroid",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Observable physical signs, reported symptoms, and related medical conditions that may indicate thyroid dysfunction or other health issues."
+    },
+    {
+      "name": "Thyroid_Function_Tests",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Measurements of various hormones and indices directly related to the function and activity of the thyroid gland."
+    }
+  ]
+}

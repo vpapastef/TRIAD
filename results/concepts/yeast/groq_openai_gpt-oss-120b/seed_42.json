@@ -1,0 +1,37 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Sequence_Score_Features",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm"
+      ],
+      "description": "Sequence\u2011based scoring features used to predict protein localization."
+    },
+    {
+      "name": "Mitochondria_ER_Targeting",
+      "features": [
+        "mit",
+        "erl"
+      ],
+      "description": "Features indicating targeting signals for mitochondria and endoplasmic reticulum."
+    },
+    {
+      "name": "Peroxisome_Vacuole_Nucleus_Targeting",
+      "features": [
+        "pox",
+        "vac",
+        "nuc"
+      ],
+      "description": "Features representing targeting signals for peroxisome, vacuole, and nucleus."
+    }
+  ],
+  "reasoning": "The eight yeast features naturally split into three semantic groups: three sequence\u2011score features (mcg, gvh, alm) that quantify signal strength, two organelle\u2011targeting scores for mitochondria and ER (mit, erl), and three scores for peroxisome, vacuole, and nucleus (pox, vac, nuc). This respects the rule of at least two features per concept and keeps concepts domain\u2011coherent for anomaly\u2011detection explanations.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:10:22.505704+00:00",
+  "success": true,
+  "error": null
+}

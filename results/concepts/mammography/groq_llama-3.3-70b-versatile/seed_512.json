@@ -1,0 +1,35 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Image_Intensity",
+      "features": [
+        "gray_level",
+        "mean_square_intensity"
+      ],
+      "description": "Measurements of image intensity."
+    },
+    {
+      "name": "Image_Gradient",
+      "features": [
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Measurements of image gradient."
+    },
+    {
+      "name": "Image_Characteristics",
+      "features": [
+        "area",
+        "contrast"
+      ],
+      "description": "Measurements of image characteristics."
+    }
+  ],
+  "reasoning": "The six features split into three concepts: image intensity, image gradient, and image characteristics, each describing a distinct aspect of the mammography image.",
+  "seed": 512,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-21T16:38:07.294742+00:00",
+  "success": true,
+  "error": null
+}

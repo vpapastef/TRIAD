@@ -1,0 +1,37 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Mitochondrial_Processes",
+      "features": [
+        "mcg",
+        "mit"
+      ],
+      "description": "Features related to mitochondrial function and growth."
+    },
+    {
+      "name": "Golgi_Vacuole_Transport",
+      "features": [
+        "gvh",
+        "vac",
+        "pox"
+      ],
+      "description": "Features describing Golgi vesicle transport and vacuolar processes."
+    },
+    {
+      "name": "Other_Localizations",
+      "features": [
+        "alm",
+        "erl",
+        "nuc"
+      ],
+      "description": "Features representing other cellular localizations such as alcohol metabolism, endoplasmic reticulum, and nucleus."
+    }
+  ],
+  "reasoning": "The eight yeast features describe protein localization to specific cellular compartments. They naturally split into three coherent groups: mitochondrial-related (mcg, mit), Golgi/vacuole-related transport (gvh, vac, pox), and the remaining compartments (alm, erl, nuc). Each concept contains at least two features, satisfying the grouping rules.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:10:44.215734+00:00",
+  "success": true,
+  "error": null
+}

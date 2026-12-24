@@ -1,0 +1,40 @@
+{
+  "dataset": "lymphography",
+  "seed": 42,
+  "concepts": [
+    {
+      "name": "Lymphatic_Vessel_Status",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates",
+        "regeneration of",
+        "early uptake in",
+        "changes in lym"
+      ],
+      "description": "This concept groups features related to the patency, flow, structural integrity, and functional characteristics of the lymphatic vessels themselves. It includes indicators of blockages, bypasses, leakage, regeneration, and general changes in the lymphatic network. Anomalies in this concept would indicate issues with lymph transport and vessel health."
+    },
+    {
+      "name": "Lymph_Node_Morphology_and_Involvement",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "special forms",
+        "dislocation of",
+        "exclusion of no",
+        "no. of nodes in"
+      ],
+      "description": "This concept encompasses features describing the size, structural integrity, presence of defects, overall changes, and the number or distribution of lymph nodes. It covers aspects like node enlargement or diminution, internal defects, structural alterations, and their spatial arrangement or involvement. Anomalies in this group would point to issues affecting the lymph nodes themselves, such as inflammation, metastasis, or structural damage."
+    }
+  ],
+  "reasoning": "The features were grouped into two primary semantic concepts based on their domain meaning within the lymphatic system: one focusing on the lymphatic vessels and their function/integrity, and the other on the lymph nodes' morphology and involvement. This division ensures that each concept represents a coherent aspect of the lymphatic system, making it useful for identifying anomalies. For instance, if 'Lymphatic_Vessel_Status' is anomalous, it points to issues with lymph flow or vessel structure, while an anomalous 'Lymph_Node_Morphology_and_Involvement' suggests problems with the nodes themselves. Every feature was assigned to exactly one concept, and each concept contains more than two features, adhering to all specified constraints.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:25:56.755493+00:00"
+}

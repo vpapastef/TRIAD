@@ -1,0 +1,23 @@
+{
+  "source": "UCI/ADBench",
+  "description": "Adult Census Income - high earners (>50K) as anomaly",
+  "n_samples": 48842,
+  "n_features": 13,
+  "n_anomalies": 11687,
+  "anomaly_ratio": 0.23928176569346055,
+  "feature_names": [
+    "age",
+    "workclass",
+    "education",
+    "education_num",
+    "marital_status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "capital_gain",
+    "capital_loss",
+    "hours_per_week",
+    "native_country"
+  ]
+}

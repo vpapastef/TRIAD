@@ -1,0 +1,56 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Baseline_and_Variability",
+      "features": [
+        "LB",
+        "DS",
+        "DP",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Baseline level and variability measures of the fetal heart rate signal."
+    },
+    {
+      "name": "Acceleration_and_Movement",
+      "features": [
+        "AC",
+        "FM",
+        "ASTV"
+      ],
+      "description": "Features related to accelerations and fetal movements."
+    },
+    {
+      "name": "Contractions_and_Decelerations",
+      "features": [
+        "UC",
+        "DL"
+      ],
+      "description": "Uterine contraction activity and deceleration events."
+    },
+    {
+      "name": "Signal_Statistical_Descriptors",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Statistical summary descriptors of the heart rate signal."
+    }
+  ],
+  "reasoning": "The 21 features were grouped by their physiological meaning: baseline and variability metrics together, acceleration and movement related features together, contraction and deceleration events together, and the remaining purely statistical summary features formed a separate concept. This yields four coherent concepts, each with at least two features, satisfying the required partitioning rules.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T19:58:49.022908+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Geometry",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "sacral_slope",
+        "pelvic_radius"
+      ],
+      "description": "Geometric parameters describing pelvic orientation and shape."
+    },
+    {
+      "name": "Spinal_Curvature_and_Pathology",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Measures of lumbar curvature and the degree of vertebral slippage."
+    }
+  ],
+  "reasoning": "The six features naturally split into two groups: pelvic geometry (incidence, tilt, sacral slope, radius) which define pelvic orientation, and spinal curvature/pathology (lumbar lordosis angle and degree spondylolisthesis) which describe lumbar spine shape and slippage.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:05:52.508826+00:00",
+  "success": true,
+  "error": null
+}

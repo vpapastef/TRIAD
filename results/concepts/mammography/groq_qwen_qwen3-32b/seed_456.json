@@ -1,0 +1,35 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Region_Properties",
+      "features": [
+        "area",
+        "gray_level"
+      ],
+      "description": "Basic measurements of the region's size and average intensity."
+    },
+    {
+      "name": "Gradient_Texture",
+      "features": [
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Quantifies the strength and variation of intensity gradients in the region."
+    },
+    {
+      "name": "Intensity_Variation",
+      "features": [
+        "mean_square_intensity",
+        "contrast"
+      ],
+      "description": "Assesses the average intensity energy and local contrast differences."
+    }
+  ],
+  "reasoning": "The features split into three coherent groups: region size/intensity (area, gray_level), gradient-based texture (gradient_strength, root_gradient_strength_sq), and intensity variation (mean_square_intensity, contrast). Each group captures distinct physical properties relevant to mammography image analysis.",
+  "seed": 456,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:14:12.394718+00:00",
+  "success": true,
+  "error": null
+}

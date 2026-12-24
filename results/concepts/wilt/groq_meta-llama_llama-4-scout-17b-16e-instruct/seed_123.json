@@ -1,0 +1,28 @@
+{
+  "dataset": "wilt",
+  "concepts": [
+    {
+      "name": "Color_Means",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Mean color values for green, red, and near-infrared."
+    },
+    {
+      "name": "Image_Texture",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Texture features derived from the panchromatic band."
+    }
+  ],
+  "reasoning": "The features can be grouped into color means and texture features. The color means (Mean_Green, Mean_Red, Mean_NIR) describe the average color values, while GLCM_pan and SD_pan describe texture properties, likely related to image processing.",
+  "seed": 123,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:11:09.401064+00:00",
+  "success": true,
+  "error": null
+}

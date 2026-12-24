@@ -1,0 +1,43 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Nuclear_Proteins",
+      "features": [
+        "nuc",
+        "gvh"
+      ],
+      "description": "Protein abundance related to the nucleus."
+    },
+    {
+      "name": "Mitochondrial_Proteins",
+      "features": [
+        "mit",
+        "mcg"
+      ],
+      "description": "Protein abundance related to mitochondria."
+    },
+    {
+      "name": "Endoplasmic_Reticulum_Proteins",
+      "features": [
+        "erl",
+        "alm"
+      ],
+      "description": "Protein abundance related to the endoplasmic reticulum."
+    },
+    {
+      "name": "Vacuolar_and_Peroxisomal_Proteins",
+      "features": [
+        "vac",
+        "pox"
+      ],
+      "description": "Protein abundance related to vacuole and peroxisome."
+    }
+  ],
+  "reasoning": "The eight yeast features are grouped by subcellular location: nucleus, mitochondria, endoplasmic reticulum, and vacuole/peroxisome, each with two related features.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:45:09.538298+00:00",
+  "success": true,
+  "error": null
+}

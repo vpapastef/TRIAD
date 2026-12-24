@@ -1,0 +1,30 @@
+{
+  "dataset": "shuttle",
+  "seed": 789,
+  "concepts": [
+    {
+      "name": "Thermal System Flow & Timing",
+      "features": [
+        "time_stamp",
+        "radiator_flow_cmd",
+        "radiator_flow_rate",
+        "freon_flow_cmd",
+        "freon_flow_rate"
+      ],
+      "description": "This concept groups features related to the commanded and actual fluid flow within the shuttle's thermal control systems (radiator and freon loops), along with the temporal context of these measurements. Anomalies here would indicate issues with fluid circulation, control commands, or the synchronization of system operations."
+    },
+    {
+      "name": "Thermal System Temperatures",
+      "features": [
+        "radiator_evap_temp",
+        "freon_evap_temp",
+        "radiator_cond_temp",
+        "freon_cond_temp"
+      ],
+      "description": "This concept encompasses the critical evaporation and condensation temperatures across both the radiator and freon thermal loops. Anomalies in these features would suggest problems with heat exchange efficiency, phase change processes, or overall thermal regulation within the shuttle's environmental control system."
+    }
+  ],
+  "reasoning": "The features were grouped into two main semantic concepts based on their role in the shuttle's thermal control system. 'Thermal System Flow & Timing' combines all flow-related measurements (commanded and actual for both radiator and freon systems) with the 'time_stamp'. The 'time_stamp' is included here because flow commands and rates are often directly tied to specific operational timings and sequences, making it semantically related to the dynamic control aspects of fluid movement. 'Thermal System Temperatures' groups all temperature-related measurements (evaporation and condensation for both systems), representing the thermal state and heat exchange efficiency. This grouping ensures all features are assigned, each concept has at least two features, and the concepts are meaningful for anomaly detection in the context of a thermal control system.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-09T13:22:58.015728+00:00"
+}

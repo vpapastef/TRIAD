@@ -1,0 +1,44 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Radiator_Flow_Timestamp",
+      "features": [
+        "time_stamp",
+        "radiator_flow_cmd",
+        "radiator_flow_rate"
+      ],
+      "description": "Timestamp and command/actual flow measurements for the radiator subsystem."
+    },
+    {
+      "name": "Freon_Flow_Control",
+      "features": [
+        "freon_flow_cmd",
+        "freon_flow_rate"
+      ],
+      "description": "Command and actual flow measurements for the freon cooling loop."
+    },
+    {
+      "name": "Radiator_Temperature",
+      "features": [
+        "radiator_evap_temp",
+        "radiator_cond_temp"
+      ],
+      "description": "Evaporator and condenser temperature readings of the radiator."
+    },
+    {
+      "name": "Freon_Temperature",
+      "features": [
+        "freon_evap_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Evaporator and condenser temperature readings of the freon subsystem."
+    }
+  ],
+  "reasoning": "The nine features naturally split into two physical subsystems (radiator and freon) each with flow control and temperature measurements. Because a singleton concept is not allowed, the timestamp is attached to the radiator flow group, yielding four coherent concepts, each containing at least two features.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:05:00.139535+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Mitochondrial_Signals",
+      "features": [
+        "mcg",
+        "mit"
+      ],
+      "description": "Features indicating mitochondrial localization signals."
+    },
+    {
+      "name": "Golgi_Vacuole_Signals",
+      "features": [
+        "gvh",
+        "vac"
+      ],
+      "description": "Features related to Golgi vesicle transport and vacuole localization."
+    },
+    {
+      "name": "Other_Organelle_Signals",
+      "features": [
+        "alm",
+        "erl",
+        "pox",
+        "nuc"
+      ],
+      "description": "Features representing other organelle localization signals such as endoplasmic reticulum lumen, peroxisome, and nucleus."
+    }
+  ],
+  "reasoning": "The eight binary localization features were grouped by their biological organelle relevance: mitochondrial signals (mcg, mit), Golgi and vacuole signals (gvh, vac), and the remaining organelle signals (alm, erl, pox, nuc). This yields three coherent concepts, each with at least two features, satisfying the required partitioning.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:11:06.672508+00:00",
+  "success": true,
+  "error": null
+}

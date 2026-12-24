@@ -1,0 +1,31 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Amino_Acids",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm"
+      ],
+      "description": "Levels of small amino\u2011acid related metabolites (methyl\u2011cobalamin, glycine, alanine) that reflect metabolic activity."
+    },
+    {
+      "name": "Cellular_Components",
+      "features": [
+        "mit",
+        "erl",
+        "pox",
+        "vac",
+        "nuc"
+      ],
+      "description": "Expression of genes linked to cellular structures and processes (mitochondrial, erythrocyte, protein, vacuum, nucleic acid)."
+    }
+  ],
+  "reasoning": "Grouped by biological domain: the first three features are amino\u2011acid metabolites, the remaining five are related to cellular components or processes.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-21T13:27:51.674573+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Optical_Silica",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silica content influencing optical properties."
+    },
+    {
+      "name": "Alkali_Oxides",
+      "features": [
+        "Na",
+        "K",
+        "Ca",
+        "Ba"
+      ],
+      "description": "Alkali metal oxides affecting glass melting point and durability."
+    },
+    {
+      "name": "Transition_Oxides",
+      "features": [
+        "Mg",
+        "Al",
+        "Fe"
+      ],
+      "description": "Transition and other metal oxides contributing to color and structural properties."
+    }
+  ],
+  "reasoning": "The glass dataset splits naturally into an optical group (RI and Si), a group of alkali metal oxides (Na, K, Ca, Ba), and a group of transition/other oxides (Mg, Al, Fe). Each concept contains at least two features and together cover all variables.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T15:07:59.860565+00:00",
+  "success": true,
+  "error": null
+}

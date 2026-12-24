@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Silicate_Core",
+      "features": [
+        "Si",
+        "Al",
+        "Mg"
+      ],
+      "description": "Core silicate components of glass."
+    },
+    {
+      "name": "Alkaline_Earth_Metals",
+      "features": [
+        "Na",
+        "K",
+        "Ca"
+      ],
+      "description": "Alkali and alkaline earth metal oxides influencing glass properties."
+    },
+    {
+      "name": "Heavy_Metals_and_Refractive_Index",
+      "features": [
+        "RI",
+        "Ba",
+        "Fe"
+      ],
+      "description": "Refractive index and heavy metal oxides present in glass."
+    }
+  ],
+  "reasoning": "Grouped features by chemical role: silicate core, alkali/alkaline earth metals, and heavy metals with refractive index. Each concept has at least two features and all features are used exactly once.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:35:47.790389+00:00",
+  "success": true,
+  "error": null
+}

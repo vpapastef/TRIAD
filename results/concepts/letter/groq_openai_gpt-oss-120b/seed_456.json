@@ -1,0 +1,51 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high",
+        "onpix"
+      ],
+      "description": "Geometric properties of the character's bounding box and total pixel count inside it."
+    },
+    {
+      "name": "Central_Moments",
+      "features": [
+        "x-bar",
+        "y-bar",
+        "x2bar",
+        "y2bar",
+        "xybar",
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Statistical moments describing the distribution of pixels within the character."
+    },
+    {
+      "name": "Edge_Density_Horizontal",
+      "features": [
+        "x-ege",
+        "xegvy"
+      ],
+      "description": "Horizontal edge density and its vertical gradient."
+    },
+    {
+      "name": "Edge_Density_Vertical",
+      "features": [
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Vertical edge density and its horizontal gradient."
+    }
+  ],
+  "reasoning": "The features naturally split into four groups: bounding box geometry (including total pixel count), central moments that capture pixel distribution, and horizontal and vertical edge density measures. Each group contains related physical quantities and meets the minimum size requirement.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:03:30.299247+00:00",
+  "success": true,
+  "error": null
+}

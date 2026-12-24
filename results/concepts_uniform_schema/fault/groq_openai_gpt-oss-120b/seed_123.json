@@ -1,0 +1,74 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Spatial_Boundaries",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum"
+      ],
+      "description": "Minimum and maximum coordinates defining the spatial extents of the observed region."
+    },
+    {
+      "name": "Perimeter_Measures",
+      "features": [
+        "X_Perimeter",
+        "Y_Perimeter"
+      ],
+      "description": "Perimeter lengths measured along the X and Y axes."
+    },
+    {
+      "name": "Area_Metrics",
+      "features": [
+        "Pixels_Areas",
+        "LogOfAreas",
+        "SigmoidOfAreas"
+      ],
+      "description": "Raw pixel area values and their transformed representations."
+    },
+    {
+      "name": "Luminosity_Metrics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Statistics and index related to the luminosity of the image region."
+    },
+    {
+      "name": "Material_Properties",
+      "features": [
+        "Length_of_Conveyer",
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Physical and categorical attributes of the steel material and conveyor."
+    },
+    {
+      "name": "Shape_Indices",
+      "features": [
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "Orientation_Index"
+      ],
+      "description": "Indices describing edge characteristics, emptiness, shape regularity, and orientation."
+    }
+  ],
+  "reasoning": "The 27 features naturally split into six coherent groups: spatial boundaries, perimeter measures, area metrics, luminosity metrics, material properties, and shape-related indices. Each group contains related physical or domain concepts, satisfies the minimum size requirement, and covers all features without duplication.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:01:16.608835+00:00",
+  "success": true,
+  "error": null
+}

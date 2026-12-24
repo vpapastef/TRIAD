@@ -1,0 +1,48 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Vessel_Integrity",
+      "features": [
+        "lymphatics",
+        "changes in lym",
+        "special forms",
+        "dislocation of",
+        "regeneration of",
+        "extravasates"
+      ],
+      "description": "Measures of lymphatic vessel structure and function, including presence, changes, special forms, dislocations, regeneration, and contrast extravasation."
+    },
+    {
+      "name": "Lymphatic_Vessel_Anomalies",
+      "features": [
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass"
+      ],
+      "description": "Indicators of abnormal lymphatic vessel conditions such as blockages of afferent vessels, block of lymphatic channels, and bypass phenomena."
+    },
+    {
+      "name": "Lymph_Node_Changes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "changes in node",
+        "changes in node.1",
+        "defect in node",
+        "early uptake in",
+        "exclusion of no",
+        "no. of nodes in",
+        "changes in stru"
+      ],
+      "description": "Observations related to lymph node morphology and function, including size changes, node defects, early contrast uptake, node count, and structural changes."
+    }
+  ],
+  "reasoning": "The 19 features were grouped into three coherent concepts: vessel integrity, vessel anomalies, and node changes, each containing at least two features and covering distinct aspects of lymphography.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:37:48.841747+00:00",
+  "success": true,
+  "error": null
+}

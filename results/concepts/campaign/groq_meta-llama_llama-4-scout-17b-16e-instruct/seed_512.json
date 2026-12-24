@@ -1,0 +1,51 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Customer_Info",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Demographic information about the customer."
+    },
+    {
+      "name": "Financial_Status",
+      "features": [
+        "default",
+        "balance",
+        "housing",
+        "loan"
+      ],
+      "description": "Financial status and obligations of the customer."
+    },
+    {
+      "name": "Campaign_Metrics",
+      "features": [
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Metrics related to the campaign and previous interactions."
+    },
+    {
+      "name": "Contact_Information",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration"
+      ],
+      "description": "Information about how the customer was contacted and for how long."
+    }
+  ],
+  "reasoning": "The 16 features can be grouped into four coherent concepts based on their domain meaning. Customer_Info contains demographic features, Financial_Status contains features related to financial situation and obligations, Campaign_Metrics contains features related to the campaign and previous interactions, and Contact_Information contains features related to how the customer was contacted.",
+  "seed": 512,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:57:45.259295+00:00",
+  "success": true,
+  "error": null
+}

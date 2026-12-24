@@ -1,0 +1,29 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Shape_and_Gradient_Metrics",
+      "features": [
+        "area",
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Measures related to the lesion's size and edge sharpness."
+    },
+    {
+      "name": "Intensity_Metrics",
+      "features": [
+        "gray_level",
+        "mean_square_intensity",
+        "contrast"
+      ],
+      "description": "Measures describing the lesion's internal brightness and contrast."
+    }
+  ],
+  "reasoning": "Grouped features by physical meaning: size/gradient versus intensity. Each concept has at least two features and all features are included exactly once.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:38:45.845577+00:00",
+  "success": true,
+  "error": null
+}

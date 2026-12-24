@@ -1,0 +1,48 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country"
+      ],
+      "description": "Basic personal attributes describing the individual."
+    },
+    {
+      "name": "Education",
+      "features": [
+        "education",
+        "education_num"
+      ],
+      "description": "Formal schooling level and its numeric representation."
+    },
+    {
+      "name": "Employment",
+      "features": [
+        "workclass",
+        "occupation",
+        "relationship",
+        "marital_status"
+      ],
+      "description": "Work and family role information related to employment."
+    },
+    {
+      "name": "Financial",
+      "features": [
+        "capital_gain",
+        "capital_loss",
+        "hours_per_week"
+      ],
+      "description": "Economic activity and work time indicators."
+    }
+  ],
+  "reasoning": "The features are grouped into four coherent concepts: Demographics captures personal identity attributes; Education separates schooling level and its numeric encoding; Employment groups work\u2011related and family\u2011role attributes; Financial combines income\u2011related gains/losses with weekly work hours. This partition respects the rule of 2\u20116 concepts for a 13\u2011feature dataset and ensures each concept has at least two features.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T19:59:55.154403+00:00",
+  "success": true,
+  "error": null
+}

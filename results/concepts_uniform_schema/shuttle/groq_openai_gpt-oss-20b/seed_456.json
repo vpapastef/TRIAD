@@ -1,0 +1,38 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Flow_Commands_and_Rates",
+      "features": [
+        "radiator_flow_cmd",
+        "radiator_flow_rate",
+        "freon_flow_cmd",
+        "freon_flow_rate",
+        "time_stamp"
+      ],
+      "description": "Flow command and rate measurements for radiator and freon, along with timestamp."
+    },
+    {
+      "name": "Radiator_Temperatures",
+      "features": [
+        "radiator_evap_temp",
+        "radiator_cond_temp"
+      ],
+      "description": "Radiator evaporator and condenser temperatures."
+    },
+    {
+      "name": "Freon_Temperatures",
+      "features": [
+        "freon_evap_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Freon evaporator and condenser temperatures."
+    }
+  ],
+  "reasoning": "Grouped features by physical subsystem: flow commands/rates (including timestamp) for radiator and freon, radiator temperatures, and freon temperatures. Each concept has at least two features and all features are assigned exactly once.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:39:57.588897+00:00",
+  "success": true,
+  "error": null
+}

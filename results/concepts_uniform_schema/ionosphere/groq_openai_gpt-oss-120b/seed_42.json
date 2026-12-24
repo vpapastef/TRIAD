@@ -1,0 +1,69 @@
+{
+  "dataset": "ionosphere",
+  "concepts": [
+    {
+      "name": "Pulse_Group_1_4",
+      "features": [
+        "radar_pulse_1_real",
+        "radar_pulse_1_imag",
+        "radar_pulse_2_real",
+        "radar_pulse_2_imag",
+        "radar_pulse_3_real",
+        "radar_pulse_3_imag",
+        "radar_pulse_4_real",
+        "radar_pulse_4_imag"
+      ],
+      "description": "Real and imaginary components of radar pulses 1 through 4."
+    },
+    {
+      "name": "Pulse_Group_5_9",
+      "features": [
+        "radar_pulse_5_real",
+        "radar_pulse_5_imag",
+        "radar_pulse_6_real",
+        "radar_pulse_6_imag",
+        "radar_pulse_7_real",
+        "radar_pulse_7_imag",
+        "radar_pulse_8_real",
+        "radar_pulse_8_imag",
+        "radar_pulse_9_real",
+        "radar_pulse_9_imag"
+      ],
+      "description": "Real and imaginary components of radar pulses 5 through 9."
+    },
+    {
+      "name": "Pulse_Group_10_13",
+      "features": [
+        "radar_pulse_10_real",
+        "radar_pulse_10_imag",
+        "radar_pulse_11_real",
+        "radar_pulse_11_imag",
+        "radar_pulse_12_real",
+        "radar_pulse_12_imag",
+        "radar_pulse_13_real",
+        "radar_pulse_13_imag"
+      ],
+      "description": "Real and imaginary components of radar pulses 10 through 13."
+    },
+    {
+      "name": "Pulse_Group_14_17",
+      "features": [
+        "radar_pulse_14_real",
+        "radar_pulse_14_imag",
+        "radar_pulse_15_real",
+        "radar_pulse_15_imag",
+        "radar_pulse_16_real",
+        "radar_pulse_16_imag",
+        "radar_pulse_17_real",
+        "radar_pulse_17_imag"
+      ],
+      "description": "Real and imaginary components of radar pulses 14 through 17."
+    }
+  ],
+  "reasoning": "The 34 features represent real and imaginary parts of 17 sequential radar pulses. Grouping consecutive pulses into four ranges keeps each concept coherent, ensures every concept has multiple features, and yields a suitable 4\u2011concept partition for a dataset of this size.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:02:18.345262+00:00",
+  "success": true,
+  "error": null
+}

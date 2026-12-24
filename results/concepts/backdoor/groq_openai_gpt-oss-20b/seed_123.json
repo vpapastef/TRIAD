@@ -1,0 +1,90 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Identifiers",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state"
+      ],
+      "description": "Basic attributes that identify the network connection, including duration, protocol, service type, and state."
+    },
+    {
+      "name": "Packet_Stats",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "trans_depth",
+        "smean",
+        "dmean"
+      ],
+      "description": "Aggregated packet-level statistics such as packet counts, byte counts, rates, loads, losses, inter-packet intervals, jitter, and mean values."
+    },
+    {
+      "name": "TCP_Parameters",
+      "features": [
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat"
+      ],
+      "description": "TCP-specific parameters including window sizes, TCP flags, round-trip time, and acknowledgment metrics."
+    },
+    {
+      "name": "TTL_Stats",
+      "features": [
+        "sttl",
+        "dttl",
+        "ct_state_ttl"
+      ],
+      "description": "Time-to-live related metrics for source and destination, and state TTL."
+    },
+    {
+      "name": "HTTP_Flow",
+      "features": [
+        "ct_flw_http_mthd",
+        "ct_src_ltm",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_srv_src",
+        "ct_srv_dst",
+        "response_body_len"
+      ],
+      "description": "HTTP flow characteristics, including method, source/destination ports, host information, and response body length."
+    },
+    {
+      "name": "FTP_Auth_and_IP_Security",
+      "features": [
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "is_sm_ips_ports"
+      ],
+      "description": "FTP authentication status, FTP command, and IP security flags."
+    }
+  ],
+  "reasoning": "The 42 features are grouped into six concepts based on their domain: connection identifiers, packet statistics, TCP parameters, TTL statistics, HTTP flow characteristics, and FTP authentication/IP security. Each concept contains at least two features and covers a coherent aspect of the network traffic, enabling subsystem-level anomaly explanations.",
+  "seed": 123,
+  "model": "openrouter:openai/gpt-oss-20b",
+  "generated_at": "2026-08-31T17:29:43.758426+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

@@ -1,0 +1,39 @@
+{
+  "dataset": "page_blocks",
+  "concepts": [
+    {
+      "name": "Geometry_Metrics",
+      "features": [
+        "height",
+        "length",
+        "area",
+        "eccen"
+      ],
+      "description": "Measurements describing the shape and size of the page block."
+    },
+    {
+      "name": "Black_Pixel_Metrics",
+      "features": [
+        "p_black",
+        "blackpix",
+        "blackand"
+      ],
+      "description": "Metrics related to the density and distribution of black pixels within the block."
+    },
+    {
+      "name": "Transition_Metrics",
+      "features": [
+        "wb_trans",
+        "mean_tr",
+        "p_and"
+      ],
+      "description": "Metrics capturing transitions between black and white regions and related thresholds."
+    }
+  ],
+  "reasoning": "Grouped features by physical meaning: geometric dimensions (height, length, area, eccen), black pixel statistics (p_black, blackpix, blackand), and transition/threshold metrics (wb_trans, mean_tr, p_and). Each concept contains at least two features and all features are assigned exactly once.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:39:08.784044+00:00",
+  "success": true,
+  "error": null
+}

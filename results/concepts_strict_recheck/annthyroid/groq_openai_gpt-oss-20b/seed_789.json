@@ -1,0 +1,62 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "description": "Basic patient demographic information."
+    },
+    {
+      "name": "Treatment_History",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Medications and procedures related to thyroid treatment."
+    },
+    {
+      "name": "Medical_Conditions",
+      "features": [
+        "sick",
+        "pregnant",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Other medical conditions that may affect thyroid function."
+    },
+    {
+      "name": "Thyroid_Function_Tests",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Laboratory measurements of thyroid hormones."
+    },
+    {
+      "name": "Query_Status",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Patient's self-reported or queried thyroid status."
+    }
+  ],
+  "reasoning": "The 21 features are grouped into five coherent concepts: Demographics, Treatment History, Medical Conditions, Thyroid Function Tests, and Query Status, each containing at least two related features.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T19:02:56.101321+00:00",
+  "success": true,
+  "error": null
+}

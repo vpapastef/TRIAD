@@ -1,0 +1,29 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Parameters",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "sacral_slope",
+        "pelvic_radius"
+      ],
+      "description": "Geometric and angular measurements describing the orientation and size of the pelvis."
+    },
+    {
+      "name": "Spinal_Curvature",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Metrics related to the curvature of the lumbar spine and the degree of vertebral slippage."
+    }
+  ],
+  "reasoning": "The six features naturally split into pelvic orientation/size metrics and lumbar spine curvature metrics; each concept contains at least two features and together they cover all features.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:08:50.753592+00:00",
+  "success": true,
+  "error": null
+}

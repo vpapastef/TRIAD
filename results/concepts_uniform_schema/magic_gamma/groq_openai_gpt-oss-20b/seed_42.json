@@ -1,0 +1,39 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Size_and_Concentration",
+      "features": [
+        "fSize",
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Measures the overall size and concentration characteristics of the gamma\u2011ray image."
+    },
+    {
+      "name": "Shape_Dimensions",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Captures the geometric dimensions and third\u2011order moments of the image shape."
+    },
+    {
+      "name": "Orientation_and_Asymmetry",
+      "features": [
+        "fAsym",
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Describes the asymmetry, orientation angle, and distance of the image centroid from the camera center."
+    }
+  ],
+  "reasoning": "Grouped features by their physical meaning: size/concentration, shape dimensions, and orientation/asymmetry, ensuring each concept has at least two features and all features are used exactly once.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:38:15.732922+00:00",
+  "success": true,
+  "error": null
+}

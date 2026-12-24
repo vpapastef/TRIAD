@@ -1,0 +1,28 @@
+{
+  "dataset": "wilt",
+  "concepts": [
+    {
+      "name": "Pan_Spectral_Features",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Features derived from the panchromatic band."
+    },
+    {
+      "name": "Multispectral_Features",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Features derived from multispectral bands."
+    }
+  ],
+  "reasoning": "The five features split into two groups: one related to panchromatic band features and the other to multispectral band features.",
+  "seed": 42,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-24T17:28:12.548150+00:00",
+  "success": true,
+  "error": null
+}

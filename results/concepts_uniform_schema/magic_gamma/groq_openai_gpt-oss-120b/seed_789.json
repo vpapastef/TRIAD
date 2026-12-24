@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Geometric_Dimensions",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize"
+      ],
+      "description": "Basic size measurements describing the object's length, width, and overall size."
+    },
+    {
+      "name": "Concentration_Metrics",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Two related concentration or density measurements."
+    },
+    {
+      "name": "Shape_Moments",
+      "features": [
+        "fM3Long",
+        "fM3Trans",
+        "fAsym"
+      ],
+      "description": "Higher\u2011order shape descriptors: longitudinal and transverse third moments and asymmetry."
+    },
+    {
+      "name": "Spatial_Angle",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Positional attributes capturing angular orientation (alpha) and radial distance."
+    }
+  ],
+  "reasoning": "The ten features naturally split into four coherent groups: geometric dimensions (length, width, size), concentration metrics (two concentration values), shape moments (third\u2011order moments and asymmetry), and spatial/angle attributes (alpha and distance). Each concept contains at least two features and together they cover all features without overlap.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:03:52.988027+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,57 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high"
+      ],
+      "description": "Bounding box coordinates and dimensions of the letter."
+    },
+    {
+      "name": "Center_of_Mass_and_Pixel_Count",
+      "features": [
+        "x-bar",
+        "y-bar",
+        "onpix"
+      ],
+      "description": "Center of mass coordinates and total pixel count."
+    },
+    {
+      "name": "Second_Moments",
+      "features": [
+        "x2bar",
+        "y2bar",
+        "xybar"
+      ],
+      "description": "Second-order moments describing shape spread."
+    },
+    {
+      "name": "Third_Moments",
+      "features": [
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Third-order moments capturing asymmetry."
+    },
+    {
+      "name": "Edge_Features",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Edge-related features derived from pixel gradients."
+    }
+  ],
+  "reasoning": "Grouped features by their physical meaning: bounding box, pixel count with center of mass, second and third moments, and edge features.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:37:20.972637+00:00",
+  "success": true,
+  "error": null
+}

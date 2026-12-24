@@ -1,0 +1,98 @@
+{
+  "dataset": "spambase",
+  "concepts": [
+    {
+      "name": "General_Words",
+      "features": [
+        "word_freq_make",
+        "word_freq_address",
+        "word_freq_all",
+        "word_freq_our",
+        "word_freq_over",
+        "word_freq_remove",
+        "word_freq_internet",
+        "word_freq_order",
+        "word_freq_mail",
+        "word_freq_receive",
+        "word_freq_will",
+        "word_freq_people",
+        "word_freq_report",
+        "word_freq_addresses",
+        "word_freq_free",
+        "word_freq_business",
+        "word_freq_email",
+        "word_freq_you",
+        "word_freq_your",
+        "word_freq_font",
+        "word_freq_3d",
+        "word_freq_parts",
+        "word_freq_meeting",
+        "word_freq_original",
+        "word_freq_project",
+        "word_freq_re",
+        "word_freq_edu",
+        "word_freq_table",
+        "word_freq_conference"
+      ],
+      "description": "Common English words and generic content terms that appear frequently in email bodies."
+    },
+    {
+      "name": "Financial_Terms",
+      "features": [
+        "word_freq_credit",
+        "word_freq_money",
+        "word_freq_hp",
+        "word_freq_hpl",
+        "word_freq_000",
+        "word_freq_650",
+        "word_freq_857",
+        "word_freq_415",
+        "word_freq_85",
+        "word_freq_1999",
+        "word_freq_pm",
+        "word_freq_direct",
+        "word_freq_cs"
+      ],
+      "description": "Terms related to money, pricing, product codes, and business transactions."
+    },
+    {
+      "name": "Technical_Terms",
+      "features": [
+        "word_freq_telnet",
+        "word_freq_data",
+        "word_freq_technology",
+        "word_freq_lab",
+        "word_freq_labs",
+        "word_freq_george"
+      ],
+      "description": "Technical and networking vocabulary, including protocol names and lab references."
+    },
+    {
+      "name": "Char_Frequencies",
+      "features": [
+        "char_freq_;",
+        "char_freq_(",
+        "char_freq_[",
+        "char_freq_!",
+        "char_freq_$",
+        "char_freq_#"
+      ],
+      "description": "Frequencies of specific punctuation and special characters within the email text."
+    },
+    {
+      "name": "Capital_Run_Length",
+      "features": [
+        "capital_run_length_average",
+        "capital_run_length_longest",
+        "capital_run_length_total"
+      ],
+      "description": "Statistics describing sequences of consecutive capital letters in the email."
+    }
+  ],
+  "reasoning": "The 57 features were grouped by semantic domain: generic content words, financial/business terms, technical/networking terms, character-level punctuation frequencies, and capital\u2011letter run\u2011length statistics. This yields five coherent concepts, each containing at least two features and covering all features without overlap, satisfying the required 4\u20118 concept range for a dataset of this size.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:08:03.650799+00:00",
+  "success": true,
+  "error": null
+}

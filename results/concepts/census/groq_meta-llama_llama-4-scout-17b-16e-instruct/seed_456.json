@@ -1,0 +1,48 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographic_Identifiers",
+      "features": [
+        "age",
+        "sex",
+        "race"
+      ],
+      "description": "Basic demographic characteristics."
+    },
+    {
+      "name": "Socioeconomic_Status",
+      "features": [
+        "education",
+        "education_num",
+        "workclass",
+        "occupation"
+      ],
+      "description": "Indicators of socioeconomic status."
+    },
+    {
+      "name": "Personal_Life",
+      "features": [
+        "marital_status",
+        "relationship",
+        "native_country"
+      ],
+      "description": "Aspects of personal and family life."
+    },
+    {
+      "name": "Economic_Activity",
+      "features": [
+        "capital_gain",
+        "capital_loss",
+        "hours_per_week"
+      ],
+      "description": "Measures of economic activity and earnings."
+    }
+  ],
+  "reasoning": "The 12 features group into four coherent concepts: Demographic_Identifiers, Socioeconomic_Status, Personal_Life, and Economic_Activity. This grouping reflects the natural categories of demographic, socioeconomic, personal, and economic data.",
+  "seed": 456,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:58:45.258067+00:00",
+  "success": true,
+  "error": null
+}

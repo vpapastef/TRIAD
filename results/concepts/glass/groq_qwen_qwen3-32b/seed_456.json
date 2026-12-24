@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Refractive_Index_and_Silicon_Content",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silicon content, core properties of glass composition."
+    },
+    {
+      "name": "Soda_Lime_Base_Components",
+      "features": [
+        "Na",
+        "Ca",
+        "Mg"
+      ],
+      "description": "Primary alkali and alkaline earth metals in soda-lime glass formulations."
+    },
+    {
+      "name": "Minor_Additives_and_Trace_Elements",
+      "features": [
+        "Al",
+        "K",
+        "Ba",
+        "Fe"
+      ],
+      "description": "Secondary elements influencing glass color, durability, or specialty properties."
+    }
+  ],
+  "reasoning": "Grouped by their role in glass composition: RI and Si form the foundation of optical properties; Na, Ca, Mg are dominant in common soda-lime glass; Al, K, Ba, Fe represent minor additives or trace elements affecting secondary characteristics.",
+  "seed": 456,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:08:27.611531+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,42 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country"
+      ],
+      "description": "Basic personal attributes describing the individual."
+    },
+    {
+      "name": "Socioeconomic",
+      "features": [
+        "education",
+        "education_num",
+        "marital_status",
+        "relationship"
+      ],
+      "description": "Attributes related to education level and family status."
+    },
+    {
+      "name": "Employment",
+      "features": [
+        "workclass",
+        "occupation",
+        "hours_per_week",
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Work-related characteristics including job type and earnings."
+    }
+  ],
+  "reasoning": "The 13 census features naturally split into three groups: Demographics (age, sex, race, native_country) capture personal identity; Socioeconomic (education, education_num, marital_status, relationship) describe education and family context; Employment (workclass, occupation, hours_per_week, capital_gain, capital_loss) reflect job class, role, work time, and income-related gains/losses. This yields three coherent concepts, each with at least two features, satisfying the required partition.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:00:44.274743+00:00",
+  "success": true,
+  "error": null
+}

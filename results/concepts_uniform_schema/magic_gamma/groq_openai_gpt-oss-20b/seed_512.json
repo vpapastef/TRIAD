@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Basic_Geometry",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize"
+      ],
+      "description": "Primary shape dimensions of the event image."
+    },
+    {
+      "name": "Concentration",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Measures of light concentration within the image."
+    },
+    {
+      "name": "Higher_Order_Moments",
+      "features": [
+        "fM3Long",
+        "fM3Trans",
+        "fAsym"
+      ],
+      "description": "Third\u2011order shape descriptors capturing asymmetry and moment variations."
+    },
+    {
+      "name": "Orientation_and_Position",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Orientation angle and distance of the event relative to the camera."
+    }
+  ],
+  "reasoning": "Grouped features by physical meaning: basic geometry (length, width, size), concentration metrics, higher\u2011order moments (including asymmetry), and orientation/position (alpha, distance). Each concept contains at least two features and all features are assigned exactly once.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:38:30.633440+00:00",
+  "success": true,
+  "error": null
+}

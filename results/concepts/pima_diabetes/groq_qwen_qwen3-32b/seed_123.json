@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Metabolic_Profile",
+      "features": [
+        "glucose",
+        "insulin",
+        "skin_thickness"
+      ],
+      "description": "Blood glucose levels, insulin regulation, and subcutaneous fat measurements."
+    },
+    {
+      "name": "Body_Metrics",
+      "features": [
+        "bmi",
+        "blood_pressure"
+      ],
+      "description": "Body mass index and cardiovascular pressure measurements."
+    },
+    {
+      "name": "Patient_History_and_Genetics",
+      "features": [
+        "n_pregnancies",
+        "age",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Reproductive history, chronological age, and hereditary diabetes risk."
+    }
+  ],
+  "reasoning": "The features are grouped into three semantically coherent concepts: metabolic indicators (glucose, insulin, skin thickness), physical health metrics (BMI, blood pressure), and patient history/genetics (pregnancies, age, pedigree function). This partition aligns with clinical domains relevant to diabetes risk assessment.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:15:29.605928+00:00",
+  "success": true,
+  "error": null
+}

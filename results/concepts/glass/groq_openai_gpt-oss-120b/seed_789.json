@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Optical_Si",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silicon content influencing optical characteristics of glass."
+    },
+    {
+      "name": "Alkali_Earth_Metals",
+      "features": [
+        "Na",
+        "K",
+        "Mg",
+        "Ca",
+        "Ba"
+      ],
+      "description": "Concentrations of alkali and alkaline\u2011earth elements affecting glass melt chemistry."
+    },
+    {
+      "name": "Network_Formers_Transition",
+      "features": [
+        "Al",
+        "Fe"
+      ],
+      "description": "Elements that act as network formers or modifiers, impacting glass structure."
+    }
+  ],
+  "reasoning": "The nine glass features naturally split into three coherent groups: optical properties (RI and Si), major alkali/alkaline\u2011earth constituents (Na, K, Mg, Ca, Ba), and structural modifiers/network formers (Al, Fe). Each concept contains at least two features and together cover all features without overlap.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:01:51.200142+00:00",
+  "success": true,
+  "error": null
+}

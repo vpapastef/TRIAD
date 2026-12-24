@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Object_Size",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize"
+      ],
+      "description": "Measurements of the object's size."
+    },
+    {
+      "name": "Object_Concentration",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Measurements of the object's concentration."
+    },
+    {
+      "name": "Object_Shape",
+      "features": [
+        "fAsym",
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Measurements of the object's shape."
+    },
+    {
+      "name": "Object_Position",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Measurements of the object's position."
+    }
+  ],
+  "reasoning": "The ten features split into four groups: size, concentration, shape, and position, each with related features.",
+  "seed": 512,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-22T14:36:58.173296+00:00",
+  "success": true,
+  "error": null
+}

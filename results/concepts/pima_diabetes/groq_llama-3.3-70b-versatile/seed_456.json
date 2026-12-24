@@ -1,0 +1,31 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Physiological_Measurements",
+      "features": [
+        "glucose",
+        "blood_pressure",
+        "skin_thickness",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Measurements of physiological parameters related to diabetes."
+    },
+    {
+      "name": "Demographic_And_Family_History",
+      "features": [
+        "n_pregnancies",
+        "diabetes_pedigree_function",
+        "age"
+      ],
+      "description": "Features related to demographic information and family history of diabetes."
+    }
+  ],
+  "reasoning": "The eight features were grouped into two concepts based on their physical and domain meaning. Physiological measurements include features directly related to the physical condition of the patient, while demographic and family history features provide context about the patient's background and potential genetic predisposition to diabetes.",
+  "seed": 456,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-22T18:11:58.358463+00:00",
+  "success": true,
+  "error": null
+}

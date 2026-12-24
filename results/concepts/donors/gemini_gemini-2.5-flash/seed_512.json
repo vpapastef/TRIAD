@@ -1,0 +1,39 @@
+{
+  "dataset": "donors",
+  "concepts": [
+    {
+      "name": "Donor_Referral_Metrics",
+      "features": [
+        "at_least_1_teacher_referred_donor",
+        "three_or_more_non_teacher_referred_donors",
+        "teacher_referred_count",
+        "non_teacher_referred_count"
+      ],
+      "description": "Features related to how donors were referred, including counts and flags for teacher-referred and non-teacher-referred donors."
+    },
+    {
+      "name": "Donation_Quality_And_Type",
+      "features": [
+        "at_least_1_green_donation",
+        "one_non_teacher_referred_donor_giving_100_plus",
+        "donation_from_thoughtful_donor"
+      ],
+      "description": "Features describing specific characteristics or types of donations and donors, such as donation amount thresholds or donor intent."
+    },
+    {
+      "name": "Project_Status_And_Engagement",
+      "features": [
+        "fully_funded",
+        "great_chat",
+        "great_messages_proportion"
+      ],
+      "description": "Features indicating the project's funding status and the quality of communication or engagement."
+    }
+  ],
+  "reasoning": "The features are grouped into three semantically distinct concepts: one focusing on the mechanisms and counts of donor referrals, another on the specific characteristics and quality of donations and donors, and a third on the overall project's funding status and communication quality. This partition ensures all features are covered, each concept has at least two features, and the groupings are based on domain meaning.",
+  "seed": 512,
+  "model": "gemini:gemini-2.5-flash",
+  "generated_at": "2026-09-01T09:29:06.719247+00:00",
+  "success": true,
+  "error": null
+}

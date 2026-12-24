@@ -1,0 +1,43 @@
+{
+  "dataset": "letter",
+  "seed": 456,
+  "concepts": [
+    {
+      "name": "Overall Dimensions and Position",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high"
+      ],
+      "description": "These features describe the bounding box of the letter, including its horizontal and vertical position, and its overall width and height."
+    },
+    {
+      "name": "Pixel Distribution and Shape Moments",
+      "features": [
+        "onpix",
+        "x-bar",
+        "y-bar",
+        "x2bar",
+        "y2bar",
+        "xybar",
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "This concept groups features related to the total number of 'on' pixels and various statistical moments that describe the distribution of pixels within the letter, capturing its center of mass, spread, and higher-order shape characteristics."
+    },
+    {
+      "name": "Edge Characteristics",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "These features quantify the presence and characteristics of edges along both the horizontal (x-axis) and vertical (y-axis) directions of the letter."
+    }
+  ],
+  "reasoning": "The features were grouped into three semantic concepts based on their domain meaning in character recognition. 'Overall Dimensions and Position' captures the external bounding box and size. 'Pixel Distribution and Shape Moments' describes the internal arrangement of pixels, including density, center, and higher-order shape descriptors. 'Edge Characteristics' focuses specifically on the properties of the letter's boundaries. This grouping ensures all features are assigned, each concept has at least two features, and the concepts are distinct and meaningful for understanding anomalies in letter shapes.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:24:31.947988+00:00"
+}

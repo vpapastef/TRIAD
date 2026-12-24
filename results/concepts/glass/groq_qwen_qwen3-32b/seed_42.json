@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Refractive_Index_and_Silica_Content",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silica content, core properties of glass composition."
+    },
+    {
+      "name": "Major_Metal_Oxides",
+      "features": [
+        "Na",
+        "Mg",
+        "Al",
+        "Ca"
+      ],
+      "description": "Common metal oxides (sodium, magnesium, aluminum, calcium) that form the bulk of standard glass formulations."
+    },
+    {
+      "name": "Minor_Metal_Oxides",
+      "features": [
+        "K",
+        "Ba",
+        "Fe"
+      ],
+      "description": "Less prevalent metal oxides (potassium, barium, iron) used in specialized glass types for specific properties."
+    }
+  ],
+  "reasoning": "Grouped by elemental roles in glass composition: RI and Si form a foundational property pair; Na/Mg/Al/Ca are primary constituents; K/Ba/Fe are secondary additives. This aligns with domain knowledge of glass manufacturing and material science.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:07:44.911983+00:00",
+  "success": true,
+  "error": null
+}

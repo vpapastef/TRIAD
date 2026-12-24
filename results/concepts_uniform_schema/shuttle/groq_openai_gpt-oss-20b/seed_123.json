@@ -1,0 +1,44 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Radiator_Flow_Control",
+      "features": [
+        "radiator_flow_cmd",
+        "radiator_flow_rate",
+        "time_stamp"
+      ],
+      "description": "Control commands and rates for the radiator system."
+    },
+    {
+      "name": "Freon_Flow_Control",
+      "features": [
+        "freon_flow_cmd",
+        "freon_flow_rate"
+      ],
+      "description": "Control commands and rates for the freon flow."
+    },
+    {
+      "name": "Radiator_Temperature",
+      "features": [
+        "radiator_evap_temp",
+        "radiator_cond_temp"
+      ],
+      "description": "Evaporator and condenser temperatures of the radiator."
+    },
+    {
+      "name": "Freon_Temperature",
+      "features": [
+        "freon_evap_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Evaporator and condenser temperatures of the freon."
+    }
+  ],
+  "reasoning": "The nine features are grouped into four coherent concepts: radiator flow control (including time stamp), freon flow control, radiator temperature, and freon temperature. Each concept contains at least two features and all features are assigned exactly once.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:39:52.246164+00:00",
+  "success": true,
+  "error": null
+}

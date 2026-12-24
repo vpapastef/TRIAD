@@ -1,0 +1,17 @@
+{
+  "name": "mammography",
+  "source": "OpenML",
+  "description": "Mammography - calcifications as anomaly",
+  "n_samples": 11183,
+  "n_features": 6,
+  "feature_names": [
+    "area",
+    "gray_level",
+    "gradient_strength",
+    "root_gradient_strength_sq",
+    "mean_square_intensity",
+    "contrast"
+  ],
+  "target_name": "target",
+  "anomaly_ratio": 0.023249575248144506
+}

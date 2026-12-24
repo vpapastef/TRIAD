@@ -1,0 +1,31 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Reproductive_and_Risk_Factors",
+      "features": [
+        "n_pregnancies",
+        "age",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Reproductive history and demographic risk factors for diabetes."
+    },
+    {
+      "name": "Metabolic_Measures",
+      "features": [
+        "glucose",
+        "blood_pressure",
+        "skin_thickness",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Key metabolic indicators related to glucose metabolism and insulin sensitivity."
+    }
+  ],
+  "reasoning": "Grouped features into two coherent concepts: one combining reproductive history with age and family history as risk factors, and another covering metabolic measurements.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T09:48:37.607287+00:00",
+  "success": true,
+  "error": null
+}

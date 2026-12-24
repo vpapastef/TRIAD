@@ -1,0 +1,35 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Incidence_Tilt",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt"
+      ],
+      "description": "Key pelvic orientation parameters that define the sagittal alignment of the pelvis."
+    },
+    {
+      "name": "Pelvic_Radius_SacralSlope",
+      "features": [
+        "pelvic_radius",
+        "sacral_slope"
+      ],
+      "description": "Measures of pelvic size and sacral inclination that influence overall spinal curvature."
+    },
+    {
+      "name": "Lumbar_Lordosis_Spondylolisthesis",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Parameters describing lumbar curvature and vertebral displacement."
+    }
+  ],
+  "reasoning": "The six features are grouped into three anatomically coherent concepts, each containing two related measurements, satisfying the requirement for at least two features per concept and covering all features without overlap.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:44:02.792528+00:00",
+  "success": true,
+  "error": null
+}

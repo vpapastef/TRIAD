@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Shape_Characteristics",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize"
+      ],
+      "description": "Basic shape characteristics of the gamma distribution."
+    },
+    {
+      "name": "Concentration_Moments",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Concentration and related moments of the gamma distribution."
+    },
+    {
+      "name": "Asymmetry_and_Moments",
+      "features": [
+        "fAsym",
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Asymmetry and higher moments of the gamma distribution."
+    },
+    {
+      "name": "Orientation_and_Distance",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Orientation and distance characteristics."
+    }
+  ],
+  "reasoning": "The 10 features can be grouped into 4 concepts based on their physical meaning, covering shape characteristics, concentration moments, asymmetry and higher moments, and finally orientation and distance.",
+  "seed": 789,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:04:06.442851+00:00",
+  "success": true,
+  "error": null
+}

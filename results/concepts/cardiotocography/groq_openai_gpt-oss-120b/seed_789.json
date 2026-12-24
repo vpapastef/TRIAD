@@ -1,0 +1,50 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Baseline_Accelerations_Movements",
+      "features": [
+        "LB",
+        "AC",
+        "FM",
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Baseline fetal heart rate and related acceleration and movement metrics."
+    },
+    {
+      "name": "Decelerations_and_Uterine_Contractions",
+      "features": [
+        "UC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Metrics describing fetal heart rate decelerations and uterine contraction activity."
+    },
+    {
+      "name": "Statistical_Summary_Metrics",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Overall statistical summary features of the signal."
+    }
+  ],
+  "reasoning": "The 21 features naturally split into three groups: baseline and acceleration\u2011related measures, deceleration and contraction measures, and generic statistical summary metrics. Each group contains at least two features and together they cover the entire dataset.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T19:59:19.872485+00:00",
+  "success": true,
+  "error": null
+}

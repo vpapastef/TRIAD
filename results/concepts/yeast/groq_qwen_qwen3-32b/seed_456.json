@@ -1,0 +1,43 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Mitochondrial_Function",
+      "features": [
+        "mit",
+        "mcg"
+      ],
+      "description": "Features related to mitochondrial activity and structure."
+    },
+    {
+      "name": "Endomembrane_System",
+      "features": [
+        "erl",
+        "gvh"
+      ],
+      "description": "Components of the endoplasmic reticulum and Golgi apparatus."
+    },
+    {
+      "name": "Peroxisomes_Vacuoles",
+      "features": [
+        "pox",
+        "vac"
+      ],
+      "description": "Features associated with peroxisomes and vacuolar structures."
+    },
+    {
+      "name": "Nuclear_Lysosomal",
+      "features": [
+        "nuc",
+        "alm"
+      ],
+      "description": "Nuclear and lysosomal-related cellular processes."
+    }
+  ],
+  "reasoning": "The features are grouped by their association with major yeast cellular subsystems: mitochondria, endomembrane system (ER/Golgi), peroxisomes/vacuoles, and nucleus/lysosomes. Each concept represents a distinct biological compartment or process.",
+  "seed": 456,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:30:15.401634+00:00",
+  "success": true,
+  "error": null
+}

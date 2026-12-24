@@ -1,0 +1,84 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Traffic_Volume",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt"
+      ],
+      "description": "Features describing the volume of network traffic."
+    },
+    {
+      "name": "Network_Protocol",
+      "features": [
+        "proto",
+        "service",
+        "state",
+        "sttl",
+        "dttl",
+        "tcprtt",
+        "synack",
+        "ackdat"
+      ],
+      "description": "Features related to network protocol characteristics."
+    },
+    {
+      "name": "Connection_Characteristics",
+      "features": [
+        "dur",
+        "rate",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin"
+      ],
+      "description": "Features describing connection properties and performance."
+    },
+    {
+      "name": "Traffic_Analysis",
+      "features": [
+        "smean",
+        "dmean",
+        "trans_depth",
+        "response_body_len",
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst"
+      ],
+      "description": "Features resulting from traffic analysis, including statistical measures and connection tracking."
+    },
+    {
+      "name": "Service_Detection",
+      "features": [
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Features related to detecting specific services or behaviors in network traffic."
+    }
+  ],
+  "reasoning": "The features were grouped based on their relevance to different aspects of network traffic analysis, including traffic volume, protocol characteristics, connection properties, traffic analysis results, and service detection. Each group contains features that are closely related in terms of their physical or domain meaning.",
+  "seed": 456,
+  "model": "openrouter:meta-llama/llama-3.3-70b-instruct",
+  "generated_at": "2026-08-31T17:28:55.281158+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

@@ -1,0 +1,54 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Patient_Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Basic patient information."
+    },
+    {
+      "name": "Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "Patient-reported symptoms."
+    },
+    {
+      "name": "Liver_Examination",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Physical examination findings related to the liver."
+    },
+    {
+      "name": "Lab_Tests_and_Treatment",
+      "features": [
+        "Steroid",
+        "Antivirals",
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Laboratory tests and treatment information."
+    }
+  ],
+  "reasoning": "The features can be grouped into patient demographics, symptoms, liver examination findings, and laboratory tests and treatment information. This grouping seems to align well with the types of data one would expect in a hepatitis dataset.",
+  "seed": 512,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:01:33.903251+00:00",
+  "success": true,
+  "error": null
+}

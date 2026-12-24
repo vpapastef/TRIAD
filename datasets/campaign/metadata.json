@@ -1,0 +1,26 @@
+{
+  "source": "UCI/ADBench",
+  "description": "Bank Marketing Campaign - term deposit subscribers as anomaly",
+  "n_samples": 45211,
+  "n_features": 16,
+  "n_anomalies": 5289,
+  "anomaly_ratio": 0.11698480458295547,
+  "feature_names": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "balance",
+    "housing",
+    "loan",
+    "contact",
+    "day",
+    "month",
+    "duration",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Bounding_Box_and_Pixel_Count",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high",
+        "onpix"
+      ],
+      "description": "Geometric bounding box of the character and total pixel count within the box."
+    },
+    {
+      "name": "Central_Moments",
+      "features": [
+        "x-bar",
+        "y-bar",
+        "x2bar",
+        "y2bar",
+        "xybar"
+      ],
+      "description": "First and second order central moments describing the distribution of pixels."
+    },
+    {
+      "name": "Higher_Order_Moments",
+      "features": [
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Mixed higher-order moments capturing shape asymmetry."
+    },
+    {
+      "name": "Edge_Features",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Edge density and gradient statistics along horizontal and vertical directions."
+    }
+  ],
+  "reasoning": "The 16 features naturally split into four semantic groups: bounding box geometry with pixel count, basic central moments, mixed higher-order moments, and edge/gradient descriptors. Each group contains at least two features and together they cover the entire feature set.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:02:47.017540+00:00",
+  "success": true,
+  "error": null
+}

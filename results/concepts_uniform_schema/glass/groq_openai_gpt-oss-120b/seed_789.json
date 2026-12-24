@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Optical_Silica",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silica content, primary determinants of glass optical behavior."
+    },
+    {
+      "name": "Alkali_Earth_Oxides",
+      "features": [
+        "Na",
+        "K",
+        "Ca",
+        "Mg",
+        "Ba"
+      ],
+      "description": "Concentrations of alkali and alkaline\u2011earth metal oxides influencing glass melt chemistry."
+    },
+    {
+      "name": "Aluminum_Iron_Oxides",
+      "features": [
+        "Al",
+        "Fe"
+      ],
+      "description": "Aluminum and iron oxide levels, representing network modifiers and transition\u2011metal content."
+    }
+  ],
+  "reasoning": "The nine features split into three coherent groups: (1) optical property and silica, (2) major alkali/alkaline\u2011earth oxides, and (3) aluminum and iron oxides. Each concept contains at least two features and together cover all features without overlap.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:01:54.565684+00:00",
+  "success": true,
+  "error": null
+}

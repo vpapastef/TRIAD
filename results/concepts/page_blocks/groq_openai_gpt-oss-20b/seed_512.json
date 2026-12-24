@@ -1,0 +1,39 @@
+{
+  "dataset": "page_blocks",
+  "concepts": [
+    {
+      "name": "Geometry",
+      "features": [
+        "height",
+        "length",
+        "area",
+        "eccen"
+      ],
+      "description": "Geometric dimensions and shape characteristics of the page block."
+    },
+    {
+      "name": "Blackness",
+      "features": [
+        "p_black",
+        "blackpix",
+        "blackand"
+      ],
+      "description": "Measures related to black pixel content within the block."
+    },
+    {
+      "name": "Misc",
+      "features": [
+        "p_and",
+        "mean_tr",
+        "wb_trans"
+      ],
+      "description": "Additional metrics including AND proportion, mean trace, and white balance transformation."
+    }
+  ],
+  "reasoning": "Grouped features by physical meaning: geometry, black pixel metrics, and miscellaneous metrics.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T09:26:16.468818+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Structural_Changes",
+      "features": [
+        "changes in lym",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru"
+      ],
+      "description": "Structural abnormalities or defects in lymphatic system components."
+    },
+    {
+      "name": "Lymphatic_Flow_Blockage",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates"
+      ],
+      "description": "Obstructions or bypasses in lymphatic flow pathways and vessel blockages."
+    },
+    {
+      "name": "Lymph_Node_Size_Changes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar"
+      ],
+      "description": "Enlargement or reduction in lymph node size."
+    },
+    {
+      "name": "Lymph_Node_Regeneration_and_Count",
+      "features": [
+        "regeneration of",
+        "early uptake in",
+        "special forms",
+        "dislocation of",
+        "exclusion of no",
+        "no. of nodes in"
+      ],
+      "description": "Node regeneration, positional anomalies, and quantitative assessments of lymph node presence."
+    }
+  ],
+  "reasoning": "Grouped features by lymphatic system subsystems: structural changes, flow blockage, node size, and node regeneration/count. Features were clustered based on their physical/diagnostic relationships rather than statistical patterns. All features are assigned to exactly one concept with clear domain relevance.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:12:55.206765+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,68 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum"
+      ],
+      "description": "Minimum and maximum coordinates defining the object's bounding rectangle."
+    },
+    {
+      "name": "Perimeter",
+      "features": [
+        "X_Perimeter",
+        "Y_Perimeter"
+      ],
+      "description": "Horizontal and vertical perimeter measurements."
+    },
+    {
+      "name": "Area_and_Luminosity",
+      "features": [
+        "Pixels_Areas",
+        "LogOfAreas",
+        "SigmoidOfAreas",
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Area metrics and luminosity statistics of the object."
+    },
+    {
+      "name": "Conveyer_and_Material",
+      "features": [
+        "Length_of_Conveyer",
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Conveyer length and material properties of the steel plate."
+    },
+    {
+      "name": "Indices",
+      "features": [
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "Orientation_Index"
+      ],
+      "description": "Various index metrics capturing edge, shape, and orientation characteristics."
+    }
+  ],
+  "reasoning": "The 27 features are grouped into five coherent concepts: spatial bounds, perimeters, area/luminosity metrics, conveyer/material properties, and various indices, each containing at least two features and covering all provided features.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:11:26.625334+00:00",
+  "success": true,
+  "error": null
+}

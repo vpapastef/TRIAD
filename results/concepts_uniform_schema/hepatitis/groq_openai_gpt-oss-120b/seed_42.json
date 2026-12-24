@@ -1,0 +1,60 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Basic patient characteristics."
+    },
+    {
+      "name": "Treatment",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Therapeutic interventions administered."
+    },
+    {
+      "name": "Clinical_Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "Patient-reported symptoms indicating disease impact."
+    },
+    {
+      "name": "Physical_Findings",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Physical examination observations related to liver and portal hypertension."
+    },
+    {
+      "name": "Lab_and_Histology",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Laboratory measurements and histological assessment of liver function and damage."
+    }
+  ],
+  "reasoning": "The 19 features naturally split into five coherent groups: demographics (age, sex), treatment (steroid, antivirals), reported symptoms, physical exam findings, and objective laboratory/histology results. Each group contains at least two features and reflects a distinct clinical subsystem useful for explaining anomaly-detection alerts.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:01:57.765702+00:00",
+  "success": true,
+  "error": null
+}

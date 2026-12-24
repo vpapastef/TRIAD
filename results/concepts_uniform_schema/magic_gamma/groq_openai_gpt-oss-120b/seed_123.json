@@ -1,0 +1,39 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Spatial_Geometry",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize",
+        "fDist"
+      ],
+      "description": "Physical size and distance measurements of the object."
+    },
+    {
+      "name": "Concentration_Properties",
+      "features": [
+        "fConc",
+        "fConc1",
+        "fAsym"
+      ],
+      "description": "Metrics related to concentration and its asymmetry."
+    },
+    {
+      "name": "Moment_Orientation",
+      "features": [
+        "fM3Long",
+        "fM3Trans",
+        "fAlpha"
+      ],
+      "description": "Higher-order shape moments and angular orientation."
+    }
+  ],
+  "reasoning": "The ten features naturally split into three groups: spatial geometry (length, width, size, distance), concentration characteristics (two concentration measures and asymmetry), and shape moments/orientation (longitudinal and transverse third\u2011moment values plus an angle). Each concept contains at least two features and together they cover all features without overlap.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:03:42.997266+00:00",
+  "success": true,
+  "error": null
+}

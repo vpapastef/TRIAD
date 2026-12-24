@@ -1,0 +1,48 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country"
+      ],
+      "description": "Basic demographic and origin information."
+    },
+    {
+      "name": "Employment_Education_Profile",
+      "features": [
+        "workclass",
+        "education",
+        "education_num",
+        "occupation",
+        "hours_per_week"
+      ],
+      "description": "Employment status, educational background, and work hours."
+    },
+    {
+      "name": "Marital_and_Family_Status",
+      "features": [
+        "marital_status",
+        "relationship"
+      ],
+      "description": "Marital and family relationship status."
+    },
+    {
+      "name": "Financial_Indicators",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Capital gains and losses as financial metrics."
+    }
+  ],
+  "reasoning": "Grouped features by demographic identity, employment/education context, family status, and financial activity. Demographics includes age, sex, race, and origin. Employment/Education combines job, education level, and work hours. Marital/family status captures relational roles. Financial indicators isolate capital gains/losses.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:05:12.021184+00:00",
+  "success": true,
+  "error": null
+}

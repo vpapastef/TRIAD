@@ -1,0 +1,57 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high"
+      ],
+      "description": "Dimensions and position of the bounding box enclosing the letter."
+    },
+    {
+      "name": "Pixel_Center",
+      "features": [
+        "onpix",
+        "x-bar",
+        "y-bar"
+      ],
+      "description": "Number of foreground pixels and the centroid coordinates of the letter."
+    },
+    {
+      "name": "Second_Moments",
+      "features": [
+        "x2bar",
+        "y2bar",
+        "xybar"
+      ],
+      "description": "Second-order central moments describing the spread of pixel intensities."
+    },
+    {
+      "name": "Higher_Order_Moments",
+      "features": [
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Mixed higher-order moments capturing skewness and kurtosis of the pixel distribution."
+    },
+    {
+      "name": "Edge_Features",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Edge-based features derived from pixel gradients along x and y directions."
+    }
+  ],
+  "reasoning": "The 16 features are grouped by their physical meaning: bounding box geometry, pixel count and centroid, second-order moments, higher-order moments, and edge-derived features. Each concept contains at least two features and covers a coherent aspect of the letter image.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:37:15.230958+00:00",
+  "success": true,
+  "error": null
+}

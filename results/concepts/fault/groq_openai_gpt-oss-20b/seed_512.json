@@ -1,0 +1,74 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum"
+      ],
+      "description": "Defines the spatial extent of the object in X and Y directions."
+    },
+    {
+      "name": "Perimeter_and_Length",
+      "features": [
+        "X_Perimeter",
+        "Y_Perimeter",
+        "Length_of_Conveyer"
+      ],
+      "description": "Measures the perimeter along X and Y axes and the conveyor length."
+    },
+    {
+      "name": "Area_and_Log",
+      "features": [
+        "Pixels_Areas",
+        "LogOfAreas",
+        "SigmoidOfAreas"
+      ],
+      "description": "Area metrics including raw pixel area, logarithmic area, and sigmoid-transformed area."
+    },
+    {
+      "name": "Luminosity_Metrics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Aggregated luminosity statistics and derived index."
+    },
+    {
+      "name": "Edge_and_Global_Indices",
+      "features": [
+        "Edges_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_X_Index",
+        "Outside_Global_Index",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "Orientation_Index",
+        "Square_Index",
+        "Empty_Index"
+      ],
+      "description": "Indices capturing edge characteristics, global positioning, and shape orientation."
+    },
+    {
+      "name": "Steel_Properties",
+      "features": [
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Material properties of the steel plate."
+    }
+  ],
+  "reasoning": "The 27 features are grouped into six coherent concepts based on spatial geometry, perimeter, area, luminosity, edge/global indices, and steel material properties.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:11:33.073355+00:00",
+  "success": true,
+  "error": null
+}

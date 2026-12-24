@@ -1,0 +1,29 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Geometry",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "pelvic_radius"
+      ],
+      "description": "Measurements related to the pelvis."
+    },
+    {
+      "name": "Spinal_Alignment",
+      "features": [
+        "lumbar_lordosis_angle",
+        "sacral_slope",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Angles and degree of slippage in the spine."
+    }
+  ],
+  "reasoning": "The features naturally group into pelvic measurements and spinal alignment characteristics.",
+  "seed": 456,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:10:34.214072+00:00",
+  "success": true,
+  "error": null
+}

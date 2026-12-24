@@ -1,0 +1,31 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Patient_Characteristics",
+      "features": [
+        "n_pregnancies",
+        "age",
+        "diabetes_pedigree_function",
+        "bmi",
+        "skin_thickness"
+      ],
+      "description": "Demographic and baseline physical attributes of the patient, including pregnancy history, age, genetic risk score, body mass index, and skinfold thickness."
+    },
+    {
+      "name": "Clinical_Measures",
+      "features": [
+        "glucose",
+        "blood_pressure",
+        "insulin"
+      ],
+      "description": "Direct clinical test results reflecting blood glucose level, blood pressure, and serum insulin concentration."
+    }
+  ],
+  "reasoning": "All eight features are covered without duplication. The five attributes that describe the individual's baseline profile (demographics, genetics, and body composition) form the Patient_Characteristics concept, while the three laboratory/vital sign results form the Clinical_Measures concept. This yields two coherent concepts, satisfying the 2\u20114 concept guideline for a dataset with fewer than ten features.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:04:41.532984+00:00",
+  "success": true,
+  "error": null
+}

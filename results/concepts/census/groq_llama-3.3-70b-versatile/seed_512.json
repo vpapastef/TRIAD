@@ -1,0 +1,48 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country"
+      ],
+      "description": "Basic demographic information about an individual."
+    },
+    {
+      "name": "Education",
+      "features": [
+        "education",
+        "education_num"
+      ],
+      "description": "Information about an individual's educational background."
+    },
+    {
+      "name": "Employment",
+      "features": [
+        "workclass",
+        "occupation",
+        "hours_per_week",
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Information about an individual's employment status and financial situation."
+    },
+    {
+      "name": "Relationships",
+      "features": [
+        "marital_status",
+        "relationship"
+      ],
+      "description": "Information about an individual's personal relationships and marital status."
+    }
+  ],
+  "reasoning": "The features were grouped based on their relevance to different aspects of an individual's life, including demographics, education, employment, and personal relationships. This grouping allows for a clear understanding of the different factors that contribute to an individual's overall situation.",
+  "seed": 512,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-21T16:27:47.416410+00:00",
+  "success": true,
+  "error": null
+}

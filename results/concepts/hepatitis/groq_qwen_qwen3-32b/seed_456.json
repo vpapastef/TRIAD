@@ -1,0 +1,60 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Patient age and gender."
+    },
+    {
+      "name": "Medications",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Use of steroid and antiviral treatments."
+    },
+    {
+      "name": "Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "Common symptoms of hepatitis including fatigue, malaise, and loss of appetite."
+    },
+    {
+      "name": "Physical_Exam_Findings",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Physical signs observed during examination, such as liver/spleen enlargement and vascular abnormalities."
+    },
+    {
+      "name": "Liver_Function_Tests",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Blood tests and histology results assessing liver function and damage."
+    }
+  ],
+  "reasoning": "Features were grouped by clinical relevance: demographics, medications, symptoms, physical exam findings, and liver function tests (including histology). Singleton 'Histology' was merged with blood-based liver tests as both assess liver health.",
+  "seed": 456,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:09:43.173536+00:00",
+  "success": true,
+  "error": null
+}

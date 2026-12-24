@@ -1,0 +1,43 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Mitochondrial_Activity",
+      "features": [
+        "mcg",
+        "mit"
+      ],
+      "description": "Expression levels related to mitochondrial function and growth."
+    },
+    {
+      "name": "Golgi_Vesicle_Transport",
+      "features": [
+        "gvh",
+        "erl"
+      ],
+      "description": "Genes associated with Golgi vesicle trafficking and endoplasmic reticulum localization."
+    },
+    {
+      "name": "Alcohol_Metabolism_Peroxisome",
+      "features": [
+        "alm",
+        "pox"
+      ],
+      "description": "Genes involved in alcohol metabolism and peroxisomal processes."
+    },
+    {
+      "name": "Vacuole_Nucleus",
+      "features": [
+        "vac",
+        "nuc"
+      ],
+      "description": "Expression related to vacuolar and nuclear compartments."
+    }
+  ],
+  "reasoning": "The eight yeast features naturally split into four biologically coherent groups: mitochondrial activity (mcg, mit), Golgi/ER transport (gvh, erl), alcohol metabolism and peroxisome (alm, pox), and vacuole/nucleus compartments (vac, nuc). Each concept contains at least two features, satisfying the grouping rules.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:10:59.368765+00:00",
+  "success": true,
+  "error": null
+}

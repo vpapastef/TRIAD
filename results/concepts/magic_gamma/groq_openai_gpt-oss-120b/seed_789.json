@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Geometric_Shape",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize",
+        "fAsym"
+      ],
+      "description": "Physical dimensions and asymmetry of the event image."
+    },
+    {
+      "name": "Concentration_Metrics",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Measures of light concentration within the image."
+    },
+    {
+      "name": "Third_Moment_Features",
+      "features": [
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Third-order moment descriptors capturing longitudinal and transverse shape."
+    },
+    {
+      "name": "Orientation_Position",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Angular orientation and distance of the event from the telescope."
+    }
+  ],
+  "reasoning": "The ten features naturally separate into four semantic groups: geometric shape (length, width, size, asymmetry), concentration metrics (two concentration measures), third\u2011order moment descriptors (longitudinal and transverse M3), and orientation/position (alpha angle and distance). Each group contains at least two features, satisfying the partitioning rules.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:05:07.551430+00:00",
+  "success": true,
+  "error": null
+}

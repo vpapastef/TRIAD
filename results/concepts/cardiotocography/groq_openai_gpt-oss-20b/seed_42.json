@@ -1,0 +1,56 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Uterine_Contraction_And_Fetal_Movement",
+      "features": [
+        "LB",
+        "AC",
+        "FM",
+        "UC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Features describing uterine contractions and fetal movement patterns."
+    },
+    {
+      "name": "Short_Term_Variability",
+      "features": [
+        "ASTV",
+        "MSTV"
+      ],
+      "description": "Short-term fetal heart rate variability metrics."
+    },
+    {
+      "name": "Long_Term_Variability",
+      "features": [
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Long-term fetal heart rate variability metrics."
+    },
+    {
+      "name": "Statistical_Summary",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "General statistical summaries of the fetal heart rate signal."
+    }
+  ],
+  "reasoning": "The dataset contains features related to uterine contractions and fetal movement, short-term and long-term heart rate variability, and general statistical summaries. We grouped them accordingly into four concepts, each with at least two features.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:08:00.685886+00:00",
+  "success": true,
+  "error": null
+}

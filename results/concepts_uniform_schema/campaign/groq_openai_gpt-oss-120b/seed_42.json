@@ -1,0 +1,45 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Client_Demographics_Financial",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education",
+        "default",
+        "housing",
+        "loan",
+        "balance"
+      ],
+      "description": "Personal demographic attributes and the account balance of the client."
+    },
+    {
+      "name": "Contact_Details",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration"
+      ],
+      "description": "Information about the communication channel and timing of the marketing call."
+    },
+    {
+      "name": "Campaign_History",
+      "features": [
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Historical interaction metrics for the marketing campaign, including prior contacts and outcomes."
+    }
+  ],
+  "reasoning": "The 16 features naturally split into three coherent groups: (1) client personal and financial attributes, (2) details of the current contact attempt, and (3) past campaign interaction metrics. Each concept contains at least two features and together they cover all features without overlap.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T09:59:35.116039+00:00",
+  "success": true,
+  "error": null
+}

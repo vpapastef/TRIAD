@@ -1,0 +1,90 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Basic",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state"
+      ],
+      "description": "Fundamental connection metadata describing duration, protocol, service type, and state."
+    },
+    {
+      "name": "Traffic_Volume",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sload",
+        "dload"
+      ],
+      "description": "Counts and byte volumes of packets in both directions and derived rates and loads."
+    },
+    {
+      "name": "Packet_Loss_and_Counts",
+      "features": [
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt"
+      ],
+      "description": "Packet loss statistics and inbound packet counters for source and destination."
+    },
+    {
+      "name": "Timing_Performance",
+      "features": [
+        "sttl",
+        "dttl",
+        "sjit",
+        "djit",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "Timing-related metrics such as TTL, jitter, round\u2011trip time, ACK timing and mean packet sizes."
+    },
+    {
+      "name": "TCP_Window_Stats",
+      "features": [
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin"
+      ],
+      "description": "TCP window and buffer size measurements for source and destination."
+    },
+    {
+      "name": "Application_Tracking",
+      "features": [
+        "trans_depth",
+        "response_body_len",
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_sm_ips_ports"
+      ],
+      "description": "Higher\u2011level application and connection\u2011tracking attributes including HTTP depth, response size, FTP flags and various connection\u2011track counters."
+    }
+  ],
+  "reasoning": "The 42 features were grouped into six coherent concepts: basic connection metadata, traffic volume, loss/count metrics, timing/performance, TCP window statistics, and application\u2011level/connection\u2011tracking attributes. Each concept contains related features, respects the minimum\u2011size rule, and covers all features exactly once.",
+  "seed": 123,
+  "model": "openrouter:openai/gpt-oss-120b",
+  "generated_at": "2026-08-31T17:29:15.935706+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

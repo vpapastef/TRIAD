@@ -1,0 +1,62 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "description": "Patient age and sex."
+    },
+    {
+      "name": "Medication_Therapy",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Medications and treatments related to thyroid function."
+    },
+    {
+      "name": "Medical_History",
+      "features": [
+        "sick",
+        "pregnant",
+        "thyroid_surgery",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Past medical conditions and procedures affecting thyroid."
+    },
+    {
+      "name": "Thyroid_Tests",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Laboratory measurements of thyroid hormones."
+    },
+    {
+      "name": "Diagnosis_Queries",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Clinician queries about thyroid status."
+    }
+  ],
+  "reasoning": "Features were grouped by domain: demographics, medication/therapy, medical history, lab tests, and diagnostic queries, ensuring each concept has at least two features and all features are included.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T05:49:16.846422+00:00",
+  "success": true,
+  "error": null
+}

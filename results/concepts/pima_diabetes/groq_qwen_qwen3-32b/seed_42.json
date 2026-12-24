@@ -1,0 +1,43 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Glucose_Regulation",
+      "features": [
+        "glucose",
+        "insulin"
+      ],
+      "description": "Blood glucose levels and insulin response metrics."
+    },
+    {
+      "name": "Body_Composition",
+      "features": [
+        "bmi",
+        "skin_thickness"
+      ],
+      "description": "Body mass index and subcutaneous fat measurements."
+    },
+    {
+      "name": "Cardiovascular_and_Demographics",
+      "features": [
+        "blood_pressure",
+        "age"
+      ],
+      "description": "Blood pressure readings and patient age as risk factors."
+    },
+    {
+      "name": "Genetic_and_Reproductive_Factors",
+      "features": [
+        "diabetes_pedigree_function",
+        "n_pregnancies"
+      ],
+      "description": "Family history of diabetes and reproductive history indicators."
+    }
+  ],
+  "reasoning": "Features were grouped by medical domain: glucose and insulin form a metabolic regulation concept; BMI and skin thickness relate to body composition; blood pressure and age combine cardiovascular and demographic risk factors; pedigree function and pregnancies capture genetic and reproductive influences. All features are included with no overlaps.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:15:20.698181+00:00",
+  "success": true,
+  "error": null
+}

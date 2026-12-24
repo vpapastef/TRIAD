@@ -1,0 +1,60 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Education_Background",
+      "features": [
+        "education",
+        "education_num"
+      ],
+      "description": "Educational attainment and years of formal education."
+    },
+    {
+      "name": "Employment_Details",
+      "features": [
+        "workclass",
+        "occupation"
+      ],
+      "description": "Type of employment and specific job role."
+    },
+    {
+      "name": "Marital_and_Relationship_Status",
+      "features": [
+        "marital_status",
+        "relationship"
+      ],
+      "description": "Marital status and family relationship context."
+    },
+    {
+      "name": "Demographic_Attributes",
+      "features": [
+        "race",
+        "sex",
+        "native_country"
+      ],
+      "description": "Race, gender, and country of origin."
+    },
+    {
+      "name": "Financial_Gains_Losses",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Capital gains and losses from investments."
+    },
+    {
+      "name": "Work_Profile",
+      "features": [
+        "age",
+        "hours_per_week"
+      ],
+      "description": "Age and weekly working hours."
+    }
+  ],
+  "reasoning": "Features were grouped by semantic domain: education metrics, employment context, marital/relationship roles, demographic attributes, financial transactions, and work-life characteristics. Each concept captures a distinct aspect of census data relevant to subsystem-level anomaly detection.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:05:04.224601+00:00",
+  "success": true,
+  "error": null
+}

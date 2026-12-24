@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Shape_Metrics",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize"
+      ],
+      "description": "Measurements of the object's shape dimensions."
+    },
+    {
+      "name": "Concentration_Metrics",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Concentration-related features."
+    },
+    {
+      "name": "Moment_Metrics",
+      "features": [
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Third moment measurements along longitudinal and transverse axes."
+    },
+    {
+      "name": "Miscellaneous_Metrics",
+      "features": [
+        "fAsym",
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Additional metrics including asymmetry, orientation angle, and distance."
+    }
+  ],
+  "reasoning": "Grouped features by physical meaning: shape dimensions, concentration, third moments, and other metrics.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-22T07:47:41.803035+00:00",
+  "success": true,
+  "error": null
+}

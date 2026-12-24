@@ -1,0 +1,29 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Region_Properties",
+      "features": [
+        "area",
+        "gray_level",
+        "mean_square_intensity",
+        "contrast"
+      ],
+      "description": "Aggregated measures describing the size and intensity characteristics of the mammographic region."
+    },
+    {
+      "name": "Gradient_Metrics",
+      "features": [
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Quantifies edge strength and gradient-based texture within the region."
+    }
+  ],
+  "reasoning": "Features describing region size and intensity are grouped together, while the two gradient-related features form a separate concept focused on edge and texture information. This yields two coherent concepts, each containing at least two features, satisfying the required partitioning rules.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:05:35.278423+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "shuttle",
+  "seed": 456,
+  "concepts": [
+    {
+      "name": "Fluid Flow and Operational Timing",
+      "features": [
+        "time_stamp",
+        "radiator_flow_cmd",
+        "radiator_flow_rate",
+        "freon_flow_cmd",
+        "freon_flow_rate"
+      ],
+      "description": "This concept groups features related to the commanded and actual flow rates of the radiator and freon systems, along with the timestamp of these observations. Anomalies in this group would indicate issues with fluid circulation, control commands, or the temporal sequence of these operational parameters."
+    },
+    {
+      "name": "Thermal Regulation",
+      "features": [
+        "radiator_evap_temp",
+        "freon_evap_temp",
+        "radiator_cond_temp",
+        "freon_cond_temp"
+      ],
+      "description": "This concept includes all temperature measurements critical for monitoring the thermal state of both the radiator and freon systems, specifically their evaporation and condensation temperatures. Anomalies here would directly point to problems in the thermal regulation or heat exchange processes."
+    }
+  ],
+  "reasoning": "The features were grouped into two main semantic concepts: 'Fluid Flow and Operational Timing' and 'Thermal Regulation'. This approach ensures all features are assigned, each concept has at least two features, and the grouping is based on domain meaning relevant to a shuttle's thermal control system. 'time_stamp' was included with 'Fluid Flow' as timing is crucial for understanding dynamic processes like flow control and responses, making it the most semantically related concept for an isolated temporal feature.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-09T13:22:11.992031+00:00"
+}

@@ -1,0 +1,56 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Fetal_Heartrate_Patterns",
+      "features": [
+        "LB",
+        "AC",
+        "FM",
+        "UC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Fetal heart rate pattern descriptors including long beats, accelerations, fetal movements, uterine contractions, and deceleration types."
+    },
+    {
+      "name": "Fetal_Heartrate_Variability",
+      "features": [
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Short-term and long-term fetal heart rate variability metrics (acceleration/deceleration and mean variability)."
+    },
+    {
+      "name": "Signal_Characteristics",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros"
+      ],
+      "description": "Signal amplitude and shape features including range, extrema counts, and zero crossings."
+    },
+    {
+      "name": "Statistical_Summary",
+      "features": [
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Central tendency and dispersion statistics of the fetal heart rate signal."
+    }
+  ],
+  "reasoning": "The features were grouped by their relationship to fetal heart rate patterns (LB, AC, etc.), variability metrics (ASTV, MSTV, etc.), signal amplitude properties (Width, Min, etc.), and statistical summaries (Mode, Mean, etc.). This aligns with domain knowledge of cardiotocography where these categories represent distinct physiological subsystems.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:04:00.650784+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,48 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Flow_Obstructions",
+      "features": [
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates",
+        "early uptake in",
+        "regeneration of"
+      ],
+      "description": "Features describing obstruction, bypass, and abnormal flow in lymphatic vessels."
+    },
+    {
+      "name": "Node_Morphology_and_Changes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "special forms",
+        "dislocation of",
+        "exclusion of no"
+      ],
+      "description": "Features characterizing lymph node size, defects, structural changes, and atypical forms."
+    },
+    {
+      "name": "Lymphatic_Structure_and_Count",
+      "features": [
+        "lymphatics",
+        "changes in lym",
+        "no. of nodes in"
+      ],
+      "description": "Features representing overall lymphatic system presence and quantitative node count."
+    }
+  ],
+  "reasoning": "The features were grouped by their clinical meaning: flow\u2011related obstruction and bypass signs form one concept, node\u2011related size and structural alterations form a second, and general lymphatic presence plus node count form a third. This respects the rule of at least two features per concept and includes every feature exactly once.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:04:01.367349+00:00",
+  "success": true,
+  "error": null
+}

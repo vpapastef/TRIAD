@@ -1,0 +1,56 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Baseline_and_Events",
+      "features": [
+        "LB",
+        "AC",
+        "FM",
+        "UC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Core clinical event indicators such as baseline heart rate, accelerations, fetal movements, uterine contractions, decelerations, short\u2011term and long\u2011term variability."
+    },
+    {
+      "name": "Short_Term_Variability",
+      "features": [
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Short\u2011term variability metrics derived from the fetal heart rate signal."
+    },
+    {
+      "name": "Amplitude_Statistics",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros"
+      ],
+      "description": "Amplitude\u2011related statistics of the fetal heart rate signal."
+    },
+    {
+      "name": "Distribution_Statistics",
+      "features": [
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Summary statistics describing the distribution of heart rate values."
+    }
+  ],
+  "reasoning": "The 21 features naturally split into four coherent groups: clinical event indicators, short\u2011term variability measures, amplitude\u2011related statistics, and overall distribution statistics. Each group contains at least two features and together they cover all features without overlap.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T19:59:04.816694+00:00",
+  "success": true,
+  "error": null
+}

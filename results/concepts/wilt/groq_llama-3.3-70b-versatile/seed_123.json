@@ -1,0 +1,28 @@
+{
+  "dataset": "wilt",
+  "concepts": [
+    {
+      "name": "Multispectral_Means",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Mean values of different spectral bands."
+    },
+    {
+      "name": "Panchromatic_Texture",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Texture and dispersion of the panchromatic band."
+    }
+  ],
+  "reasoning": "The five features split into two groups: one for mean values of different spectral bands and another for texture and dispersion of the panchromatic band.",
+  "seed": 123,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-23T02:04:44.362715+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,78 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Network_Traffic",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sttl",
+        "dttl",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt"
+      ],
+      "description": "Features describing network traffic characteristics."
+    },
+    {
+      "name": "TCP_Protocol",
+      "features": [
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean",
+        "trans_depth"
+      ],
+      "description": "Features related to the TCP protocol."
+    },
+    {
+      "name": "Content_Transfer",
+      "features": [
+        "response_body_len",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd"
+      ],
+      "description": "Features describing content transfer over the network."
+    },
+    {
+      "name": "Connection_Tracking",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_sm_ips_ports"
+      ],
+      "description": "Features related to tracking network connections."
+    }
+  ],
+  "reasoning": "The features are grouped into concepts based on their physical or domain meaning, focusing on network traffic, TCP protocol, content transfer, and connection tracking. Each concept contains at least two features and is descriptive enough for a domain expert to act upon.",
+  "seed": 512,
+  "model": "openrouter:meta-llama/llama-3.3-70b-instruct",
+  "generated_at": "2026-08-31T17:28:56.637430+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

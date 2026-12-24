@@ -1,0 +1,29 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Geometry",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "pelvic_radius",
+        "sacral_slope"
+      ],
+      "description": "Measurements describing the orientation and dimensions of the pelvis."
+    },
+    {
+      "name": "Lumbar_Structure",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Parameters describing lumbar curvature and the severity of spondylolisthesis."
+    }
+  ],
+  "reasoning": "The six features naturally split into two groups: pelvic geometry (incidence, tilt, radius, sacral slope) and lumbar structure (lordosis angle and spondylolisthesis degree). Each concept contains at least two features and captures a coherent anatomical domain.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:44:00.725636+00:00",
+  "success": true,
+  "error": null
+}

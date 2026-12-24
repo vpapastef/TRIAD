@@ -1,0 +1,28 @@
+{
+  "dataset": "wilt",
+  "concepts": [
+    {
+      "name": "Pan_Band_Texture",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Texture metrics derived from the pan band, capturing spatial patterns and variability."
+    },
+    {
+      "name": "Mean_Band_Reflectance",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Average reflectance values for the green, red, and near-infrared spectral bands."
+    }
+  ],
+  "reasoning": "The dataset contains two distinct types of measurements: texture-related metrics for the pan band (GLCM_pan and SD_pan) and mean reflectance values for the green, red, and NIR bands. Grouping them into Pan_Band_Texture and Mean_Band_Reflectance yields coherent concepts with at least two features each.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T15:09:51.350896+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Geometry",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "sacral_slope",
+        "pelvic_radius"
+      ],
+      "description": "Geometric relationships of the pelvis used to assess alignment."
+    },
+    {
+      "name": "Spinal_Curvature",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Measures of lumbar curvature and slippage indicating spinal deformity."
+    }
+  ],
+  "reasoning": "The six features naturally split into two domains: pelvic geometric parameters (incidence, tilt, slope, radius) describe pelvic orientation, while lumbar lordosis angle and degree of spondylolisthesis describe spinal curvature and instability. Grouping this way yields two coherent concepts, each containing at least two features.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:05:57.786522+00:00",
+  "success": true,
+  "error": null
+}

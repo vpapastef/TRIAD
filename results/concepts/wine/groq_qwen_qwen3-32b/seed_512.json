@@ -1,0 +1,48 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Chemical_Components",
+      "features": [
+        "Alcohol",
+        "Malicacid",
+        "Proline"
+      ],
+      "description": "Basic chemical components of the wine."
+    },
+    {
+      "name": "Mineral_Content",
+      "features": [
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium"
+      ],
+      "description": "Mineral content and alkalinity measurements."
+    },
+    {
+      "name": "Phenolic_Compounds",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Phenolic compounds, including flavonoids and non-flavonoids."
+    },
+    {
+      "name": "Color_Properties",
+      "features": [
+        "Color_intensity",
+        "Hue",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Color-related measurements, including intensity and hue."
+    }
+  ],
+  "reasoning": "Grouped features by chemical roles: alcohol/malic acid/proline as base chemicals; ash/alkalinity/magnesium as minerals; phenols/flavonoids as antioxidants; color/hue/spectrophotometric ratio as visual properties. All features are assigned to coherent domain-specific subsystems.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:29:32.989940+00:00",
+  "success": true,
+  "error": null
+}

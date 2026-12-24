@@ -1,0 +1,56 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Fetal_Movement",
+      "features": [
+        "FM",
+        "AC",
+        "UC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Features related to fetal movement and activity."
+    },
+    {
+      "name": "Short_Term_Variability",
+      "features": [
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Features describing short-term variability in the signal."
+    },
+    {
+      "name": "Signal_Statistics",
+      "features": [
+        "Mean",
+        "Median",
+        "Mode",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Variance"
+      ],
+      "description": "Features representing statistical properties of the signal."
+    },
+    {
+      "name": "Signal_Characteristics",
+      "features": [
+        "LB",
+        "Width",
+        "Tendency"
+      ],
+      "description": "Features describing general characteristics of the signal."
+    }
+  ],
+  "reasoning": "The features were grouped based on their relation to fetal movement, short-term variability, statistical properties of the signal, and general signal characteristics, ensuring each concept contains features that are semantically coherent and related to a specific aspect of the cardiotocography dataset.",
+  "seed": 123,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-21T16:27:03.076486+00:00",
+  "success": true,
+  "error": null
+}

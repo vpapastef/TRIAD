@@ -1,0 +1,38 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Temporal_and_Control",
+      "features": [
+        "time_stamp",
+        "radiator_flow_cmd",
+        "freon_flow_cmd"
+      ],
+      "description": "Timestamp and command signals that control fluid flow in the system."
+    },
+    {
+      "name": "Flow_Rates",
+      "features": [
+        "radiator_flow_rate",
+        "freon_flow_rate"
+      ],
+      "description": "Measured flow rates for the radiator and freon circuits."
+    },
+    {
+      "name": "Temperatures",
+      "features": [
+        "radiator_evap_temp",
+        "radiator_cond_temp",
+        "freon_evap_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Temperature readings at evaporator and condenser points for both radiator and freon."
+    }
+  ],
+  "reasoning": "All nine features are assigned to three coherent concepts: a combined temporal and control group, a flow\u2011rate group, and a temperature group. Each concept contains at least two features, satisfying the rules, and the grouping reflects the physical meaning of the signals.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:07:08.391385+00:00",
+  "success": true,
+  "error": null
+}

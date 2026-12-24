@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymph_Node_Changes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "changes in lym"
+      ],
+      "description": "Changes in lymph nodes."
+    },
+    {
+      "name": "Node_Structure_Changes",
+      "features": [
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru"
+      ],
+      "description": "Changes in node structure."
+    },
+    {
+      "name": "Lymph_Flow_Obstructions",
+      "features": [
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass"
+      ],
+      "description": "Obstructions and bypasses in lymph flow."
+    },
+    {
+      "name": "Lymphatic_System_Features",
+      "features": [
+        "lymphatics",
+        "extravasates",
+        "regeneration of",
+        "early uptake in",
+        "special forms",
+        "dislocation of",
+        "exclusion of no",
+        "no. of nodes in"
+      ],
+      "description": "General features of the lymphatic system."
+    }
+  ],
+  "reasoning": "The 18 features grouped into 4 concepts based on their physical or domain meaning. The Lymph_Node_Changes concept groups features related to lymph node size changes. Node_Structure_Changes groups features describing changes within nodes. Lymph_Flow_Obstructions groups features related to obstructions and bypasses in lymph flow. Lymphatic_System_Features groups general features of the lymphatic system.",
+  "seed": 123,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:03:11.432455+00:00",
+  "success": true,
+  "error": null
+}

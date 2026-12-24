@@ -1,0 +1,29 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Region_Geometry_and_Gradient",
+      "features": [
+        "area",
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Measures related to the size of the region and the strength of intensity gradients within it."
+    },
+    {
+      "name": "Intensity_Metrics",
+      "features": [
+        "gray_level",
+        "mean_square_intensity",
+        "contrast"
+      ],
+      "description": "Statistical descriptors of pixel intensity distribution."
+    }
+  ],
+  "reasoning": "The six features naturally split into two groups: one describing the region's geometry and gradient characteristics, and the other describing intensity statistics.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-22T08:28:14.435263+00:00",
+  "success": true,
+  "error": null
+}

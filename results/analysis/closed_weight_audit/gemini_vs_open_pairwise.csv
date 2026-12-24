@@ -1,0 +1,597 @@
+dataset,seed,closed_llm,open_llm,ari
+annthyroid,42,Gemini 2.5 Flash,Llama 3.3 70B,0.6100653092585478
+annthyroid,42,Gemini 2.5 Flash,Llama 4 Scout,0.7614720581553839
+annthyroid,42,Gemini 2.5 Flash,GPT-OSS 120B,0.6485227768883715
+annthyroid,42,Gemini 2.5 Flash,GPT-OSS 20B,0.6485227768883715
+annthyroid,42,Gemini 2.5 Flash,Qwen3 32B,0.8051391862955032
+annthyroid,123,Gemini 2.5 Flash,Llama 3.3 70B,0.6283412669351885
+annthyroid,123,Gemini 2.5 Flash,Llama 4 Scout,0.7126436781609196
+annthyroid,123,Gemini 2.5 Flash,GPT-OSS 120B,0.6318889356331511
+annthyroid,123,Gemini 2.5 Flash,GPT-OSS 20B,0.5581647889235781
+annthyroid,123,Gemini 2.5 Flash,Qwen3 32B,0.5581647889235781
+annthyroid,456,Gemini 2.5 Flash,Llama 3.3 70B,0.6283412669351885
+annthyroid,456,Gemini 2.5 Flash,Llama 4 Scout,0.8812217194570136
+annthyroid,456,Gemini 2.5 Flash,GPT-OSS 120B,0.6318889356331511
+annthyroid,456,Gemini 2.5 Flash,GPT-OSS 20B,0.5581647889235781
+annthyroid,456,Gemini 2.5 Flash,Qwen3 32B,0.5581647889235781
+annthyroid,512,Gemini 2.5 Flash,Llama 3.3 70B,0.7545717035611165
+annthyroid,512,Gemini 2.5 Flash,Llama 4 Scout,0.6024534302589732
+annthyroid,512,Gemini 2.5 Flash,GPT-OSS 120B,0.6024534302589732
+annthyroid,512,Gemini 2.5 Flash,GPT-OSS 20B,0.6485227768883715
+annthyroid,512,Gemini 2.5 Flash,Qwen3 32B,0.6649649010848756
+annthyroid,789,Gemini 2.5 Flash,Llama 3.3 70B,0.7545717035611165
+annthyroid,789,Gemini 2.5 Flash,Llama 4 Scout,0.5089501693275278
+annthyroid,789,Gemini 2.5 Flash,GPT-OSS 120B,0.6024534302589732
+annthyroid,789,Gemini 2.5 Flash,GPT-OSS 20B,0.6485227768883715
+annthyroid,789,Gemini 2.5 Flash,Qwen3 32B,0.4859241126070991
+arrhythmia,42,Gemini 2.5 Flash,Llama 3.3 70B,0.0061206827230849
+arrhythmia,42,Gemini 2.5 Flash,Llama 4 Scout,0.7207808584272132
+arrhythmia,42,Gemini 2.5 Flash,GPT-OSS 120B,0.7220140947921669
+arrhythmia,42,Gemini 2.5 Flash,GPT-OSS 20B,0.7220140947921669
+arrhythmia,123,Gemini 2.5 Flash,Llama 3.3 70B,0.9984377171306034
+arrhythmia,123,Gemini 2.5 Flash,Llama 4 Scout,0.1713768865510113
+arrhythmia,123,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+arrhythmia,123,Gemini 2.5 Flash,GPT-OSS 20B,0.0903977429878103
+arrhythmia,456,Gemini 2.5 Flash,Llama 3.3 70B,0.7207808584272132
+arrhythmia,456,Gemini 2.5 Flash,Llama 4 Scout,0.1000925454724276
+arrhythmia,456,Gemini 2.5 Flash,GPT-OSS 120B,0.7220140947921669
+arrhythmia,456,Gemini 2.5 Flash,GPT-OSS 20B,0.0631720916713608
+arrhythmia,512,Gemini 2.5 Flash,Llama 3.3 70B,0.7212570064212883
+arrhythmia,512,Gemini 2.5 Flash,Llama 4 Scout,0.8322547907706285
+arrhythmia,512,Gemini 2.5 Flash,GPT-OSS 120B,0.4302850509480201
+arrhythmia,512,Gemini 2.5 Flash,GPT-OSS 20B,0.1012864972409282
+arrhythmia,789,Gemini 2.5 Flash,Llama 3.3 70B,0.9984377171306034
+arrhythmia,789,Gemini 2.5 Flash,Llama 4 Scout,0.9984377171306034
+arrhythmia,789,Gemini 2.5 Flash,GPT-OSS 120B,0.9992710236300918
+breast_cancer,42,Gemini 2.5 Flash,Llama 3.3 70B,0.6491228070175439
+breast_cancer,42,Gemini 2.5 Flash,Llama 4 Scout,0.6491228070175439
+breast_cancer,42,Gemini 2.5 Flash,GPT-OSS 120B,0.5261437908496732
+breast_cancer,42,Gemini 2.5 Flash,GPT-OSS 20B,0.6009906439185471
+breast_cancer,42,Gemini 2.5 Flash,Qwen3 32B,0.7432113341204251
+breast_cancer,123,Gemini 2.5 Flash,Llama 3.3 70B,0.6491228070175439
+breast_cancer,123,Gemini 2.5 Flash,Llama 4 Scout,0.6491228070175439
+breast_cancer,123,Gemini 2.5 Flash,GPT-OSS 120B,0.4716793640278238
+breast_cancer,123,Gemini 2.5 Flash,GPT-OSS 20B,0.7432113341204251
+breast_cancer,123,Gemini 2.5 Flash,Qwen3 32B,0.5261437908496732
+breast_cancer,456,Gemini 2.5 Flash,Llama 3.3 70B,0.2339622641509434
+breast_cancer,456,Gemini 2.5 Flash,Llama 4 Scout,0.446212603437301
+breast_cancer,456,Gemini 2.5 Flash,GPT-OSS 120B,0.5261437908496732
+breast_cancer,456,Gemini 2.5 Flash,GPT-OSS 20B,0.7432113341204251
+breast_cancer,456,Gemini 2.5 Flash,Qwen3 32B,0.7432113341204251
+breast_cancer,512,Gemini 2.5 Flash,Llama 3.3 70B,0.6491228070175439
+breast_cancer,512,Gemini 2.5 Flash,Llama 4 Scout,0.6491228070175439
+breast_cancer,512,Gemini 2.5 Flash,GPT-OSS 120B,0.4716793640278238
+breast_cancer,512,Gemini 2.5 Flash,GPT-OSS 20B,0.7432113341204251
+breast_cancer,512,Gemini 2.5 Flash,Qwen3 32B,0.2339622641509434
+breast_cancer,789,Gemini 2.5 Flash,Llama 3.3 70B,0.2339622641509434
+breast_cancer,789,Gemini 2.5 Flash,Llama 4 Scout,0.1627239876317848
+breast_cancer,789,Gemini 2.5 Flash,GPT-OSS 120B,0.3816631130063966
+breast_cancer,789,Gemini 2.5 Flash,GPT-OSS 20B,0.6009906439185471
+breast_cancer,789,Gemini 2.5 Flash,Qwen3 32B,0.7432113341204251
+campaign,42,Gemini 2.5 Flash,Llama 3.3 70B,0.6896551724137931
+campaign,42,Gemini 2.5 Flash,Llama 4 Scout,0.6896551724137931
+campaign,42,Gemini 2.5 Flash,GPT-OSS 120B,0.5403225806451613
+campaign,42,Gemini 2.5 Flash,GPT-OSS 20B,0.6896551724137931
+campaign,42,Gemini 2.5 Flash,Qwen3 32B,0.8205128205128205
+campaign,123,Gemini 2.5 Flash,Llama 3.3 70B,0.6896551724137931
+campaign,123,Gemini 2.5 Flash,Llama 4 Scout,0.6896551724137931
+campaign,123,Gemini 2.5 Flash,GPT-OSS 120B,0.6896551724137931
+campaign,123,Gemini 2.5 Flash,GPT-OSS 20B,0.6896551724137931
+campaign,123,Gemini 2.5 Flash,Qwen3 32B,0.8205128205128205
+campaign,456,Gemini 2.5 Flash,Llama 3.3 70B,0.6896551724137931
+campaign,456,Gemini 2.5 Flash,Llama 4 Scout,0.6896551724137931
+campaign,456,Gemini 2.5 Flash,GPT-OSS 120B,0.6463157894736842
+campaign,456,Gemini 2.5 Flash,GPT-OSS 20B,0.6896551724137931
+campaign,456,Gemini 2.5 Flash,Qwen3 32B,0.8205128205128205
+campaign,512,Gemini 2.5 Flash,Llama 3.3 70B,0.6896551724137931
+campaign,512,Gemini 2.5 Flash,Llama 4 Scout,0.8205128205128205
+campaign,512,Gemini 2.5 Flash,GPT-OSS 120B,0.6896551724137931
+campaign,512,Gemini 2.5 Flash,GPT-OSS 20B,0.6896551724137931
+campaign,512,Gemini 2.5 Flash,Qwen3 32B,0.8205128205128205
+campaign,789,Gemini 2.5 Flash,Llama 3.3 70B,0.6896551724137931
+campaign,789,Gemini 2.5 Flash,Llama 4 Scout,0.6896551724137931
+campaign,789,Gemini 2.5 Flash,GPT-OSS 120B,0.6896551724137931
+campaign,789,Gemini 2.5 Flash,GPT-OSS 20B,0.6896551724137931
+campaign,789,Gemini 2.5 Flash,Qwen3 32B,0.8205128205128205
+cardiotocography,42,Gemini 2.5 Flash,Llama 3.3 70B,0.5692181455866838
+cardiotocography,42,Gemini 2.5 Flash,Llama 4 Scout,0.3969547215172966
+cardiotocography,42,Gemini 2.5 Flash,GPT-OSS 120B,0.3321383138660807
+cardiotocography,42,Gemini 2.5 Flash,GPT-OSS 20B,0.6570559747719338
+cardiotocography,42,Gemini 2.5 Flash,Qwen3 32B,1.0
+cardiotocography,123,Gemini 2.5 Flash,Llama 3.3 70B,0.5642057602817255
+cardiotocography,123,Gemini 2.5 Flash,Llama 4 Scout,0.7118867303259796
+cardiotocography,123,Gemini 2.5 Flash,GPT-OSS 120B,0.7495029821073559
+cardiotocography,123,Gemini 2.5 Flash,GPT-OSS 20B,0.6570559747719338
+cardiotocography,123,Gemini 2.5 Flash,Qwen3 32B,1.0
+cardiotocography,456,Gemini 2.5 Flash,Llama 3.3 70B,0.5642057602817255
+cardiotocography,456,Gemini 2.5 Flash,Llama 4 Scout,1.0
+cardiotocography,456,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+cardiotocography,456,Gemini 2.5 Flash,GPT-OSS 20B,0.7118867303259796
+cardiotocography,456,Gemini 2.5 Flash,Qwen3 32B,1.0
+cardiotocography,512,Gemini 2.5 Flash,Llama 3.3 70B,0.6931618936294565
+cardiotocography,512,Gemini 2.5 Flash,Llama 4 Scout,1.0
+cardiotocography,512,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+cardiotocography,512,Gemini 2.5 Flash,GPT-OSS 20B,0.9571603427172584
+cardiotocography,512,Gemini 2.5 Flash,Qwen3 32B,0.7118867303259796
+cardiotocography,789,Gemini 2.5 Flash,Llama 3.3 70B,0.5692181455866838
+cardiotocography,789,Gemini 2.5 Flash,Llama 4 Scout,0.7118867303259796
+cardiotocography,789,Gemini 2.5 Flash,GPT-OSS 120B,0.43529799143892
+cardiotocography,789,Gemini 2.5 Flash,GPT-OSS 20B,0.7619317537694139
+cardiotocography,789,Gemini 2.5 Flash,Qwen3 32B,1.0
+census,42,Gemini 2.5 Flash,Llama 3.3 70B,0.3529411764705882
+census,42,Gemini 2.5 Flash,Llama 4 Scout,0.5161290322580645
+census,42,Gemini 2.5 Flash,GPT-OSS 120B,0.7115384615384616
+census,42,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+census,42,Gemini 2.5 Flash,Qwen3 32B,0.5333333333333333
+census,123,Gemini 2.5 Flash,Llama 3.3 70B,0.2288135593220339
+census,123,Gemini 2.5 Flash,Llama 4 Scout,0.164079822616408
+census,123,Gemini 2.5 Flash,GPT-OSS 120B,0.2288135593220339
+census,123,Gemini 2.5 Flash,GPT-OSS 20B,0.509090909090909
+census,123,Gemini 2.5 Flash,Qwen3 32B,0.4144144144144144
+census,456,Gemini 2.5 Flash,Llama 3.3 70B,0.2288135593220339
+census,456,Gemini 2.5 Flash,Llama 4 Scout,0.164079822616408
+census,456,Gemini 2.5 Flash,GPT-OSS 120B,0.2288135593220339
+census,456,Gemini 2.5 Flash,GPT-OSS 20B,0.509090909090909
+census,456,Gemini 2.5 Flash,Qwen3 32B,0.3818867924528302
+census,512,Gemini 2.5 Flash,Llama 3.3 70B,0.375
+census,512,Gemini 2.5 Flash,Llama 4 Scout,0.5161290322580645
+census,512,Gemini 2.5 Flash,GPT-OSS 120B,0.3529411764705882
+census,512,Gemini 2.5 Flash,GPT-OSS 20B,0.5625
+census,512,Gemini 2.5 Flash,Qwen3 32B,0.3023255813953488
+census,789,Gemini 2.5 Flash,Llama 3.3 70B,0.2620087336244541
+census,789,Gemini 2.5 Flash,Llama 4 Scout,0.164079822616408
+census,789,Gemini 2.5 Flash,GPT-OSS 120B,0.1970588235294117
+census,789,Gemini 2.5 Flash,GPT-OSS 20B,0.509090909090909
+census,789,Gemini 2.5 Flash,Qwen3 32B,0.2620087336244541
+covertype,42,Gemini 2.5 Flash,Llama 3.3 70B,1.0
+covertype,42,Gemini 2.5 Flash,Llama 4 Scout,1.0
+covertype,42,Gemini 2.5 Flash,GPT-OSS 120B,0.9872331314068536
+covertype,42,Gemini 2.5 Flash,GPT-OSS 20B,0.9872331314068536
+covertype,42,Gemini 2.5 Flash,Qwen3 32B,0.9815723391925826
+covertype,123,Gemini 2.5 Flash,Llama 3.3 70B,1.0
+covertype,123,Gemini 2.5 Flash,Llama 4 Scout,0.7658550952287453
+covertype,123,Gemini 2.5 Flash,GPT-OSS 120B,0.9815723391925826
+covertype,123,Gemini 2.5 Flash,GPT-OSS 20B,0.9872331314068536
+covertype,123,Gemini 2.5 Flash,Qwen3 32B,0.9872331314068536
+covertype,456,Gemini 2.5 Flash,Llama 3.3 70B,0.7443346268464721
+covertype,456,Gemini 2.5 Flash,Llama 4 Scout,1.0
+covertype,456,Gemini 2.5 Flash,GPT-OSS 120B,0.9815723391925826
+covertype,456,Gemini 2.5 Flash,GPT-OSS 20B,0.9872331314068536
+covertype,456,Gemini 2.5 Flash,Qwen3 32B,0.9872331314068536
+covertype,512,Gemini 2.5 Flash,Llama 3.3 70B,0.7443346268464721
+covertype,512,Gemini 2.5 Flash,Llama 4 Scout,0.7658550952287453
+covertype,512,Gemini 2.5 Flash,GPT-OSS 120B,0.9815723391925826
+covertype,512,Gemini 2.5 Flash,GPT-OSS 20B,0.9657499820492568
+covertype,512,Gemini 2.5 Flash,Qwen3 32B,0.9872331314068536
+covertype,789,Gemini 2.5 Flash,Llama 3.3 70B,0.7443346268464721
+covertype,789,Gemini 2.5 Flash,Llama 4 Scout,1.0
+covertype,789,Gemini 2.5 Flash,GPT-OSS 120B,0.9872331314068536
+covertype,789,Gemini 2.5 Flash,GPT-OSS 20B,0.9872331314068536
+covertype,789,Gemini 2.5 Flash,Qwen3 32B,0.9872331314068536
+fault,42,Gemini 2.5 Flash,Llama 3.3 70B,0.7759479126771351
+fault,42,Gemini 2.5 Flash,Llama 4 Scout,0.7161410018552876
+fault,42,Gemini 2.5 Flash,GPT-OSS 120B,0.655157894736842
+fault,42,Gemini 2.5 Flash,GPT-OSS 20B,0.7921551907908762
+fault,42,Gemini 2.5 Flash,Qwen3 32B,0.4613430703286236
+fault,123,Gemini 2.5 Flash,Llama 3.3 70B,1.0
+fault,123,Gemini 2.5 Flash,Llama 4 Scout,0.6762589928057554
+fault,123,Gemini 2.5 Flash,GPT-OSS 120B,0.7887097852986422
+fault,123,Gemini 2.5 Flash,GPT-OSS 20B,0.7079994745829502
+fault,123,Gemini 2.5 Flash,Qwen3 32B,0.5993150684931506
+fault,456,Gemini 2.5 Flash,Llama 3.3 70B,0.7759479126771351
+fault,456,Gemini 2.5 Flash,Llama 4 Scout,0.8344481605351171
+fault,456,Gemini 2.5 Flash,GPT-OSS 120B,0.655157894736842
+fault,456,Gemini 2.5 Flash,GPT-OSS 20B,0.9369272237196764
+fault,456,Gemini 2.5 Flash,Qwen3 32B,0.6371289322108994
+fault,512,Gemini 2.5 Flash,Llama 3.3 70B,1.0
+fault,512,Gemini 2.5 Flash,Llama 4 Scout,0.688867399975825
+fault,512,Gemini 2.5 Flash,GPT-OSS 120B,0.578968412634946
+fault,512,Gemini 2.5 Flash,GPT-OSS 20B,0.7500516849286748
+fault,512,Gemini 2.5 Flash,Qwen3 32B,0.5299067546054128
+fault,789,Gemini 2.5 Flash,Llama 3.3 70B,0.7759479126771351
+fault,789,Gemini 2.5 Flash,Llama 4 Scout,0.7078651685393258
+fault,789,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+fault,789,Gemini 2.5 Flash,GPT-OSS 20B,0.9369272237196764
+fault,789,Gemini 2.5 Flash,Qwen3 32B,0.423013698630137
+glass,42,Gemini 2.5 Flash,Llama 4 Scout,0.0
+glass,42,Gemini 2.5 Flash,GPT-OSS 120B,0.5263157894736842
+glass,42,Gemini 2.5 Flash,GPT-OSS 20B,-0.1052631578947368
+glass,42,Gemini 2.5 Flash,Qwen3 32B,0.0526315789473684
+glass,123,Gemini 2.5 Flash,Llama 4 Scout,-0.125
+glass,123,Gemini 2.5 Flash,GPT-OSS 120B,0.0769230769230769
+glass,123,Gemini 2.5 Flash,GPT-OSS 20B,0.1176470588235294
+glass,123,Gemini 2.5 Flash,Qwen3 32B,0.1818181818181818
+glass,456,Gemini 2.5 Flash,Llama 4 Scout,0.2222222222222222
+glass,456,Gemini 2.5 Flash,GPT-OSS 120B,0.0769230769230769
+glass,456,Gemini 2.5 Flash,GPT-OSS 20B,0.0769230769230769
+glass,456,Gemini 2.5 Flash,Qwen3 32B,0.4155844155844156
+glass,512,Gemini 2.5 Flash,Llama 4 Scout,0.0
+glass,512,Gemini 2.5 Flash,GPT-OSS 120B,0.5714285714285714
+glass,512,Gemini 2.5 Flash,GPT-OSS 20B,0.0833333333333333
+glass,512,Gemini 2.5 Flash,Qwen3 32B,0.3684210526315789
+glass,789,Gemini 2.5 Flash,Llama 4 Scout,-0.08
+glass,789,Gemini 2.5 Flash,GPT-OSS 120B,0.5714285714285714
+glass,789,Gemini 2.5 Flash,GPT-OSS 20B,0.0833333333333333
+glass,789,Gemini 2.5 Flash,Qwen3 32B,1.0
+hepatitis,42,Gemini 2.5 Flash,Llama 4 Scout,0.9310761789600968
+hepatitis,42,Gemini 2.5 Flash,GPT-OSS 120B,0.6756337299534403
+hepatitis,42,Gemini 2.5 Flash,GPT-OSS 20B,0.9310761789600968
+hepatitis,42,Gemini 2.5 Flash,Qwen3 32B,0.9310761789600968
+hepatitis,123,Gemini 2.5 Flash,Llama 4 Scout,0.620918984280532
+hepatitis,123,Gemini 2.5 Flash,GPT-OSS 120B,0.620918984280532
+hepatitis,123,Gemini 2.5 Flash,GPT-OSS 20B,0.620918984280532
+hepatitis,123,Gemini 2.5 Flash,Qwen3 32B,0.620918984280532
+hepatitis,456,Gemini 2.5 Flash,Llama 4 Scout,0.620918984280532
+hepatitis,456,Gemini 2.5 Flash,GPT-OSS 120B,0.9310761789600968
+hepatitis,456,Gemini 2.5 Flash,GPT-OSS 20B,0.620918984280532
+hepatitis,456,Gemini 2.5 Flash,Qwen3 32B,0.620918984280532
+hepatitis,512,Gemini 2.5 Flash,Llama 4 Scout,0.4733695652173913
+hepatitis,512,Gemini 2.5 Flash,GPT-OSS 120B,0.9310761789600968
+hepatitis,512,Gemini 2.5 Flash,GPT-OSS 20B,0.620918984280532
+hepatitis,512,Gemini 2.5 Flash,Qwen3 32B,0.7553648068669528
+hepatitis,789,Gemini 2.5 Flash,Llama 4 Scout,0.620918984280532
+hepatitis,789,Gemini 2.5 Flash,GPT-OSS 120B,0.9310761789600968
+hepatitis,789,Gemini 2.5 Flash,GPT-OSS 20B,0.620918984280532
+hepatitis,789,Gemini 2.5 Flash,Qwen3 32B,0.7553648068669528
+ionosphere,42,Gemini 2.5 Flash,Llama 3.3 70B,0.1894736842105263
+ionosphere,42,Gemini 2.5 Flash,Llama 4 Scout,-0.0474464579901153
+ionosphere,42,Gemini 2.5 Flash,GPT-OSS 120B,0.6438095238095238
+ionosphere,42,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+ionosphere,42,Gemini 2.5 Flash,Qwen3 32B,0.1894736842105263
+ionosphere,123,Gemini 2.5 Flash,Llama 3.3 70B,0.1894736842105263
+ionosphere,123,Gemini 2.5 Flash,Llama 4 Scout,-0.0474464579901153
+ionosphere,123,Gemini 2.5 Flash,GPT-OSS 120B,0.2076057326387951
+ionosphere,123,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+ionosphere,123,Gemini 2.5 Flash,Qwen3 32B,0.1894736842105263
+ionosphere,456,Gemini 2.5 Flash,Llama 3.3 70B,0.1894736842105263
+ionosphere,456,Gemini 2.5 Flash,Llama 4 Scout,-0.0474464579901153
+ionosphere,456,Gemini 2.5 Flash,GPT-OSS 120B,0.6215784428586644
+ionosphere,456,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+ionosphere,456,Gemini 2.5 Flash,Qwen3 32B,0.1894736842105263
+ionosphere,512,Gemini 2.5 Flash,Llama 3.3 70B,0.8195139071685531
+ionosphere,512,Gemini 2.5 Flash,Llama 4 Scout,-0.0419534578826614
+ionosphere,512,Gemini 2.5 Flash,GPT-OSS 120B,0.6698446327683616
+ionosphere,512,Gemini 2.5 Flash,GPT-OSS 20B,0.5725714285714286
+ionosphere,512,Gemini 2.5 Flash,Qwen3 32B,0.1269841269841269
+ionosphere,789,Gemini 2.5 Flash,Llama 3.3 70B,0.8195139071685531
+ionosphere,789,Gemini 2.5 Flash,Llama 4 Scout,-0.0419534578826614
+ionosphere,789,Gemini 2.5 Flash,GPT-OSS 120B,0.7030914355094798
+ionosphere,789,Gemini 2.5 Flash,GPT-OSS 20B,0.5725714285714286
+ionosphere,789,Gemini 2.5 Flash,Qwen3 32B,0.1269841269841269
+letter,42,Gemini 2.5 Flash,Llama 3.3 70B,0.5714285714285714
+letter,42,Gemini 2.5 Flash,Llama 4 Scout,0.5714285714285714
+letter,42,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+letter,42,Gemini 2.5 Flash,GPT-OSS 20B,0.5714285714285714
+letter,42,Gemini 2.5 Flash,Qwen3 32B,0.7898089171974523
+letter,123,Gemini 2.5 Flash,Llama 3.3 70B,0.5714285714285714
+letter,123,Gemini 2.5 Flash,Llama 4 Scout,0.7567567567567568
+letter,123,Gemini 2.5 Flash,GPT-OSS 120B,0.7898089171974523
+letter,123,Gemini 2.5 Flash,GPT-OSS 20B,0.5714285714285714
+letter,123,Gemini 2.5 Flash,Qwen3 32B,0.7898089171974523
+letter,456,Gemini 2.5 Flash,Llama 3.3 70B,0.5714285714285714
+letter,456,Gemini 2.5 Flash,Llama 4 Scout,0.5714285714285714
+letter,456,Gemini 2.5 Flash,GPT-OSS 120B,0.7058823529411765
+letter,456,Gemini 2.5 Flash,GPT-OSS 20B,0.5714285714285714
+letter,456,Gemini 2.5 Flash,Qwen3 32B,0.7898089171974523
+letter,512,Gemini 2.5 Flash,Llama 3.3 70B,0.5714285714285714
+letter,512,Gemini 2.5 Flash,Llama 4 Scout,0.6896551724137931
+letter,512,Gemini 2.5 Flash,GPT-OSS 120B,0.7898089171974523
+letter,512,Gemini 2.5 Flash,GPT-OSS 20B,0.5714285714285714
+letter,512,Gemini 2.5 Flash,Qwen3 32B,0.7898089171974523
+letter,789,Gemini 2.5 Flash,Llama 3.3 70B,0.6896551724137931
+letter,789,Gemini 2.5 Flash,Llama 4 Scout,0.5714285714285714
+letter,789,Gemini 2.5 Flash,GPT-OSS 120B,0.6896551724137931
+letter,789,Gemini 2.5 Flash,GPT-OSS 20B,0.5714285714285714
+letter,789,Gemini 2.5 Flash,Qwen3 32B,0.7898089171974523
+lymphography,42,Gemini 2.5 Flash,Llama 3.3 70B,0.431443951868271
+lymphography,42,Gemini 2.5 Flash,Llama 4 Scout,0.4954185432520577
+lymphography,42,Gemini 2.5 Flash,GPT-OSS 120B,0.3827624309392265
+lymphography,42,Gemini 2.5 Flash,GPT-OSS 20B,0.494606177035614
+lymphography,42,Gemini 2.5 Flash,Qwen3 32B,0.3182027296426928
+lymphography,123,Gemini 2.5 Flash,Llama 3.3 70B,0.5427088249174139
+lymphography,123,Gemini 2.5 Flash,Llama 4 Scout,0.070507842832738
+lymphography,123,Gemini 2.5 Flash,GPT-OSS 120B,0.5339226519337017
+lymphography,123,Gemini 2.5 Flash,GPT-OSS 20B,0.494606177035614
+lymphography,123,Gemini 2.5 Flash,Qwen3 32B,0.3585495467333541
+lymphography,456,Gemini 2.5 Flash,Llama 3.3 70B,0.3102000493949123
+lymphography,456,Gemini 2.5 Flash,Llama 4 Scout,0.2492682926829268
+lymphography,456,Gemini 2.5 Flash,GPT-OSS 120B,0.1588785046728972
+lymphography,456,Gemini 2.5 Flash,GPT-OSS 20B,0.7973453424982223
+lymphography,456,Gemini 2.5 Flash,Qwen3 32B,0.5811803744963261
+lymphography,512,Gemini 2.5 Flash,Llama 3.3 70B,0.5427088249174139
+lymphography,512,Gemini 2.5 Flash,Llama 4 Scout,0.070507842832738
+lymphography,512,Gemini 2.5 Flash,GPT-OSS 120B,0.3706486735163318
+lymphography,512,Gemini 2.5 Flash,GPT-OSS 20B,0.2581899775617053
+lymphography,512,Gemini 2.5 Flash,Qwen3 32B,0.1605301914580265
+lymphography,789,Gemini 2.5 Flash,Llama 3.3 70B,0.3102000493949123
+lymphography,789,Gemini 2.5 Flash,Llama 4 Scout,0.1898337749939773
+lymphography,789,Gemini 2.5 Flash,GPT-OSS 120B,0.8066922903007009
+lymphography,789,Gemini 2.5 Flash,GPT-OSS 20B,0.8066922903007009
+lymphography,789,Gemini 2.5 Flash,Qwen3 32B,0.3215933932475103
+magic_gamma,42,Gemini 2.5 Flash,Llama 3.3 70B,0.5725915875169606
+magic_gamma,42,Gemini 2.5 Flash,Llama 4 Scout,0.5725915875169606
+magic_gamma,42,Gemini 2.5 Flash,GPT-OSS 120B,0.7232472324723247
+magic_gamma,42,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+magic_gamma,42,Gemini 2.5 Flash,Qwen3 32B,0.3283582089552239
+magic_gamma,123,Gemini 2.5 Flash,Llama 3.3 70B,0.5725915875169606
+magic_gamma,123,Gemini 2.5 Flash,Llama 4 Scout,0.5725915875169606
+magic_gamma,123,Gemini 2.5 Flash,GPT-OSS 120B,0.2857142857142857
+magic_gamma,123,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+magic_gamma,123,Gemini 2.5 Flash,Qwen3 32B,0.4504748982360922
+magic_gamma,456,Gemini 2.5 Flash,Llama 3.3 70B,1.0
+magic_gamma,456,Gemini 2.5 Flash,Llama 4 Scout,1.0
+magic_gamma,456,Gemini 2.5 Flash,GPT-OSS 120B,0.6376811594202898
+magic_gamma,456,Gemini 2.5 Flash,GPT-OSS 20B,0.6959459459459459
+magic_gamma,456,Gemini 2.5 Flash,Qwen3 32B,0.6959459459459459
+magic_gamma,512,Gemini 2.5 Flash,Llama 3.3 70B,0.5725915875169606
+magic_gamma,512,Gemini 2.5 Flash,Llama 4 Scout,0.5725915875169606
+magic_gamma,512,Gemini 2.5 Flash,GPT-OSS 120B,0.6298472385428907
+magic_gamma,512,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+magic_gamma,512,Gemini 2.5 Flash,Qwen3 32B,0.5725915875169606
+magic_gamma,789,Gemini 2.5 Flash,Llama 3.3 70B,0.4504748982360922
+magic_gamma,789,Gemini 2.5 Flash,Llama 4 Scout,0.5725915875169606
+magic_gamma,789,Gemini 2.5 Flash,GPT-OSS 120B,0.2857142857142857
+magic_gamma,789,Gemini 2.5 Flash,GPT-OSS 20B,0.7619047619047619
+magic_gamma,789,Gemini 2.5 Flash,Qwen3 32B,0.4504748982360922
+mammography,42,Gemini 2.5 Flash,Llama 3.3 70B,0.2424242424242424
+mammography,42,Gemini 2.5 Flash,Llama 4 Scout,0.2424242424242424
+mammography,42,Gemini 2.5 Flash,GPT-OSS 120B,0.3243243243243243
+mammography,42,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+mammography,42,Gemini 2.5 Flash,Qwen3 32B,0.2424242424242424
+mammography,123,Gemini 2.5 Flash,Llama 3.3 70B,0.2424242424242424
+mammography,123,Gemini 2.5 Flash,Llama 4 Scout,1.0
+mammography,123,Gemini 2.5 Flash,GPT-OSS 120B,0.2424242424242424
+mammography,123,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+mammography,123,Gemini 2.5 Flash,Qwen3 32B,0.2424242424242424
+mammography,456,Gemini 2.5 Flash,Llama 3.3 70B,0.2424242424242424
+mammography,456,Gemini 2.5 Flash,Llama 4 Scout,1.0
+mammography,456,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+mammography,456,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+mammography,456,Gemini 2.5 Flash,Qwen3 32B,0.2424242424242424
+mammography,512,Gemini 2.5 Flash,Llama 3.3 70B,0.2424242424242424
+mammography,512,Gemini 2.5 Flash,Llama 4 Scout,0.2424242424242424
+mammography,512,Gemini 2.5 Flash,GPT-OSS 120B,0.3243243243243243
+mammography,512,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+mammography,512,Gemini 2.5 Flash,Qwen3 32B,-0.1111111111111111
+mammography,789,Gemini 2.5 Flash,Llama 3.3 70B,0.2424242424242424
+mammography,789,Gemini 2.5 Flash,Llama 4 Scout,0.2424242424242424
+mammography,789,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+mammography,789,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+mammography,789,Gemini 2.5 Flash,Qwen3 32B,0.2424242424242424
+page_blocks,42,Gemini 2.5 Flash,Llama 3.3 70B,0.1697416974169741
+page_blocks,42,Gemini 2.5 Flash,Llama 4 Scout,0.2804428044280442
+page_blocks,42,Gemini 2.5 Flash,GPT-OSS 120B,0.5673076923076923
+page_blocks,42,Gemini 2.5 Flash,GPT-OSS 20B,0.5673076923076923
+page_blocks,42,Gemini 2.5 Flash,Qwen3 32B,0.2062415196743555
+page_blocks,123,Gemini 2.5 Flash,Llama 3.3 70B,0.1697416974169741
+page_blocks,123,Gemini 2.5 Flash,Llama 4 Scout,0.7232472324723247
+page_blocks,123,Gemini 2.5 Flash,GPT-OSS 120B,0.5673076923076923
+page_blocks,123,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+page_blocks,123,Gemini 2.5 Flash,Qwen3 32B,1.0
+page_blocks,456,Gemini 2.5 Flash,Llama 3.3 70B,0.7232472324723247
+page_blocks,456,Gemini 2.5 Flash,Llama 4 Scout,0.7232472324723247
+page_blocks,456,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+page_blocks,456,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+page_blocks,456,Gemini 2.5 Flash,Qwen3 32B,0.5673076923076923
+page_blocks,512,Gemini 2.5 Flash,Llama 3.3 70B,0.1697416974169741
+page_blocks,512,Gemini 2.5 Flash,Llama 4 Scout,0.2804428044280442
+page_blocks,512,Gemini 2.5 Flash,GPT-OSS 120B,0.7232472324723247
+page_blocks,512,Gemini 2.5 Flash,GPT-OSS 20B,0.7232472324723247
+page_blocks,512,Gemini 2.5 Flash,Qwen3 32B,0.5673076923076923
+page_blocks,789,Gemini 2.5 Flash,Llama 3.3 70B,0.7232472324723247
+page_blocks,789,Gemini 2.5 Flash,Llama 4 Scout,0.7232472324723247
+page_blocks,789,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+page_blocks,789,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+page_blocks,789,Gemini 2.5 Flash,Qwen3 32B,1.0
+pima_diabetes,42,Gemini 2.5 Flash,Llama 3.3 70B,0.5555555555555556
+pima_diabetes,42,Gemini 2.5 Flash,Llama 4 Scout,0.1818181818181818
+pima_diabetes,42,Gemini 2.5 Flash,GPT-OSS 120B,0.6190476190476191
+pima_diabetes,42,Gemini 2.5 Flash,GPT-OSS 20B,0.5555555555555556
+pima_diabetes,42,Gemini 2.5 Flash,Qwen3 32B,0.4444444444444444
+pima_diabetes,123,Gemini 2.5 Flash,Llama 3.3 70B,0.5555555555555556
+pima_diabetes,123,Gemini 2.5 Flash,Llama 4 Scout,1.0
+pima_diabetes,123,Gemini 2.5 Flash,GPT-OSS 120B,0.238095238095238
+pima_diabetes,123,Gemini 2.5 Flash,GPT-OSS 20B,0.5555555555555556
+pima_diabetes,123,Gemini 2.5 Flash,Qwen3 32B,0.6190476190476191
+pima_diabetes,456,Gemini 2.5 Flash,Llama 3.3 70B,0.5555555555555556
+pima_diabetes,456,Gemini 2.5 Flash,Llama 4 Scout,0.238095238095238
+pima_diabetes,456,Gemini 2.5 Flash,GPT-OSS 120B,0.238095238095238
+pima_diabetes,456,Gemini 2.5 Flash,GPT-OSS 20B,0.5555555555555556
+pima_diabetes,456,Gemini 2.5 Flash,Qwen3 32B,1.0
+pima_diabetes,512,Gemini 2.5 Flash,Llama 3.3 70B,0.5555555555555556
+pima_diabetes,512,Gemini 2.5 Flash,Llama 4 Scout,0.6190476190476191
+pima_diabetes,512,Gemini 2.5 Flash,GPT-OSS 120B,0.1818181818181818
+pima_diabetes,512,Gemini 2.5 Flash,GPT-OSS 20B,0.5555555555555556
+pima_diabetes,512,Gemini 2.5 Flash,Qwen3 32B,0.4444444444444444
+pima_diabetes,789,Gemini 2.5 Flash,Llama 3.3 70B,0.5555555555555556
+pima_diabetes,789,Gemini 2.5 Flash,Llama 4 Scout,0.0476190476190476
+pima_diabetes,789,Gemini 2.5 Flash,GPT-OSS 120B,0.6190476190476191
+pima_diabetes,789,Gemini 2.5 Flash,GPT-OSS 20B,0.5555555555555556
+pima_diabetes,789,Gemini 2.5 Flash,Qwen3 32B,0.4444444444444444
+shuttle,42,Gemini 2.5 Flash,GPT-OSS 120B,0.2105263157894736
+shuttle,42,Gemini 2.5 Flash,GPT-OSS 20B,0.2105263157894736
+shuttle,42,Gemini 2.5 Flash,Qwen3 32B,0.3478260869565217
+shuttle,123,Gemini 2.5 Flash,Llama 4 Scout,0.1176470588235294
+shuttle,123,Gemini 2.5 Flash,GPT-OSS 120B,0.6493506493506493
+shuttle,123,Gemini 2.5 Flash,GPT-OSS 20B,0.4
+shuttle,123,Gemini 2.5 Flash,Qwen3 32B,1.0
+shuttle,456,Gemini 2.5 Flash,GPT-OSS 120B,0.4
+shuttle,456,Gemini 2.5 Flash,GPT-OSS 20B,0.3076923076923077
+shuttle,456,Gemini 2.5 Flash,Qwen3 32B,0.4
+shuttle,512,Gemini 2.5 Flash,Llama 4 Scout,0.1176470588235294
+shuttle,512,Gemini 2.5 Flash,GPT-OSS 120B,0.4
+shuttle,512,Gemini 2.5 Flash,GPT-OSS 20B,0.4
+shuttle,512,Gemini 2.5 Flash,Qwen3 32B,0.4
+shuttle,789,Gemini 2.5 Flash,GPT-OSS 120B,-0.1688311688311688
+shuttle,789,Gemini 2.5 Flash,GPT-OSS 20B,0.2105263157894736
+shuttle,789,Gemini 2.5 Flash,Qwen3 32B,0.6842105263157895
+spambase,42,Gemini 2.5 Flash,Llama 3.3 70B,0.2636089346644761
+spambase,42,Gemini 2.5 Flash,Llama 4 Scout,0.2636089346644761
+spambase,42,Gemini 2.5 Flash,GPT-OSS 120B,0.6996218218033747
+spambase,42,Gemini 2.5 Flash,GPT-OSS 20B,0.1681867931411893
+spambase,42,Gemini 2.5 Flash,Qwen3 32B,0.2636089346644761
+spambase,123,Gemini 2.5 Flash,Llama 3.3 70B,0.2636089346644761
+spambase,123,Gemini 2.5 Flash,Llama 4 Scout,0.2636089346644761
+spambase,123,Gemini 2.5 Flash,GPT-OSS 120B,0.3554647905908319
+spambase,123,Gemini 2.5 Flash,GPT-OSS 20B,0.2636089346644761
+spambase,123,Gemini 2.5 Flash,Qwen3 32B,0.4677814806502564
+spambase,456,Gemini 2.5 Flash,Llama 3.3 70B,0.2636089346644761
+spambase,456,Gemini 2.5 Flash,Llama 4 Scout,0.2636089346644761
+spambase,456,Gemini 2.5 Flash,GPT-OSS 120B,0.2103286577097566
+spambase,456,Gemini 2.5 Flash,GPT-OSS 20B,0.1681867931411893
+spambase,456,Gemini 2.5 Flash,Qwen3 32B,0.2636089346644761
+spambase,512,Gemini 2.5 Flash,Llama 3.3 70B,0.2438938798427849
+spambase,512,Gemini 2.5 Flash,Llama 4 Scout,0.2438938798427849
+spambase,512,Gemini 2.5 Flash,GPT-OSS 120B,0.5028066699686313
+spambase,512,Gemini 2.5 Flash,GPT-OSS 20B,0.1742943369430143
+spambase,512,Gemini 2.5 Flash,Qwen3 32B,0.2438938798427849
+spambase,789,Gemini 2.5 Flash,Llama 3.3 70B,0.2636089346644761
+spambase,789,Gemini 2.5 Flash,Llama 4 Scout,0.4102626748860679
+spambase,789,Gemini 2.5 Flash,GPT-OSS 120B,0.4833694902577362
+spambase,789,Gemini 2.5 Flash,GPT-OSS 20B,0.2636089346644761
+spambase,789,Gemini 2.5 Flash,Qwen3 32B,0.3115962918569543
+vertebral,42,Gemini 2.5 Flash,Llama 4 Scout,1.0
+vertebral,42,Gemini 2.5 Flash,GPT-OSS 120B,0.3243243243243243
+vertebral,42,Gemini 2.5 Flash,GPT-OSS 20B,0.3243243243243243
+vertebral,42,Gemini 2.5 Flash,Qwen3 32B,0.3243243243243243
+vertebral,123,Gemini 2.5 Flash,Llama 4 Scout,1.0
+vertebral,123,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+vertebral,123,Gemini 2.5 Flash,GPT-OSS 20B,-0.1111111111111111
+vertebral,123,Gemini 2.5 Flash,Qwen3 32B,1.0
+vertebral,456,Gemini 2.5 Flash,Llama 4 Scout,0.3243243243243243
+vertebral,456,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+vertebral,456,Gemini 2.5 Flash,GPT-OSS 20B,0.4444444444444444
+vertebral,456,Gemini 2.5 Flash,Qwen3 32B,0.3243243243243243
+vertebral,512,Gemini 2.5 Flash,Llama 4 Scout,0.3243243243243243
+vertebral,512,Gemini 2.5 Flash,GPT-OSS 120B,0.3243243243243243
+vertebral,512,Gemini 2.5 Flash,GPT-OSS 20B,0.3243243243243243
+vertebral,512,Gemini 2.5 Flash,Qwen3 32B,0.3243243243243243
+vertebral,789,Gemini 2.5 Flash,Llama 4 Scout,1.0
+vertebral,789,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+vertebral,789,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+vertebral,789,Gemini 2.5 Flash,Qwen3 32B,1.0
+wilt,42,Gemini 2.5 Flash,Llama 3.3 70B,1.0
+wilt,42,Gemini 2.5 Flash,Llama 4 Scout,1.0
+wilt,42,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+wilt,42,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+wilt,42,Gemini 2.5 Flash,Qwen3 32B,1.0
+wilt,123,Gemini 2.5 Flash,Llama 3.3 70B,1.0
+wilt,123,Gemini 2.5 Flash,Llama 4 Scout,1.0
+wilt,123,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+wilt,123,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+wilt,123,Gemini 2.5 Flash,Qwen3 32B,1.0
+wilt,456,Gemini 2.5 Flash,Llama 3.3 70B,1.0
+wilt,456,Gemini 2.5 Flash,Llama 4 Scout,1.0
+wilt,456,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+wilt,456,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+wilt,456,Gemini 2.5 Flash,Qwen3 32B,1.0
+wilt,512,Gemini 2.5 Flash,Llama 3.3 70B,1.0
+wilt,512,Gemini 2.5 Flash,Llama 4 Scout,1.0
+wilt,512,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+wilt,512,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+wilt,512,Gemini 2.5 Flash,Qwen3 32B,1.0
+wilt,789,Gemini 2.5 Flash,Llama 3.3 70B,1.0
+wilt,789,Gemini 2.5 Flash,Llama 4 Scout,1.0
+wilt,789,Gemini 2.5 Flash,GPT-OSS 120B,1.0
+wilt,789,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+wilt,789,Gemini 2.5 Flash,Qwen3 32B,1.0
+wine,42,Gemini 2.5 Flash,Llama 3.3 70B,0.8235294117647058
+wine,42,Gemini 2.5 Flash,Llama 4 Scout,0.5544554455445545
+wine,42,Gemini 2.5 Flash,GPT-OSS 120B,0.3617021276595745
+wine,42,Gemini 2.5 Flash,GPT-OSS 20B,0.5531914893617021
+wine,42,Gemini 2.5 Flash,Qwen3 32B,0.5161290322580645
+wine,123,Gemini 2.5 Flash,Llama 3.3 70B,0.5531914893617021
+wine,123,Gemini 2.5 Flash,Llama 4 Scout,0.5544554455445545
+wine,123,Gemini 2.5 Flash,GPT-OSS 120B,0.5894736842105263
+wine,123,Gemini 2.5 Flash,GPT-OSS 20B,0.5161290322580645
+wine,123,Gemini 2.5 Flash,Qwen3 32B,0.8235294117647058
+wine,456,Gemini 2.5 Flash,Llama 3.3 70B,0.4236453201970443
+wine,456,Gemini 2.5 Flash,Llama 4 Scout,0.5088161209068011
+wine,456,Gemini 2.5 Flash,GPT-OSS 120B,0.5773399014778325
+wine,456,Gemini 2.5 Flash,GPT-OSS 20B,0.5773399014778325
+wine,456,Gemini 2.5 Flash,Qwen3 32B,0.7643504531722054
+wine,512,Gemini 2.5 Flash,Llama 3.3 70B,0.4236453201970443
+wine,512,Gemini 2.5 Flash,Llama 4 Scout,0.5088161209068011
+wine,512,Gemini 2.5 Flash,GPT-OSS 120B,0.5773399014778325
+wine,512,Gemini 2.5 Flash,GPT-OSS 20B,0.7055016181229773
+wine,512,Gemini 2.5 Flash,Qwen3 32B,0.7643504531722054
+wine,789,Gemini 2.5 Flash,Llama 3.3 70B,0.5531914893617021
+wine,789,Gemini 2.5 Flash,Llama 4 Scout,0.5544554455445545
+wine,789,Gemini 2.5 Flash,GPT-OSS 120B,0.3617021276595745
+wine,789,Gemini 2.5 Flash,GPT-OSS 20B,0.5531914893617021
+wine,789,Gemini 2.5 Flash,Qwen3 32B,0.3368421052631579
+yeast,42,Gemini 2.5 Flash,Llama 3.3 70B,0.0
+yeast,42,Gemini 2.5 Flash,Llama 4 Scout,0.1384615384615384
+yeast,42,Gemini 2.5 Flash,GPT-OSS 120B,0.5555555555555556
+yeast,42,Gemini 2.5 Flash,GPT-OSS 20B,0.5555555555555556
+yeast,42,Gemini 2.5 Flash,Qwen3 32B,0.1720430107526881
+yeast,123,Gemini 2.5 Flash,Llama 3.3 70B,0.0
+yeast,123,Gemini 2.5 Flash,Llama 4 Scout,-0.0606060606060606
+yeast,123,Gemini 2.5 Flash,GPT-OSS 120B,0.0
+yeast,123,Gemini 2.5 Flash,GPT-OSS 20B,-0.037037037037037
+yeast,123,Gemini 2.5 Flash,Qwen3 32B,-0.037037037037037
+yeast,456,Gemini 2.5 Flash,Llama 3.3 70B,0.5050505050505051
+yeast,456,Gemini 2.5 Flash,Llama 4 Scout,-0.0606060606060606
+yeast,456,Gemini 2.5 Flash,GPT-OSS 120B,0.5050505050505051
+yeast,456,Gemini 2.5 Flash,GPT-OSS 20B,-0.037037037037037
+yeast,456,Gemini 2.5 Flash,Qwen3 32B,-0.037037037037037
+yeast,512,Gemini 2.5 Flash,Llama 3.3 70B,1.0
+yeast,512,Gemini 2.5 Flash,Llama 4 Scout,-0.0606060606060606
+yeast,512,Gemini 2.5 Flash,GPT-OSS 120B,-0.1290322580645161
+yeast,512,Gemini 2.5 Flash,GPT-OSS 20B,-0.1290322580645161
+yeast,512,Gemini 2.5 Flash,Qwen3 32B,0.1720430107526881
+yeast,789,Gemini 2.5 Flash,Llama 3.3 70B,1.0
+yeast,789,Gemini 2.5 Flash,Llama 4 Scout,0.1384615384615384
+yeast,789,Gemini 2.5 Flash,GPT-OSS 120B,-0.1052631578947368
+yeast,789,Gemini 2.5 Flash,GPT-OSS 20B,1.0
+yeast,789,Gemini 2.5 Flash,Qwen3 32B,-0.1290322580645161
+backdoor,42,Gemini 2.5 Flash,Llama 3.3 70B,0.5270723526593196
+backdoor,42,Gemini 2.5 Flash,Llama 4 Scout,0.8619241643106602
+backdoor,42,Gemini 2.5 Flash,GPT-OSS 120B,0.324297182077561
+backdoor,42,Gemini 2.5 Flash,GPT-OSS 20B,0.299652163454691
+backdoor,42,Gemini 2.5 Flash,Qwen3 32B,0.3744862755282895
+backdoor,123,Gemini 2.5 Flash,Llama 3.3 70B,0.5270723526593196
+backdoor,123,Gemini 2.5 Flash,Llama 4 Scout,0.8619241643106602
+backdoor,123,Gemini 2.5 Flash,GPT-OSS 120B,0.2935835961720814
+backdoor,123,Gemini 2.5 Flash,GPT-OSS 20B,0.5209816799170411
+backdoor,123,Gemini 2.5 Flash,Qwen3 32B,0.4387009985685459
+backdoor,456,Gemini 2.5 Flash,Llama 3.3 70B,0.3724798139443471
+backdoor,456,Gemini 2.5 Flash,Llama 4 Scout,0.442661015802881
+backdoor,456,Gemini 2.5 Flash,GPT-OSS 120B,0.4702007263309029
+backdoor,456,Gemini 2.5 Flash,GPT-OSS 20B,0.385554640630514
+backdoor,456,Gemini 2.5 Flash,Qwen3 32B,0.6237694172885625
+backdoor,512,Gemini 2.5 Flash,Llama 3.3 70B,0.5270723526593196
+backdoor,512,Gemini 2.5 Flash,Llama 4 Scout,0.8706624605678234
+backdoor,512,Gemini 2.5 Flash,GPT-OSS 120B,0.2325348189415041
+backdoor,512,Gemini 2.5 Flash,GPT-OSS 20B,0.299652163454691
+backdoor,512,Gemini 2.5 Flash,Qwen3 32B,0.4411368673999958
+backdoor,789,Gemini 2.5 Flash,Llama 3.3 70B,0.5270723526593196
+backdoor,789,Gemini 2.5 Flash,Llama 4 Scout,0.8619241643106602
+backdoor,789,Gemini 2.5 Flash,GPT-OSS 120B,0.4269229755377478
+backdoor,789,Gemini 2.5 Flash,GPT-OSS 20B,0.299652163454691
+backdoor,789,Gemini 2.5 Flash,Qwen3 32B,0.4387009985685459
+donors,42,Gemini 2.5 Flash,Llama 3.3 70B,0.4318181818181818
+donors,42,Gemini 2.5 Flash,Llama 4 Scout,0.2372881355932203
+donors,42,Gemini 2.5 Flash,GPT-OSS 120B,0.2372881355932203
+donors,42,Gemini 2.5 Flash,GPT-OSS 20B,0.1101694915254237
+donors,42,Gemini 2.5 Flash,Qwen3 32B,0.2372881355932203
+donors,123,Gemini 2.5 Flash,Llama 3.3 70B,0.4318181818181818
+donors,123,Gemini 2.5 Flash,Llama 4 Scout,0.2372881355932203
+donors,123,Gemini 2.5 Flash,GPT-OSS 120B,0.1101694915254237
+donors,123,Gemini 2.5 Flash,GPT-OSS 20B,0.1101694915254237
+donors,123,Gemini 2.5 Flash,Qwen3 32B,0.6186440677966102
+donors,456,Gemini 2.5 Flash,Llama 3.3 70B,0.3525179856115107
+donors,456,Gemini 2.5 Flash,Llama 4 Scout,0.2372881355932203
+donors,456,Gemini 2.5 Flash,GPT-OSS 120B,0.2372881355932203
+donors,456,Gemini 2.5 Flash,GPT-OSS 20B,0.1101694915254237
+donors,456,Gemini 2.5 Flash,Qwen3 32B,0.2372881355932203
+donors,512,Gemini 2.5 Flash,Llama 3.3 70B,0.4318181818181818
+donors,512,Gemini 2.5 Flash,Llama 4 Scout,0.2372881355932203
+donors,512,Gemini 2.5 Flash,GPT-OSS 120B,0.1101694915254237
+donors,512,Gemini 2.5 Flash,GPT-OSS 20B,0.1101694915254237
+donors,512,Gemini 2.5 Flash,Qwen3 32B,0.3644067796610169
+donors,789,Gemini 2.5 Flash,Llama 3.3 70B,0.4318181818181818
+donors,789,Gemini 2.5 Flash,Llama 4 Scout,0.2372881355932203
+donors,789,Gemini 2.5 Flash,GPT-OSS 120B,0.2372881355932203
+donors,789,Gemini 2.5 Flash,GPT-OSS 20B,0.1101694915254237
+donors,789,Gemini 2.5 Flash,Qwen3 32B,0.1101694915254237

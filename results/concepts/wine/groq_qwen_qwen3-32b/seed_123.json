@@ -1,0 +1,42 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Chemical_Composition",
+      "features": [
+        "Alcohol",
+        "Malicacid",
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium",
+        "Proline"
+      ],
+      "description": "Basic chemical properties including alcohol content, acids, minerals, and amino acids."
+    },
+    {
+      "name": "Phenolic_Compounds",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Phenolic substances contributing to wine's color, taste, and antioxidant properties."
+    },
+    {
+      "name": "Color_Properties",
+      "features": [
+        "Color_intensity",
+        "Hue",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Measurements of wine color characteristics and absorbance ratios."
+    }
+  ],
+  "reasoning": "Grouped by chemical roles: 1) Core chemical composition (alcohol, acids, minerals, amino acids), 2) Phenolic compounds affecting taste/color, 3) Color metrics. Proline was attached to chemical composition as the nearest coherent group.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:29:16.567425+00:00",
+  "success": true,
+  "error": null
+}

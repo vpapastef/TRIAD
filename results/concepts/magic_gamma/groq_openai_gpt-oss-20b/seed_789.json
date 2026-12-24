@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Shape_Metrics",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize",
+        "fDist"
+      ],
+      "description": "Measurements describing the overall shape of the gamma event."
+    },
+    {
+      "name": "Concentration_Metrics",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Two concentration-related features capturing intensity levels."
+    },
+    {
+      "name": "Moment_Metrics",
+      "features": [
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Third-moment features along longitudinal and transverse axes."
+    },
+    {
+      "name": "Asymmetry_Alpha",
+      "features": [
+        "fAsym",
+        "fAlpha"
+      ],
+      "description": "Asymmetry measure and alpha parameter describing event skewness."
+    }
+  ],
+  "reasoning": "Grouped the ten features into four coherent concepts, each with at least two features, based on their physical meaning: shape, concentration, moments, and asymmetry/alpha.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T08:10:13.342960+00:00",
+  "success": true,
+  "error": null
+}

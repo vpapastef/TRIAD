@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Shape_Measures",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize",
+        "fAsym"
+      ],
+      "description": "Geometric dimensions and asymmetry of the shower image."
+    },
+    {
+      "name": "Concentration_Metrics",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Measures of light concentration within the image."
+    },
+    {
+      "name": "Higher_Order_Moments",
+      "features": [
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Third-order moments describing longitudinal and transverse spread."
+    },
+    {
+      "name": "Orientation_and_Distance",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Orientation angle and distance from camera center."
+    }
+  ],
+  "reasoning": "Features were grouped by physical meaning: shape geometry, concentration, higher\u2011order moments, and orientation/distance, yielding four coherent concepts each with at least two features.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:04:53.677316+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,62 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "description": "Basic patient demographic information."
+    },
+    {
+      "name": "Medication_Treatment",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Current thyroid-related medications and treatments."
+    },
+    {
+      "name": "Clinical_History",
+      "features": [
+        "sick",
+        "pregnant",
+        "thyroid_surgery",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Patient's medical history and conditions relevant to thyroid health."
+    },
+    {
+      "name": "Diagnostic_Queries",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Physician's queries regarding hypothyroid or hyperthyroid status."
+    },
+    {
+      "name": "Hormone_Panel",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Laboratory measurements of thyroid hormone levels."
+    }
+  ],
+  "reasoning": "Features were grouped by their semantic role: demographics, medication/treatment, clinical history, diagnostic queries, and hormone panel. This yields five coherent concepts, each with at least two features, covering all 21 variables.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T19:53:08.982731+00:00",
+  "success": true,
+  "error": null
+}

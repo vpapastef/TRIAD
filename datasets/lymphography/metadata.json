@@ -1,0 +1,29 @@
+{
+  "source": "UCI/ODDS",
+  "description": "Lymphography - rare classes as anomalies",
+  "n_samples": 148,
+  "n_features": 19,
+  "n_anomalies": 6,
+  "anomaly_ratio": 0.04054054054054054,
+  "feature_names": [
+    "lymphatics",
+    "block of affere",
+    "bl. of lymph. c",
+    "bl. of lymph. s",
+    "by pass",
+    "extravasates",
+    "regeneration of",
+    "early uptake in",
+    "lym.nodes dimin",
+    "lym.nodes enlar",
+    "changes in lym",
+    "defect in node",
+    "changes in node",
+    "changes in node.1",
+    "changes in stru",
+    "special forms",
+    "dislocation of",
+    "exclusion of no",
+    "no. of nodes in"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Patient_Demographics",
+      "features": [
+        "age",
+        "n_pregnancies"
+      ],
+      "description": "Basic demographic and reproductive background of the patient."
+    },
+    {
+      "name": "Metabolic_Profile",
+      "features": [
+        "glucose",
+        "insulin",
+        "bmi",
+        "skin_thickness"
+      ],
+      "description": "Measures related to glucose metabolism and body composition."
+    },
+    {
+      "name": "Cardiovascular_and_Risk",
+      "features": [
+        "blood_pressure",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Blood pressure and genetic risk factor for diabetes."
+    }
+  ],
+  "reasoning": "The eight features naturally split into three groups: demographics (age and number of pregnancies), metabolic profile (glucose, insulin, BMI, skin thickness), and cardiovascular/risk (blood pressure and diabetes pedigree function). Each group contains at least two related features and together they cover all variables.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:06:46.846693+00:00",
+  "success": true,
+  "error": null
+}

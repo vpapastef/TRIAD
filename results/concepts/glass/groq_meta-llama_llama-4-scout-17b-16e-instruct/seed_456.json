@@ -1,0 +1,32 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Refractive Index and Major Components",
+      "features": [
+        "RI",
+        "Na",
+        "Mg",
+        "Al",
+        "Si",
+        "Ca"
+      ],
+      "description": "Refractive Index and major chemical components."
+    },
+    {
+      "name": "Minor Components",
+      "features": [
+        "K",
+        "Ba",
+        "Fe"
+      ],
+      "description": "Minor chemical components."
+    }
+  ],
+  "reasoning": "The features can be grouped into major and minor chemical components based on their likely presence in glass. RI is closely related to the major components.",
+  "seed": 456,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:00:58.688829+00:00",
+  "success": true,
+  "error": null
+}

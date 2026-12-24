@@ -1,0 +1,46 @@
+{
+  "dataset": "donors",
+  "concepts": [
+    {
+      "name": "Teacher_Referred_Donations",
+      "features": [
+        "at_least_1_teacher_referred_donor",
+        "teacher_referred_count"
+      ],
+      "description": "Metrics related to donations referred by teachers."
+    },
+    {
+      "name": "Non_Teacher_Referred_Donations",
+      "features": [
+        "one_non_teacher_referred_donor_giving_100_plus",
+        "three_or_more_non_teacher_referred_donors",
+        "non_teacher_referred_count"
+      ],
+      "description": "Metrics related to donations not referred by teachers."
+    },
+    {
+      "name": "Donation_Quality",
+      "features": [
+        "at_least_1_green_donation",
+        "donation_from_thoughtful_donor",
+        "great_messages_proportion"
+      ],
+      "description": "Indicators of high-quality or thoughtful donations."
+    },
+    {
+      "name": "Campaign_Health",
+      "features": [
+        "fully_funded",
+        "great_chat"
+      ],
+      "description": "Overall health and engagement metrics for the campaign."
+    }
+  ],
+  "reasoning": "The features grouped into four concepts based on their semantic meaning. Teacher and non-teacher referred donations are distinct, as are donation quality and campaign health indicators.",
+  "seed": 456,
+  "model": "openrouter:meta-llama/llama-4-scout",
+  "generated_at": "2026-08-31T17:31:28.064841+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

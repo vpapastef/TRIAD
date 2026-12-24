@@ -1,0 +1,53 @@
+{
+  "dataset": "fault",
+  "seed": 512,
+  "concepts": [
+    {
+      "name": "Fault_Geometry_and_Spatial_Distribution",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum",
+        "Pixels_Areas",
+        "X_Perimeter",
+        "Y_Perimeter",
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "LogOfAreas",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "Orientation_Index",
+        "SigmoidOfAreas"
+      ],
+      "description": "This concept groups features that describe the physical dimensions, shape, orientation, and location of the fault on the steel plate. It includes bounding box coordinates, area, perimeter, various shape indices, edge characteristics, and positional information. Anomalies in this concept would indicate unusual fault morphology or placement."
+    },
+    {
+      "name": "Fault_Luminosity_Characteristics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "This concept encompasses features related to the light intensity or brightness properties within the fault region. These characteristics can be indicative of the fault's material composition or visual appearance. Anomalies here would suggest unusual visual properties of the fault."
+    },
+    {
+      "name": "Steel_Plate_and_Process_Context",
+      "features": [
+        "Length_of_Conveyer",
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "This concept includes features that provide contextual information about the steel plate itself and the manufacturing process. It covers material properties like steel type and thickness, as well as process parameters such as conveyer length. Anomalies in this group might point to issues with the raw material or the production line settings that could contribute to fault formation."
+    }
+  ],
+  "reasoning": "The features were grouped into three distinct semantic concepts based on their domain meaning in the context of steel plate fault detection. The 'Fault_Geometry_and_Spatial_Distribution' concept captures all aspects related to the physical shape, size, and location of the fault. The 'Fault_Luminosity_Characteristics' concept groups all features describing the light intensity properties of the fault. Finally, the 'Steel_Plate_and_Process_Context' concept includes features related to the material properties of the steel plate and the manufacturing environment. This grouping ensures that each concept is coherent, has at least two features, and every feature is assigned, allowing for a clear interpretation of anomalies in terms of specific aspects of the steel plate or fault.",
+  "generated_at": "2026-02-07T19:58:57.311238+00:00"
+}

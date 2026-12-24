@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Reproductive_and_Family_History",
+      "features": [
+        "n_pregnancies",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Number of pregnancies and diabetes pedigree function indicating reproductive history and genetic predisposition."
+    },
+    {
+      "name": "Metabolic_Measurements",
+      "features": [
+        "glucose",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Glucose, insulin, and BMI reflecting metabolic health."
+    },
+    {
+      "name": "Vital_Sign_and_Demographic",
+      "features": [
+        "blood_pressure",
+        "skin_thickness",
+        "age"
+      ],
+      "description": "Blood pressure, skin thickness, and age representing vital signs and demographic context."
+    }
+  ],
+  "reasoning": "The eight features are grouped into three coherent concepts: reproductive/family history, metabolic measurements, and vital sign/demographic data, each containing at least two features and covering distinct physical or domain meanings.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:39:26.728619+00:00",
+  "success": true,
+  "error": null
+}

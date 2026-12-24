@@ -1,0 +1,28 @@
+{
+  "dataset": "wilt",
+  "concepts": [
+    {
+      "name": "Texture_Metrics",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Texture metrics derived from gray-level co-occurrence matrix and its standard deviation."
+    },
+    {
+      "name": "Spectral_Mean_Values",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Mean reflectance values across green, red, and near-infrared spectral bands."
+    }
+  ],
+  "reasoning": "Grouped features by domain meaning: texture-related metrics together and spectral mean values together, each concept contains at least two features.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T13:38:09.681490+00:00",
+  "success": true,
+  "error": null
+}

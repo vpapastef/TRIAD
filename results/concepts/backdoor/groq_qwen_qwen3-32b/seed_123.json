@@ -1,0 +1,96 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Metadata",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "is_sm_ips_ports"
+      ],
+      "description": "Basic connection metadata including duration, protocol, service type, state, and IP/port consistency."
+    },
+    {
+      "name": "Traffic_Volume",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes"
+      ],
+      "description": "Sender and receiver packet and byte counts measuring total traffic volume."
+    },
+    {
+      "name": "Traffic_Behavior",
+      "features": [
+        "rate",
+        "sttl",
+        "dttl",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt"
+      ],
+      "description": "Traffic behavior metrics including rate, TTL, bandwidth load, packet loss, and inter-arrival times."
+    },
+    {
+      "name": "TCP_Connection_Characteristics",
+      "features": [
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "TCP-specific connection characteristics like jitter, window sizes, burst counts, RTT, and handshake timing."
+    },
+    {
+      "name": "HTTP_Transaction_Details",
+      "features": [
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "HTTP transaction depth and response body length metrics."
+    },
+    {
+      "name": "Connection_Counts_and_Timings",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst"
+      ],
+      "description": "Counts and timings of connection states, services, and port transitions over time."
+    },
+    {
+      "name": "Application_Specific_Activities",
+      "features": [
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd"
+      ],
+      "description": "Application-layer activities including FTP login status, command counts, and HTTP method flows."
+    }
+  ],
+  "reasoning": "Features were grouped by their semantic roles in network connections: metadata (duration, protocol), traffic volume (packet/byte counts), behavior (rate, loss), TCP characteristics (jitter, RTT), HTTP specifics (transaction depth), connection counts/timings (ct_*), and application-layer activities (FTP/HTTP). Singletons like 'is_sm_ips_ports' were merged into 'Connection_Metadata' to avoid isolation.",
+  "seed": 123,
+  "model": "openrouter:qwen/qwen3-32b",
+  "generated_at": "2026-08-31T17:31:15.883667+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

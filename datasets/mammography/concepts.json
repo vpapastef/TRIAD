@@ -1,0 +1,28 @@
+{
+  "concepts": [
+    {
+      "name": "Lesion_Size_and_Extent",
+      "features": [
+        "area"
+      ],
+      "description": "Represents the physical extent or size of the detected region in the mammogram, indicating its overall dimensions."
+    },
+    {
+      "name": "Image_Intensity_Characteristics",
+      "features": [
+        "gray_level",
+        "mean_square_intensity"
+      ],
+      "description": "Describes the overall brightness, average pixel values, and energy content of the region, reflecting its density or composition."
+    },
+    {
+      "name": "Texture_and_Edge_Properties",
+      "features": [
+        "gradient_strength",
+        "root_gradient_strength_sq",
+        "contrast"
+      ],
+      "description": "Captures information about local variations in pixel intensity, sharpness of boundaries, and distinctness from surrounding tissue, indicative of internal structure and margins."
+    }
+  ]
+}

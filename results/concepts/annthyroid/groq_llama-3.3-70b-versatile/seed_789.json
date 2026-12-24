@@ -1,0 +1,56 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "pregnant"
+      ],
+      "description": "Patient demographic information."
+    },
+    {
+      "name": "Thyroid_Treatment",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Thyroid-related treatments and medications."
+    },
+    {
+      "name": "Thyroid_Function",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Measurements of thyroid function."
+    },
+    {
+      "name": "Health_Status",
+      "features": [
+        "sick",
+        "query_hypothyroid",
+        "query_hyperthyroid",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Patient health status and related conditions."
+    }
+  ],
+  "reasoning": "The features are grouped into demographics, thyroid treatment, thyroid function, and health status. Each group contains features that are related to the same physical or domain meaning.",
+  "seed": 789,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-21T16:24:44.837295+00:00",
+  "success": true,
+  "error": null
+}

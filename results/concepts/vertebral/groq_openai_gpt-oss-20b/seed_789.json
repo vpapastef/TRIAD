@@ -1,0 +1,29 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Geometry",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "sacral_slope",
+        "pelvic_radius"
+      ],
+      "description": "Measurements describing the geometry and orientation of the pelvis."
+    },
+    {
+      "name": "Lumbar_Spinal_Alignment",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Parameters describing the curvature and displacement of the lumbar spine."
+    }
+  ],
+  "reasoning": "The six features naturally separate into pelvic geometry (four related measurements) and lumbar spinal alignment (two related measurements).",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T13:24:56.675362+00:00",
+  "success": true,
+  "error": null
+}

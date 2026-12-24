@@ -1,0 +1,42 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Personal_Demographics",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country"
+      ],
+      "description": "Basic personal attributes describing the individual."
+    },
+    {
+      "name": "Socioeconomic_Status",
+      "features": [
+        "education",
+        "education_num",
+        "marital_status",
+        "relationship"
+      ],
+      "description": "Indicators of education level and household/social standing."
+    },
+    {
+      "name": "Employment_Details",
+      "features": [
+        "workclass",
+        "occupation",
+        "hours_per_week",
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Work-related characteristics including job type, hours, and income-related gains/losses."
+    }
+  ],
+  "reasoning": "The 13 census features naturally split into three groups: personal demographics (age, sex, race, native country), socioeconomic status (education, education number, marital status, relationship), and employment details (workclass, occupation, weekly hours, capital gain and loss). Each group contains related attributes and has at least two features, satisfying the required concept count.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:00:40.954360+00:00",
+  "success": true,
+  "error": null
+}

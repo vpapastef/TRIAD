@@ -1,0 +1,21 @@
+{
+  "concepts": [
+    {
+      "name": "Spectral_Reflectance",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Measures of the average light intensity reflected by the surface in specific spectral bands (Green, Red, Near-Infrared). These are crucial for assessing vegetation health, vigor, and composition, as different wavelengths interact differently with plant physiology."
+    },
+    {
+      "name": "Panchromatic_Spatial_Texture",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Features derived from the panchromatic band, which typically provides higher spatial resolution. These describe the spatial texture and variability within the image, indicating surface roughness, homogeneity, or structural patterns of the observed area."
+    }
+  ]
+}

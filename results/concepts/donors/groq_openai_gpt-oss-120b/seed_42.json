@@ -1,0 +1,46 @@
+{
+  "dataset": "donors",
+  "concepts": [
+    {
+      "name": "Teacher_Referral_Metrics",
+      "features": [
+        "at_least_1_teacher_referred_donor",
+        "teacher_referred_count"
+      ],
+      "description": "Counts and binary flag indicating presence of donors referred by teachers."
+    },
+    {
+      "name": "Non_Teacher_Donation_Metrics",
+      "features": [
+        "three_or_more_non_teacher_referred_donors",
+        "non_teacher_referred_count",
+        "one_non_teacher_referred_donor_giving_100_plus"
+      ],
+      "description": "Metrics about donors not referred by teachers, including volume and high\u2011value contributions."
+    },
+    {
+      "name": "Funding_and_Sustainability",
+      "features": [
+        "fully_funded",
+        "at_least_1_green_donation",
+        "donation_from_thoughtful_donor"
+      ],
+      "description": "Indicators of overall funding status and environmentally or thoughtfully motivated donations."
+    },
+    {
+      "name": "Communication_Quality",
+      "features": [
+        "great_chat",
+        "great_messages_proportion"
+      ],
+      "description": "Signals of high\u2011quality interaction between donors and the platform."
+    }
+  ],
+  "reasoning": "The ten features naturally split into four semantic groups: teacher\u2011referral signals, non\u2011teacher donation activity, overall funding/sustainability signals, and communication quality metrics. Each group contains at least two related features and together they cover the entire feature set without overlap.",
+  "seed": 42,
+  "model": "openrouter:openai/gpt-oss-120b",
+  "generated_at": "2026-08-31T17:31:36.300524+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Optical_Silica",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silica content, primary determinants of glass optical properties."
+    },
+    {
+      "name": "Alkali_Metals",
+      "features": [
+        "Na",
+        "K"
+      ],
+      "description": "Concentrations of alkali metal oxides influencing glass melting temperature."
+    },
+    {
+      "name": "Network_Modifiers",
+      "features": [
+        "Al",
+        "Mg",
+        "Ca",
+        "Ba",
+        "Fe"
+      ],
+      "description": "Oxide concentrations of network formers and modifiers affecting glass structure."
+    }
+  ],
+  "reasoning": "The nine features are grouped into three coherent concepts: optical properties (RI and Si), alkali metal oxides (Na and K), and the remaining oxides (Al, Mg, Ca, Ba, Fe) that act as network formers or modifiers in glass composition. This respects the rule of at least two features per concept and uses all features exactly once.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:01:51.005449+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,59 @@
+{
+  "dataset": "breast_cancer",
+  "concepts": [
+    {
+      "name": "Size_Measurements",
+      "features": [
+        "mean radius",
+        "radius error",
+        "worst radius",
+        "mean perimeter",
+        "perimeter error",
+        "worst perimeter",
+        "mean area",
+        "area error",
+        "worst area"
+      ],
+      "description": "Quantitative measurements of tumor size including radius, perimeter, and area across mean, error, and worst values."
+    },
+    {
+      "name": "Shape_Characteristics",
+      "features": [
+        "mean smoothness",
+        "smoothness error",
+        "worst smoothness",
+        "mean compactness",
+        "compactness error",
+        "worst compactness",
+        "mean concavity",
+        "concavity error",
+        "worst concavity",
+        "mean concave points",
+        "concave points error",
+        "worst concave points",
+        "mean symmetry",
+        "symmetry error",
+        "worst symmetry",
+        "mean fractal dimension",
+        "fractal dimension error",
+        "worst fractal dimension"
+      ],
+      "description": "Geometric and morphological properties of tumor shape, including smoothness, compactness, concavity, and symmetry across mean, error, and worst values."
+    },
+    {
+      "name": "Texture_Profile",
+      "features": [
+        "mean texture",
+        "texture error",
+        "worst texture"
+      ],
+      "description": "Texture characteristics of tumor cell distribution across mean, error, and worst values."
+    }
+  ],
+  "reasoning": "The 30 features are grouped into three semantically coherent concepts based on domain meaning: 1) Size measurements (radius, perimeter, area), 2) Shape characteristics (smoothness, compactness, concavity, etc.), and 3) Texture profile. Each concept includes all three statistical variants (mean, error, worst) of its core measurement type, avoiding grouping by statistical suffix as required.",
+  "seed": 456,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:01:56.656519+00:00",
+  "success": true,
+  "error": null
+}

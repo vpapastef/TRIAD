@@ -1,0 +1,28 @@
+{
+  "dataset": "wilt",
+  "concepts": [
+    {
+      "name": "Spectral_Means",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Mean spectral reflectance values."
+    },
+    {
+      "name": "Image_Texture",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Texture features derived from panchromatic imagery."
+    }
+  ],
+  "reasoning": "The features group into spectral mean values and image texture features, providing a clear distinction between the two concepts.",
+  "seed": 512,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:11:20.872272+00:00",
+  "success": true,
+  "error": null
+}

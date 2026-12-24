@@ -1,0 +1,42 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographic_Profile",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "marital_status",
+        "relationship",
+        "native_country"
+      ],
+      "description": "Demographic profile includes age, sex, race, marital status, relationship, and native country."
+    },
+    {
+      "name": "Employment_Characteristics",
+      "features": [
+        "workclass",
+        "occupation",
+        "hours_per_week",
+        "education",
+        "education_num"
+      ],
+      "description": "Employment characteristics cover workclass, occupation, hours per week, education level, and education numeric score."
+    },
+    {
+      "name": "Income_Components",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Income components capture capital gains and capital losses."
+    }
+  ],
+  "reasoning": "The 13 census features are grouped into three coherent concepts: demographic attributes, employment characteristics, and income components, each containing at least two related features.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:10:02.964342+00:00",
+  "success": true,
+  "error": null
+}

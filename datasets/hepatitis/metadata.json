@@ -1,0 +1,30 @@
+{
+  "name": "hepatitis",
+  "source": "UCI",
+  "description": "Hepatitis - death outcome as anomaly",
+  "n_samples": 155,
+  "n_features": 19,
+  "feature_names": [
+    "Age",
+    "Sex",
+    "Steroid",
+    "Antivirals",
+    "Fatigue",
+    "Malaise",
+    "Anorexia",
+    "Liver Big",
+    "Liver Firm",
+    "Spleen Palpable",
+    "Spiders",
+    "Ascites",
+    "Varices",
+    "Bilirubin",
+    "Alk Phosphate",
+    "Sgot",
+    "Albumin",
+    "Protime",
+    "Histology"
+  ],
+  "target_name": "target",
+  "anomaly_ratio": 0.2064516129032258
+}

@@ -1,0 +1,48 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographic_Attributes",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country"
+      ],
+      "description": "Basic personal demographics describing the individual."
+    },
+    {
+      "name": "Employment_Economic",
+      "features": [
+        "workclass",
+        "occupation",
+        "hours_per_week",
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Work-related and economic indicators of income potential."
+    },
+    {
+      "name": "Education_Details",
+      "features": [
+        "education",
+        "education_num"
+      ],
+      "description": "Formal education level, both categorical and numeric representation."
+    },
+    {
+      "name": "Family_Status",
+      "features": [
+        "marital_status",
+        "relationship"
+      ],
+      "description": "Household and marital relationship information."
+    }
+  ],
+  "reasoning": "The 13 features naturally split into four coherent groups: demographics (age, sex, race, native country), employment/economic factors (workclass, occupation, hours per week, capital gain/loss), education details (education and its numeric encoding), and family status (marital status and relationship). Each concept contains at least two features and no feature appears in more than one concept.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:00:32.866825+00:00",
+  "success": true,
+  "error": null
+}

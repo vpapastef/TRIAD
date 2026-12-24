@@ -1,0 +1,95 @@
+{
+  "dataset": "covertype",
+  "concepts": [
+    {
+      "name": "Topography",
+      "features": [
+        "Elevation",
+        "Aspect",
+        "Slope"
+      ],
+      "description": "Elevation, aspect, and slope describe the terrain geometry."
+    },
+    {
+      "name": "Distance_Metrics",
+      "features": [
+        "Horizontal_Distance_To_Hydrology",
+        "Vertical_Distance_To_Hydrology",
+        "Horizontal_Distance_To_Roadways",
+        "Horizontal_Distance_To_Fire_Points"
+      ],
+      "description": "Distances to hydrology, roadways, and fire points."
+    },
+    {
+      "name": "Hillshade",
+      "features": [
+        "Hillshade_9am",
+        "Hillshade_Noon",
+        "Hillshade_3pm"
+      ],
+      "description": "Solar illumination at different times of day."
+    },
+    {
+      "name": "Wilderness_Area",
+      "features": [
+        "Wilderness_Area_0",
+        "Wilderness_Area_1",
+        "Wilderness_Area_2",
+        "Wilderness_Area_3"
+      ],
+      "description": "Binary indicators for wilderness area membership."
+    },
+    {
+      "name": "Soil_Type",
+      "features": [
+        "Soil_Type_0",
+        "Soil_Type_1",
+        "Soil_Type_2",
+        "Soil_Type_3",
+        "Soil_Type_4",
+        "Soil_Type_5",
+        "Soil_Type_6",
+        "Soil_Type_7",
+        "Soil_Type_8",
+        "Soil_Type_9",
+        "Soil_Type_10",
+        "Soil_Type_11",
+        "Soil_Type_12",
+        "Soil_Type_13",
+        "Soil_Type_14",
+        "Soil_Type_15",
+        "Soil_Type_16",
+        "Soil_Type_17",
+        "Soil_Type_18",
+        "Soil_Type_19",
+        "Soil_Type_20",
+        "Soil_Type_21",
+        "Soil_Type_22",
+        "Soil_Type_23",
+        "Soil_Type_24",
+        "Soil_Type_25",
+        "Soil_Type_26",
+        "Soil_Type_27",
+        "Soil_Type_28",
+        "Soil_Type_29",
+        "Soil_Type_30",
+        "Soil_Type_31",
+        "Soil_Type_32",
+        "Soil_Type_33",
+        "Soil_Type_34",
+        "Soil_Type_35",
+        "Soil_Type_36",
+        "Soil_Type_37",
+        "Soil_Type_38",
+        "Soil_Type_39"
+      ],
+      "description": "Binary indicators for soil type membership."
+    }
+  ],
+  "reasoning": "The 54 features are grouped into five coherent concepts: topography, distance metrics, hillshade, wilderness area, and soil type, each containing at least two features.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:11:05.572484+00:00",
+  "success": true,
+  "error": null
+}

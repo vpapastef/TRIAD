@@ -1,0 +1,52 @@
+{
+  "dataset": "hepatitis",
+  "seed": 456,
+  "concepts": [
+    {
+      "name": "Patient_Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Fundamental characteristics of the patient that may influence disease susceptibility, progression, or treatment response."
+    },
+    {
+      "name": "Patient_Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "Subjective complaints reported by the patient, indicating general discomfort and potential disease activity."
+    },
+    {
+      "name": "Medical_Interventions",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Information regarding specific treatments administered to the patient, which can impact the disease course."
+    },
+    {
+      "name": "Clinical_Pathological_Indicators",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices",
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Objective findings from physical examination, laboratory tests, and tissue analysis that directly reflect the severity, progression, and impact of liver disease on the body."
+    }
+  ],
+  "reasoning": "The features were grouped into four semantic concepts to provide a comprehensive view of the patient's condition in the context of hepatitis. 'Patient_Demographics' captures basic, unchangeable patient attributes. 'Patient_Symptoms' groups subjective complaints, reflecting the patient's experience of the illness. 'Medical_Interventions' includes features related to treatments administered. Finally, 'Clinical_Pathological_Indicators' consolidates all objective measures of disease manifestation, including physical signs, laboratory results, and histological findings, as these collectively describe the direct impact and severity of the liver disease. This grouping ensures all features are assigned, each concept has at least two features, and the concepts are meaningful for anomaly detection by highlighting specific aspects of the patient's health.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:20:34.990749+00:00"
+}

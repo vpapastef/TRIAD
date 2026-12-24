@@ -1,0 +1,56 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics_and_Reproductive",
+      "features": [
+        "age",
+        "sex",
+        "pregnant"
+      ],
+      "description": "Patient age, sex, and pregnancy status."
+    },
+    {
+      "name": "Thyroid_Medication_History",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "I131_treatment",
+        "thyroid_surgery",
+        "lithium"
+      ],
+      "description": "History of thyroid-related medications and treatments."
+    },
+    {
+      "name": "Thyroid_Disease_Status",
+      "features": [
+        "sick",
+        "query_hypothyroid",
+        "query_hyperthyroid",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Indicators of thyroid disease presence or suspicion."
+    },
+    {
+      "name": "Thyroid_Function_Tests",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Laboratory measurements of thyroid hormone levels."
+    }
+  ],
+  "reasoning": "The 21 features are grouped into four coherent concepts: demographics and reproductive status; thyroid medication history; thyroid disease status; and thyroid function tests. Each concept contains at least two features and covers a distinct domain relevant to anomaly detection in the annthyroid dataset.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:07:22.680741+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,59 @@
+{
+  "dataset": "breast_cancer",
+  "concepts": [
+    {
+      "name": "Size_and_Shape",
+      "features": [
+        "mean radius",
+        "radius error",
+        "worst radius",
+        "mean perimeter",
+        "perimeter error",
+        "worst perimeter",
+        "mean area",
+        "area error",
+        "worst area"
+      ],
+      "description": "Measurements of size and shape including radius, perimeter, area and their errors and worst-case values."
+    },
+    {
+      "name": "Texture_and_Smoothness",
+      "features": [
+        "mean texture",
+        "texture error",
+        "worst texture",
+        "mean smoothness",
+        "smoothness error",
+        "worst smoothness"
+      ],
+      "description": "Texture and smoothness metrics with errors and worst-case values."
+    },
+    {
+      "name": "Complexity_Metrics",
+      "features": [
+        "mean compactness",
+        "compactness error",
+        "worst compactness",
+        "mean concavity",
+        "concavity error",
+        "worst concavity",
+        "mean concave points",
+        "concave points error",
+        "worst concave points",
+        "mean symmetry",
+        "symmetry error",
+        "worst symmetry",
+        "mean fractal dimension",
+        "fractal dimension error",
+        "worst fractal dimension"
+      ],
+      "description": "Complexity-related features such as compactness, concavity, concave points, symmetry, fractal dimension and their errors and worst-case values."
+    }
+  ],
+  "reasoning": "Grouped features by physical domain: size/shape, texture/smoothness, and complexity metrics, each including mean, error, and worst values to maintain coherence and avoid singleton concepts.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T12:29:44.272533+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,38 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Radiator_Flow_Control",
+      "features": [
+        "radiator_flow_cmd",
+        "radiator_flow_rate"
+      ],
+      "description": "Command and measured flow rate for the radiator cooling loop."
+    },
+    {
+      "name": "Freon_Flow_Control",
+      "features": [
+        "freon_flow_cmd",
+        "freon_flow_rate"
+      ],
+      "description": "Command and measured flow rate for the freon refrigeration loop."
+    },
+    {
+      "name": "Thermal_Measurements",
+      "features": [
+        "time_stamp",
+        "radiator_evap_temp",
+        "freon_evap_temp",
+        "radiator_cond_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Timestamp and temperature readings for evaporator and condenser sections of both radiator and freon systems."
+    }
+  ],
+  "reasoning": "The nine features naturally split into three domains: radiator flow control (command and rate), freon flow control (command and rate), and all temperature measurements plus the timestamp. Each concept contains at least two features and no feature is duplicated.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:05:03.854506+00:00",
+  "success": true,
+  "error": null
+}

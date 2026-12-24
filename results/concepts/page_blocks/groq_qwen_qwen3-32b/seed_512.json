@@ -1,0 +1,39 @@
+{
+  "dataset": "page_blocks",
+  "concepts": [
+    {
+      "name": "Geometric_Dimensions",
+      "features": [
+        "height",
+        "length",
+        "area",
+        "eccen"
+      ],
+      "description": "Basic geometric measurements of the page block's shape and size."
+    },
+    {
+      "name": "Pixel_Proportions",
+      "features": [
+        "p_black",
+        "p_and"
+      ],
+      "description": "Proportional pixel characteristics indicating black pixel density and overlap."
+    },
+    {
+      "name": "Pixel_Transitions_and_Counts",
+      "features": [
+        "mean_tr",
+        "blackpix",
+        "blackand",
+        "wb_trans"
+      ],
+      "description": "Metrics quantifying pixel transitions, counts, and combinations in the block."
+    }
+  ],
+  "reasoning": "The features split into three coherent groups: geometric measurements (height, length, area, eccentricity), proportional pixel metrics (p_black, p_and), and pixel transition/count features (mean_tr, blackpix, blackand, wb_trans). This grouping aligns with physical/digital properties of page blocks rather than statistical suffixes.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:15:05.541504+00:00",
+  "success": true,
+  "error": null
+}

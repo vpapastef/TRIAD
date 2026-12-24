@@ -1,0 +1,28 @@
+{
+  "dataset": "wilt",
+  "concepts": [
+    {
+      "name": "Pan_Texture_Statics",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Texture and statistical measures of the panchromatic band."
+    },
+    {
+      "name": "Spectral_Means",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Mean values of spectral bands in the visible and near-infrared ranges."
+    }
+  ],
+  "reasoning": "GLCM_pan and SD_pan both describe statistical properties of the panchromatic band, forming a texture/concentration concept. The three mean features represent spectral band averages (Green, Red, NIR), which are distinct from the pan-band statistics.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:29:00.645355+00:00",
+  "success": true,
+  "error": null
+}

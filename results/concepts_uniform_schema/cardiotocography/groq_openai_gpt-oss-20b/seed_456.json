@@ -1,0 +1,50 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Contraction_Metrics",
+      "features": [
+        "LB",
+        "AC",
+        "FM",
+        "UC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Metrics describing uterine contraction characteristics such as amplitude, duration, and frequency."
+    },
+    {
+      "name": "Amplitude_Statistics",
+      "features": [
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Statistical measures of fetal heart rate amplitude variations."
+    },
+    {
+      "name": "Statistical_Summary",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "General statistical descriptors summarizing the distribution of the recorded signal."
+    }
+  ],
+  "reasoning": "The 22 features are grouped into three coherent concepts: contraction-related metrics, amplitude statistics of fetal heart rate, and overall statistical summaries. Each concept contains at least two features and covers a distinct physical or domain meaning, satisfying the partitioning rules.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T14:16:45.312049+00:00",
+  "success": true,
+  "error": null
+}

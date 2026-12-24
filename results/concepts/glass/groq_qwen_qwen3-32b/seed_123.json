@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Refractive_Index_and_Silica",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silica content, key physical and compositional properties of glass."
+    },
+    {
+      "name": "Alkali_and_Earth_Metals",
+      "features": [
+        "Na",
+        "K",
+        "Mg",
+        "Ca"
+      ],
+      "description": "Alkali (Na, K) and earth metals (Mg, Ca) commonly used in glass composition."
+    },
+    {
+      "name": "Other_Additives",
+      "features": [
+        "Al",
+        "Ba",
+        "Fe"
+      ],
+      "description": "Trace elements and additives influencing glass properties (aluminum, barium, iron)."
+    }
+  ],
+  "reasoning": "Grouped by physical property (RI) and primary glass component (Si), then by common alkali/earth metals, and finally by trace additives. Ensures all features are included with semantically coherent groupings.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:07:54.866414+00:00",
+  "success": true,
+  "error": null
+}

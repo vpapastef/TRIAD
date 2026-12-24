@@ -1,0 +1,45 @@
+{
+  "dataset": "donors",
+  "concepts": [
+    {
+      "name": "Teacher_Referral_Metrics",
+      "features": [
+        "at_least_1_teacher_referred_donor",
+        "teacher_referred_count"
+      ],
+      "description": "Counts and presence of donors referred by teachers."
+    },
+    {
+      "name": "Non_Teacher_Referral_Metrics",
+      "features": [
+        "three_or_more_non_teacher_referred_donors",
+        "non_teacher_referred_count",
+        "one_non_teacher_referred_donor_giving_100_plus"
+      ],
+      "description": "Metrics related to donors who were not referred by teachers, including volume and high-value contributions."
+    },
+    {
+      "name": "Donation_Impact_Metrics",
+      "features": [
+        "fully_funded",
+        "at_least_1_green_donation",
+        "donation_from_thoughtful_donor"
+      ],
+      "description": "Indicators of donation outcomes and special impact categories such as fully funded projects, green donations, and thoughtful donor contributions."
+    },
+    {
+      "name": "Communication_Engagement",
+      "features": [
+        "great_chat",
+        "great_messages_proportion"
+      ],
+      "description": "Measures of donor communication quality and engagement levels."
+    }
+  ],
+  "reasoning": "The ten features naturally split into four semantic groups: teacher\u2011referral information, non\u2011teacher referral information, donation impact signals, and communication/engagement signals. Each group contains at least two related features and together they cover all features without overlap.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-09-01T09:06:05.238590+00:00",
+  "success": true,
+  "error": null
+}

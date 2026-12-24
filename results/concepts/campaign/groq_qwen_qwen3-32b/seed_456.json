@@ -1,0 +1,51 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Personal_Demographics",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Basic demographic and socioeconomic characteristics of the client."
+    },
+    {
+      "name": "Credit_Profile",
+      "features": [
+        "default",
+        "balance",
+        "housing",
+        "loan"
+      ],
+      "description": "Financial status and credit-related attributes of the client."
+    },
+    {
+      "name": "Contact_Timing_Details",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration"
+      ],
+      "description": "Timing and method of the most recent marketing contact attempt."
+    },
+    {
+      "name": "Campaign_History",
+      "features": [
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Metrics tracking prior campaign interactions and outcomes."
+    }
+  ],
+  "reasoning": "The 16 features split into four domain-relevant concepts: (1) demographic attributes, (2) financial status, (3) contact timing details, and (4) campaign interaction history. Each concept groups features that naturally co-occur in marketing campaign analysis and provide actionable subsystem-level insights for anomaly detection.",
+  "seed": 456,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:03:24.060789+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "yeast",
+  "seed": 512,
+  "concepts": [
+    {
+      "name": "General Protein Localization Indicators",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm"
+      ],
+      "description": "These features represent general computational methods for predicting protein localization (McGeoch's and GvH methods for signal sequences) and structural characteristics (ALOM score for transmembrane segments) that broadly influence a protein's cellular destination. Anomalies in these indicators could suggest fundamental issues with a protein's targeting signals or its membrane association properties."
+    },
+    {
+      "name": "Specific Organelle Targeting Scores",
+      "features": [
+        "mit",
+        "erl",
+        "pox",
+        "vac",
+        "nuc"
+      ],
+      "description": "These features are scores that quantify the likelihood of a protein being targeted to specific subcellular organelles: mitochondria, ER lumen, peroxisomes, vacuoles, and the nucleus. Anomalies within this group would indicate potential mis-targeting or unusual distribution patterns for a protein with respect to these particular cellular compartments."
+    }
+  ],
+  "reasoning": "The features were grouped into two semantic concepts based on their domain meaning related to protein subcellular localization in yeast. 'General Protein Localization Indicators' groups features that represent broad predictive methods or structural characteristics influencing localization. 'Specific Organelle Targeting Scores' groups features that are direct scores for targeting to particular organelles. This distinction is useful for anomaly detection, allowing for the identification of either general targeting issues or specific mis-localization events.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-09T13:25:07.529034+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "race",
+        "native_country"
+      ],
+      "description": "Basic personal attributes describing the individual."
+    },
+    {
+      "name": "Education_and_Marital",
+      "features": [
+        "education",
+        "education_num",
+        "marital_status",
+        "relationship"
+      ],
+      "description": "Attributes related to schooling level and family status."
+    },
+    {
+      "name": "Employment",
+      "features": [
+        "workclass",
+        "occupation",
+        "hours_per_week"
+      ],
+      "description": "Job-related characteristics and work intensity."
+    },
+    {
+      "name": "Financial",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Monetary gains and losses reported for the individual."
+    }
+  ],
+  "reasoning": "The 13 census features naturally split into four coherent groups: demographic traits, education/marital context, employment details, and financial figures. Each group contains at least two features and together they cover all attributes without overlap.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:00:35.916288+00:00",
+  "success": true,
+  "error": null
+}

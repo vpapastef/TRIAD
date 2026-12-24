@@ -1,0 +1,61 @@
+{
+  "dataset": "ionosphere",
+  "seed": 456,
+  "concepts": [
+    {
+      "name": "Early Radar Pulse Returns",
+      "features": [
+        "radar_pulse_1_real",
+        "radar_pulse_1_imag",
+        "radar_pulse_2_real",
+        "radar_pulse_2_imag",
+        "radar_pulse_3_real",
+        "radar_pulse_3_imag",
+        "radar_pulse_4_real",
+        "radar_pulse_4_imag",
+        "radar_pulse_5_real",
+        "radar_pulse_5_imag",
+        "radar_pulse_6_real",
+        "radar_pulse_6_imag"
+      ],
+      "description": "Represents the characteristics of the initial radar pulse returns, capturing the signal's behavior from the earliest detected reflections. Anomalies in these features might indicate issues with close-range detection or initial signal propagation within the ionosphere."
+    },
+    {
+      "name": "Mid-Range Radar Pulse Returns",
+      "features": [
+        "radar_pulse_7_real",
+        "radar_pulse_7_imag",
+        "radar_pulse_8_real",
+        "radar_pulse_8_imag",
+        "radar_pulse_9_real",
+        "radar_pulse_9_imag",
+        "radar_pulse_10_real",
+        "radar_pulse_10_imag",
+        "radar_pulse_11_real",
+        "radar_pulse_11_imag",
+        "radar_pulse_12_real",
+        "radar_pulse_12_imag"
+      ],
+      "description": "Encompasses the characteristics of radar pulse returns from the middle segment of the detection range or time sequence. Anomalies in this concept could point to phenomena occurring at intermediate distances or specific layers within the ionosphere."
+    },
+    {
+      "name": "Late Radar Pulse Returns",
+      "features": [
+        "radar_pulse_13_real",
+        "radar_pulse_13_imag",
+        "radar_pulse_14_real",
+        "radar_pulse_14_imag",
+        "radar_pulse_15_real",
+        "radar_pulse_15_imag",
+        "radar_pulse_16_real",
+        "radar_pulse_16_imag",
+        "radar_pulse_17_real",
+        "radar_pulse_17_imag"
+      ],
+      "description": "Describes the characteristics of the radar pulse returns from the later part of the detection range or time sequence. Anomalies in these features might indicate unusual conditions at greater distances or deeper layers of the ionosphere, or signal attenuation issues over time."
+    }
+  ],
+  "reasoning": "The features represent real and imaginary components of 17 sequential radar pulses. Grouping them by individual pulse would result in too many concepts (17). Instead, I grouped them into three sequential phases: 'Early', 'Mid-Range', and 'Late' radar pulse returns. This approach maintains semantic coherence by keeping the real and imaginary components of each pulse together, as they jointly describe a single complex measurement. Grouping by sequential phases allows for interpretable anomaly detection; for example, an anomaly in 'Early Radar Pulse Returns' would indicate unusual behavior in the initial part of the radar signal's interaction with the ionosphere, which is a meaningful domain-specific insight. This grouping adheres to the 2-6 concept limit, ensures each concept has multiple features, and assigns every feature to exactly one concept based on its physical and domain meaning rather than statistical components.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:22:31.154147+00:00"
+}

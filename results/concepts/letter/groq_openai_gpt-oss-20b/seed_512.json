@@ -1,0 +1,51 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Bounding_Box_and_Pixel_Count",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high",
+        "onpix"
+      ],
+      "description": "Bounding box dimensions and pixel count of the letter image."
+    },
+    {
+      "name": "Centroid_and_Second_Moments",
+      "features": [
+        "x-bar",
+        "y-bar",
+        "x2bar",
+        "y2bar",
+        "xybar"
+      ],
+      "description": "Centroid coordinates and second-order moments describing shape distribution."
+    },
+    {
+      "name": "Higher_Order_Moments",
+      "features": [
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Third-order moments capturing asymmetry in the letter shape."
+    },
+    {
+      "name": "Edge_Statistics",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Edge-based statistics measuring boundary characteristics."
+    }
+  ],
+  "reasoning": "Grouped features into four concepts based on their physical meaning: bounding box and pixel count, centroid and second moments, higher-order moments, and edge statistics. Each concept contains at least two features and all 16 features are included exactly once.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T06:26:48.883970+00:00",
+  "success": true,
+  "error": null
+}

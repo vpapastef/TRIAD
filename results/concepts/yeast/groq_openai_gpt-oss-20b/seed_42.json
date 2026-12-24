@@ -1,0 +1,37 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "AminoAcidMetabolites",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm"
+      ],
+      "description": "Small molecule metabolites involved in amino acid metabolism and cofactor synthesis."
+    },
+    {
+      "name": "CellularComponents",
+      "features": [
+        "mit",
+        "erl",
+        "vac"
+      ],
+      "description": "Indicators of organelle presence and cellular structural components."
+    },
+    {
+      "name": "MacromoleculeSynthesis",
+      "features": [
+        "pox",
+        "nuc"
+      ],
+      "description": "Levels of protein and nucleic acid synthesis pathways."
+    }
+  ],
+  "reasoning": "The features are grouped into three concepts based on their biological roles: small metabolites, organelle/structural components, and macromolecule synthesis. This grouping allows domain experts to interpret anomalies in terms of metabolic, structural, or biosynthetic dysfunction.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-21T13:26:51.803500+00:00",
+  "success": true,
+  "error": null
+}

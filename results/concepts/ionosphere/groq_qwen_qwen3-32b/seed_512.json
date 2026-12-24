@@ -1,0 +1,147 @@
+{
+  "dataset": "ionosphere",
+  "concepts": [
+    {
+      "name": "Radar_Pulse_1",
+      "features": [
+        "radar_pulse_1_real",
+        "radar_pulse_1_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 1."
+    },
+    {
+      "name": "Radar_Pulse_2",
+      "features": [
+        "radar_pulse_2_real",
+        "radar_pulse_2_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 2."
+    },
+    {
+      "name": "Radar_Pulse_3",
+      "features": [
+        "radar_pulse_3_real",
+        "radar_pulse_3_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 3."
+    },
+    {
+      "name": "Radar_Pulse_4",
+      "features": [
+        "radar_pulse_4_real",
+        "radar_pulse_4_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 4."
+    },
+    {
+      "name": "Radar_Pulse_5",
+      "features": [
+        "radar_pulse_5_real",
+        "radar_pulse_5_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 5."
+    },
+    {
+      "name": "Radar_Pulse_6",
+      "features": [
+        "radar_pulse_6_real",
+        "radar_pulse_6_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 6."
+    },
+    {
+      "name": "Radar_Pulse_7",
+      "features": [
+        "radar_pulse_7_real",
+        "radar_pulse_7_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 7."
+    },
+    {
+      "name": "Radar_Pulse_8",
+      "features": [
+        "radar_pulse_8_real",
+        "radar_pulse_8_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 8."
+    },
+    {
+      "name": "Radar_Pulse_9",
+      "features": [
+        "radar_pulse_9_real",
+        "radar_pulse_9_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 9."
+    },
+    {
+      "name": "Radar_Pulse_10",
+      "features": [
+        "radar_pulse_10_real",
+        "radar_pulse_10_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 10."
+    },
+    {
+      "name": "Radar_Pulse_11",
+      "features": [
+        "radar_pulse_11_real",
+        "radar_pulse_11_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 11."
+    },
+    {
+      "name": "Radar_Pulse_12",
+      "features": [
+        "radar_pulse_12_real",
+        "radar_pulse_12_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 12."
+    },
+    {
+      "name": "Radar_Pulse_13",
+      "features": [
+        "radar_pulse_13_real",
+        "radar_pulse_13_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 13."
+    },
+    {
+      "name": "Radar_Pulse_14",
+      "features": [
+        "radar_pulse_14_real",
+        "radar_pulse_14_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 14."
+    },
+    {
+      "name": "Radar_Pulse_15",
+      "features": [
+        "radar_pulse_15_real",
+        "radar_pulse_15_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 15."
+    },
+    {
+      "name": "Radar_Pulse_16",
+      "features": [
+        "radar_pulse_16_real",
+        "radar_pulse_16_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 16."
+    },
+    {
+      "name": "Radar_Pulse_17",
+      "features": [
+        "radar_pulse_17_real",
+        "radar_pulse_17_imag"
+      ],
+      "description": "Real and imaginary components of radar pulse 17."
+    }
+  ],
+  "reasoning": "Each radar pulse has paired real and imaginary components that represent the same signal in complex space. These pairs form distinct physical measurements for each pulse and must be grouped together to preserve their semantic relationship.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:11:27.429167+00:00",
+  "success": true,
+  "error": null
+}

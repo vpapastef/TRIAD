@@ -1,0 +1,43 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Blood_Sugar_and_Insulin",
+      "features": [
+        "glucose",
+        "insulin"
+      ],
+      "description": "Measurements of blood glucose levels and insulin production."
+    },
+    {
+      "name": "Body_Composition",
+      "features": [
+        "bmi",
+        "skin_thickness"
+      ],
+      "description": "Indicators of body mass and subcutaneous fat thickness."
+    },
+    {
+      "name": "Cardiovascular_and_Demographics",
+      "features": [
+        "blood_pressure",
+        "age"
+      ],
+      "description": "Blood pressure measurements and age-related physiological factors."
+    },
+    {
+      "name": "Genetic_and_Reproductive_History",
+      "features": [
+        "diabetes_pedigree_function",
+        "n_pregnancies"
+      ],
+      "description": "Family history of diabetes and reproductive history indicators."
+    }
+  ],
+  "reasoning": "Features were grouped by physiological systems and domain relationships: blood sugar/insulin as metabolic markers, BMI/skin thickness as body composition, blood pressure/age as cardiovascular/demographic factors, and pedigree/number of pregnancies as genetic/reproductive history. All concepts meet the 2-feature minimum with no overlaps.",
+  "seed": 512,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:15:48.978998+00:00",
+  "success": true,
+  "error": null
+}

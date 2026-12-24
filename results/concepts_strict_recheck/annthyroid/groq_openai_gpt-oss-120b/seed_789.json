@@ -1,0 +1,62 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "description": "Basic patient demographic information."
+    },
+    {
+      "name": "Medication_Treatment",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Current thyroid-related medications and treatments."
+    },
+    {
+      "name": "Clinical_History",
+      "features": [
+        "sick",
+        "pregnant",
+        "thyroid_surgery",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Historical and comorbid clinical conditions affecting thyroid status."
+    },
+    {
+      "name": "Diagnostic_Queries",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Patient-reported or clinician queries about hypothyroid or hyperthyroid status."
+    },
+    {
+      "name": "Hormone_Panel",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Laboratory measurements of thyroid hormone levels and related indices."
+    }
+  ],
+  "reasoning": "The 21 features were grouped into five semantically coherent concepts: demographics, medication/treatment, clinical history, diagnostic queries, and hormone panel. Each concept contains at least two related features and together they cover the entire feature set without overlap.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T15:09:11.042065+00:00",
+  "success": true,
+  "error": null
+}

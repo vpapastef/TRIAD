@@ -1,0 +1,47 @@
+{
+  "concepts": [
+    {
+      "name": "Lymphatic_Vessel_Integrity_and_Flow",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates",
+        "regeneration of",
+        "changes in lym"
+      ],
+      "description": "Features describing the patency, flow, integrity, and structural changes of the lymphatic vessels. Anomalies in this concept would indicate issues with lymph transport or vessel health."
+    },
+    {
+      "name": "Lymph_Node_Morphology_and_Structure",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "dislocation of",
+        "no. of nodes in"
+      ],
+      "description": "Features describing the size, shape, internal structure, position, and number of affected lymph nodes. Anomalies in this concept would point to physical alterations or abnormal distribution of the nodes."
+    },
+    {
+      "name": "Lymph_Node_Function_and_Contrast_Dynamics",
+      "features": [
+        "early uptake in",
+        "exclusion of no"
+      ],
+      "description": "Features related to the functional status of lymph nodes, particularly their ability to take up and process contrast agent. Anomalies in this concept suggest impaired node function or activity."
+    },
+    {
+      "name": "Overall_Diagnostic_Patterns",
+      "features": [
+        "special forms"
+      ],
+      "description": "Features representing specific, categorized patterns or complex findings that might encompass multiple aspects of the lymphatic system, often indicative of a particular disease presentation."
+    }
+  ]
+}

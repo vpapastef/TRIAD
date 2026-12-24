@@ -1,0 +1,45 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high",
+        "onpix"
+      ],
+      "description": "Coordinates, dimensions, and pixel count of the character's bounding box."
+    },
+    {
+      "name": "Statistical_Moments",
+      "features": [
+        "x-bar",
+        "y-bar",
+        "x2bar",
+        "y2bar",
+        "xybar",
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "First, second, and cross-moments of pixel distribution within the bounding box."
+    },
+    {
+      "name": "Edge_Features",
+      "features": [
+        "x-ege",
+        "y-ege",
+        "xegvy",
+        "yegvx"
+      ],
+      "description": "Edge density measurements along axes and their cross-axis interactions."
+    }
+  ],
+  "reasoning": "The features split into three coherent groups: (1) Bounding box dimensions and position, (2) statistical moments describing pixel distribution, and (3) edge density measurements. All features are grouped by their geometric or statistical role in character description rather than by mathematical suffixes.",
+  "seed": 789,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:12:17.505222+00:00",
+  "success": true,
+  "error": null
+}

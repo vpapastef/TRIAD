@@ -1,0 +1,29 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Parameters",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "sacral_slope",
+        "pelvic_radius"
+      ],
+      "description": "Geometric and angular measurements describing pelvic orientation and shape."
+    },
+    {
+      "name": "Spinal_Deformity",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Metrics related to lumbar curvature and vertebral slippage."
+    }
+  ],
+  "reasoning": "The six features naturally split into pelvic geometry (incidence, tilt, slope, radius) and spinal deformity indicators (lumbar lordosis angle and degree of spondylolisthesis). This respects the rule of at least two features per concept and keeps concepts semantically coherent.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:06:01.695635+00:00",
+  "success": true,
+  "error": null
+}

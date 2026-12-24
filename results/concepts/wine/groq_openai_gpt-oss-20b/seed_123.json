@@ -1,0 +1,48 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Phenolic compounds",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Measures of phenolic content influencing taste, color, and antioxidant properties."
+    },
+    {
+      "name": "Color characteristics",
+      "features": [
+        "Color_intensity",
+        "Hue",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Spectrophotometric indicators of wine color and clarity."
+    },
+    {
+      "name": "Mineral content",
+      "features": [
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium"
+      ],
+      "description": "Mineral and ash-related properties affecting wine stability and taste."
+    },
+    {
+      "name": "Chemical composition",
+      "features": [
+        "Alcohol",
+        "Malicacid",
+        "Proline"
+      ],
+      "description": "Key chemical constituents reflecting alcohol level, acidity, and amino acid content."
+    }
+  ],
+  "reasoning": "Grouped features by their domain meaning: phenolic compounds (total phenols, flavanoids, nonflavanoid phenols, proanthocyanins), color characteristics (color intensity, hue, 280/315 nm absorbance), mineral content (ash, alcalinity of ash, magnesium), and remaining chemical composition (alcohol, malic acid, proline). Each concept contains at least two features and all features are assigned exactly once.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-21T13:26:21.009870+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,62 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Patient_Demographics",
+      "features": [
+        "age",
+        "sex",
+        "pregnant",
+        "sick"
+      ],
+      "description": "Patient's demographic information and health status."
+    },
+    {
+      "name": "Thyroid_Treatment_History",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Patient's history of thyroid treatments and medications."
+    },
+    {
+      "name": "Thyroid_Condition_Query",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Queries related to patient's thyroid condition."
+    },
+    {
+      "name": "Physical_Examination",
+      "features": [
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Results of physical examination related to thyroid conditions."
+    },
+    {
+      "name": "Thyroid_Function_Tests",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Thyroid function test results."
+    }
+  ],
+  "reasoning": "The features were grouped based on their physical or domain meaning. Patient demographics, thyroid treatment history, thyroid condition queries, physical examination results, and thyroid function tests form coherent concept groups.",
+  "seed": 456,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:53:20.515762+00:00",
+  "success": true,
+  "error": null
+}

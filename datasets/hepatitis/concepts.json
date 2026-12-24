@@ -1,0 +1,59 @@
+{
+  "concepts": [
+    {
+      "name": "Patient_Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Basic demographic information of the patient."
+    },
+    {
+      "name": "Medical_Interventions",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Information regarding medical treatments or interventions administered to the patient."
+    },
+    {
+      "name": "General_Symptoms",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia"
+      ],
+      "description": "Non-specific symptoms reported by the patient, often indicative of general illness or discomfort."
+    },
+    {
+      "name": "Physical_Liver_Signs",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Observable physical signs and complications specifically related to liver enlargement, texture, or advanced liver disease."
+    },
+    {
+      "name": "Liver_Function_Tests",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime"
+      ],
+      "description": "Biochemical markers from blood tests indicating liver function, damage, and synthetic capacity."
+    },
+    {
+      "name": "Diagnostic_Pathology",
+      "features": [
+        "Histology"
+      ],
+      "description": "Information derived from tissue biopsy, providing definitive pathological diagnosis or staging."
+    }
+  ]
+}

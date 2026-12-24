@@ -1,0 +1,77 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Attributes",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "rate",
+        "sttl",
+        "dttl"
+      ],
+      "description": "Basic connection metadata such as duration, protocol, service, state, traffic rate, and TTL values."
+    },
+    {
+      "name": "Packet_Byte_Statistics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt"
+      ],
+      "description": "Counts and volumes of packets and bytes in both directions, including load and loss metrics."
+    },
+    {
+      "name": "Timing_and_Window_Metrics",
+      "features": [
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "Timing, jitter, window sizes, TCP round\u2011trip times, and statistical means for source and destination."
+    },
+    {
+      "name": "Content_and_Application_Features",
+      "features": [
+        "trans_depth",
+        "response_body_len",
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Higher\u2011level content, application, and flow counters such as transaction depth, response size, service counts, FTP/HTTP specifics, and IP/port similarity flags."
+    }
+  ],
+  "reasoning": "The 42 features naturally split into four coherent groups: (1) core connection attributes, (2) raw packet/byte volume statistics, (3) timing and TCP window metrics, and (4) content\u2011level and application\u2011specific counters. Each concept contains at least two features and together they cover the entire feature set without overlap.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-09-01T09:05:53.929998+00:00",
+  "success": true,
+  "error": null
+}

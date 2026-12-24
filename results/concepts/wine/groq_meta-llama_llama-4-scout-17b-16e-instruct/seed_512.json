@@ -1,0 +1,42 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Chemical Composition",
+      "features": [
+        "Alcohol",
+        "Malicacid",
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium",
+        "Proline"
+      ],
+      "description": "Chemical properties of the wine"
+    },
+    {
+      "name": "Phenolic Compounds",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Phenolic compounds present in the wine"
+    },
+    {
+      "name": "Color and Spectral Properties",
+      "features": [
+        "Color_intensity",
+        "Hue",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Optical and spectral characteristics of the wine"
+    }
+  ],
+  "reasoning": "Grouped features based on wine analysis domains.",
+  "seed": 512,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T13:30:19.343803+00:00",
+  "success": true,
+  "error": null
+}

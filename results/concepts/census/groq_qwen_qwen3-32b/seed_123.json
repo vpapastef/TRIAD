@@ -1,0 +1,54 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "race",
+        "sex",
+        "native_country"
+      ],
+      "description": "Basic demographic attributes of individuals."
+    },
+    {
+      "name": "Education_Level",
+      "features": [
+        "education",
+        "education_num"
+      ],
+      "description": "Educational attainment and its numerical representation."
+    },
+    {
+      "name": "Employment_Profile",
+      "features": [
+        "workclass",
+        "occupation",
+        "hours_per_week"
+      ],
+      "description": "Work classification, job type, and weekly work hours."
+    },
+    {
+      "name": "Marital_and_Family_Status",
+      "features": [
+        "marital_status",
+        "relationship"
+      ],
+      "description": "Marital status and familial role within the household."
+    },
+    {
+      "name": "Capital_Transactions",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Financial gains and losses from capital assets."
+    }
+  ],
+  "reasoning": "Grouped features by demographic, educational, employment, marital/family, and financial domains. Each concept captures semantically related attributes (e.g., workclass, occupation, and hours_per_week form a cohesive employment profile). All features are assigned to exactly one concept with no overlaps.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:04:47.276235+00:00",
+  "success": true,
+  "error": null
+}

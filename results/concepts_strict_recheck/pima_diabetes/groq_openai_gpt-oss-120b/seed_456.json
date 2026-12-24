@@ -1,0 +1,31 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Risk_Factors",
+      "features": [
+        "n_pregnancies",
+        "age",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Patient demographic and hereditary risk indicators for diabetes."
+    },
+    {
+      "name": "Clinical_Measures",
+      "features": [
+        "glucose",
+        "blood_pressure",
+        "skin_thickness",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Physiological measurements and lab results used to assess glucose metabolism and health status."
+    }
+  ],
+  "reasoning": "The eight features naturally split into two groups: a risk\u2011factor group containing demographic and hereditary indicators (pregnancies, age, pedigree function) and a clinical\u2011measure group containing the laboratory and vital\u2011sign measurements (glucose, blood pressure, skin thickness, insulin, BMI). Both groups have at least two features, satisfying the constraints.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T15:08:35.873325+00:00",
+  "success": true,
+  "error": null
+}

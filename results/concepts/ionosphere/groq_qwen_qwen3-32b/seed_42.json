@@ -1,0 +1,147 @@
+{
+  "dataset": "ionosphere",
+  "concepts": [
+    {
+      "name": "Radar_Pulse_1",
+      "features": [
+        "radar_pulse_1_real",
+        "radar_pulse_1_imag"
+      ],
+      "description": "Real and imaginary components of the first radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_2",
+      "features": [
+        "radar_pulse_2_real",
+        "radar_pulse_2_imag"
+      ],
+      "description": "Real and imaginary components of the second radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_3",
+      "features": [
+        "radar_pulse_3_real",
+        "radar_pulse_3_imag"
+      ],
+      "description": "Real and imaginary components of the third radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_4",
+      "features": [
+        "radar_pulse_4_real",
+        "radar_pulse_4_imag"
+      ],
+      "description": "Real and imaginary components of the fourth radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_5",
+      "features": [
+        "radar_pulse_5_real",
+        "radar_pulse_5_imag"
+      ],
+      "description": "Real and imaginary components of the fifth radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_6",
+      "features": [
+        "radar_pulse_6_real",
+        "radar_pulse_6_imag"
+      ],
+      "description": "Real and imaginary components of the sixth radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_7",
+      "features": [
+        "radar_pulse_7_real",
+        "radar_pulse_7_imag"
+      ],
+      "description": "Real and imaginary components of the seventh radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_8",
+      "features": [
+        "radar_pulse_8_real",
+        "radar_pulse_8_imag"
+      ],
+      "description": "Real and imaginary components of the eighth radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_9",
+      "features": [
+        "radar_pulse_9_real",
+        "radar_pulse_9_imag"
+      ],
+      "description": "Real and imaginary components of the ninth radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_10",
+      "features": [
+        "radar_pulse_10_real",
+        "radar_pulse_10_imag"
+      ],
+      "description": "Real and imaginary components of the tenth radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_11",
+      "features": [
+        "radar_pulse_11_real",
+        "radar_pulse_11_imag"
+      ],
+      "description": "Real and imaginary components of the eleventh radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_12",
+      "features": [
+        "radar_pulse_12_real",
+        "radar_pulse_12_imag"
+      ],
+      "description": "Real and imaginary components of the twelfth radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_13",
+      "features": [
+        "radar_pulse_13_real",
+        "radar_pulse_13_imag"
+      ],
+      "description": "Real and imaginary components of the thirteenth radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_14",
+      "features": [
+        "radar_pulse_14_real",
+        "radar_pulse_14_imag"
+      ],
+      "description": "Real and imaginary components of the fourteenth radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_15",
+      "features": [
+        "radar_pulse_15_real",
+        "radar_pulse_15_imag"
+      ],
+      "description": "Real and imaginary components of the fifteenth radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_16",
+      "features": [
+        "radar_pulse_16_real",
+        "radar_pulse_16_imag"
+      ],
+      "description": "Real and imaginary components of the sixteenth radar pulse."
+    },
+    {
+      "name": "Radar_Pulse_17",
+      "features": [
+        "radar_pulse_17_real",
+        "radar_pulse_17_imag"
+      ],
+      "description": "Real and imaginary components of the seventeenth radar pulse."
+    }
+  ],
+  "reasoning": "Each radar pulse has distinct real and imaginary components that represent the same physical measurement. Grouping them by pulse number ensures semantic coherence, as each pair corresponds to a unique radar pulse subsystem.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:10:10.218269+00:00",
+  "success": true,
+  "error": null
+}

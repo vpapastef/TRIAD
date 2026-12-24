@@ -1,0 +1,28 @@
+{
+  "dataset": "wilt",
+  "concepts": [
+    {
+      "name": "Pan_Band_Statistics",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Statistical and texture features derived from the pan (panchromatic) band, capturing overall intensity and spatial patterns."
+    },
+    {
+      "name": "Mean_Reflectance",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Average spectral reflectance values for the green, red, and near-infrared bands, indicating vegetation and surface characteristics."
+    }
+  ],
+  "reasoning": "Grouped features by their domain meaning: pan band statistics vs mean reflectance across spectral bands.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-21T13:25:55.962086+00:00",
+  "success": true,
+  "error": null
+}

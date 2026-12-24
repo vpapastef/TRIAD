@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Demographics_and_Risk",
+      "features": [
+        "age",
+        "n_pregnancies",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Patient age, pregnancy count, and diabetes pedigree function representing demographic and hereditary risk factors."
+    },
+    {
+      "name": "Glycemic_and_Insulin",
+      "features": [
+        "glucose",
+        "insulin"
+      ],
+      "description": "Blood glucose level and fasting insulin concentration indicating glycemic control."
+    },
+    {
+      "name": "Physiological_Measures",
+      "features": [
+        "blood_pressure",
+        "skin_thickness",
+        "bmi"
+      ],
+      "description": "Blood pressure, skinfold thickness, and body mass index reflecting cardiovascular and body composition status."
+    }
+  ],
+  "reasoning": "The eight features naturally split into three coherent groups: demographic/genetic risk factors, glycemic/insulin measurements, and general physiological measures. Each concept contains at least two features and together they cover all features without overlap.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:06:53.784855+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "concepts": [
+    {
+      "name": "Fault_Spatial_Extent",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum",
+        "X_Perimeter",
+        "Y_Perimeter"
+      ],
+      "description": "Features defining the bounding box coordinates and perimeter measurements of the detected fault or region of interest."
+    },
+    {
+      "name": "Fault_Area_Metrics",
+      "features": [
+        "Pixels_Areas",
+        "LogOfAreas",
+        "SigmoidOfAreas"
+      ],
+      "description": "Measurements related to the size or area of the fault, including raw pixel count and transformed versions."
+    },
+    {
+      "name": "Fault_Luminosity_Characteristics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Features describing the brightness or light intensity properties of the fault region."
+    },
+    {
+      "name": "Fault_Shape_Descriptors",
+      "features": [
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Orientation_Index"
+      ],
+      "description": "Dimensionless indices that characterize the geometric shape, regularity, and orientation of the fault."
+    },
+    {
+      "name": "Fault_Positional_Context",
+      "features": [
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "Log_X_Index",
+        "Log_Y_Index"
+      ],
+      "description": "Indices describing the fault's position relative to the plate boundaries or overall image, including log-transformed positional indices."
+    },
+    {
+      "name": "Material_Process_Parameters",
+      "features": [
+        "Length_of_Conveyer",
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Features describing the material properties of the steel plate and parameters related to the manufacturing or inspection process."
+    }
+  ]
+}

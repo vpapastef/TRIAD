@@ -1,0 +1,43 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Mitochondrial_Function",
+      "features": [
+        "mcg",
+        "mit"
+      ],
+      "description": "Protein localization or activity metrics related to mitochondria."
+    },
+    {
+      "name": "Endoplasmic_Reticulum_Golgi",
+      "features": [
+        "erl",
+        "gvh"
+      ],
+      "description": "Protein localization or activity metrics for the endoplasmic reticulum and Golgi apparatus."
+    },
+    {
+      "name": "Vacuole_Autophagy",
+      "features": [
+        "vac",
+        "alm"
+      ],
+      "description": "Protein localization or activity metrics related to vacuoles and autophagy processes."
+    },
+    {
+      "name": "Peroxisome_Nucleus",
+      "features": [
+        "pox",
+        "nuc"
+      ],
+      "description": "Protein localization or activity metrics for peroxisomes and the nucleus."
+    }
+  ],
+  "reasoning": "The features are grouped based on their likely cellular localization or functional roles. Mitochondrial-related features (mcg, mit) form one concept. Endoplasmic reticulum and Golgi (erl, gvh) are grouped as they are part of the secretory pathway. Vacuole and autophagy-related features (vac, alm) are clustered together. Peroxisome and nucleus (pox, nuc) form the final concept, as they represent distinct but functionally related organelles.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:29:57.855694+00:00",
+  "success": true,
+  "error": null
+}

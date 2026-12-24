@@ -1,0 +1,60 @@
+{
+  "dataset": "hepatitis",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "Age",
+        "Sex"
+      ],
+      "description": "Basic patient demographic information."
+    },
+    {
+      "name": "Treatment",
+      "features": [
+        "Steroid",
+        "Antivirals"
+      ],
+      "description": "Therapies administered for hepatitis."
+    },
+    {
+      "name": "Clinical_Signs",
+      "features": [
+        "Fatigue",
+        "Malaise",
+        "Anorexia",
+        "Spiders",
+        "Ascites",
+        "Varices"
+      ],
+      "description": "Patient-reported symptoms and visible clinical signs."
+    },
+    {
+      "name": "Physical_Exam",
+      "features": [
+        "Liver Big",
+        "Liver Firm",
+        "Spleen Palpable"
+      ],
+      "description": "Findings from physical examination of liver and spleen."
+    },
+    {
+      "name": "Labs_and_Histology",
+      "features": [
+        "Bilirubin",
+        "Alk Phosphate",
+        "Sgot",
+        "Albumin",
+        "Protime",
+        "Histology"
+      ],
+      "description": "Laboratory test results and histological assessment."
+    }
+  ],
+  "reasoning": "The 19 hepatitis features naturally separate into five coherent groups: demographics (Age, Sex), treatment variables (Steroid, Antivirals), patient-reported clinical signs, physical examination findings of liver and spleen, and laboratory/histology results. Each group contains at least two features and together they cover all features without overlap.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:02:13.143512+00:00",
+  "success": true,
+  "error": null
+}

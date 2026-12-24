@@ -1,0 +1,54 @@
+{
+  "dataset": "annthyroid",
+  "seed": 789,
+  "concepts": [
+    {
+      "name": "Patient_Background_and_Comorbidities",
+      "features": [
+        "age",
+        "sex",
+        "sick",
+        "pregnant",
+        "lithium",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Features describing the patient's demographic information, general health status, relevant medical conditions, and medications that might influence thyroid function or be related to thyroid disorders."
+    },
+    {
+      "name": "Thyroid_Medical_History_and_Treatments",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment",
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Features indicating past or current thyroid-specific medical interventions, medications, and reported symptoms or queries related to thyroid dysfunction."
+    },
+    {
+      "name": "Thyroid_Physical_Manifestations",
+      "features": [
+        "goitre",
+        "tumor"
+      ],
+      "description": "Features describing observable physical signs or growths associated with the thyroid gland."
+    },
+    {
+      "name": "Thyroid_Hormone_Panel",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Features representing the results of various laboratory tests measuring thyroid hormone levels and related indicators."
+    }
+  ],
+  "reasoning": "The features were grouped into four semantic concepts based on their domain meaning in the context of thyroid health. 'Patient_Background_and_Comorbidities' captures general patient information and non-thyroid-specific health factors that could be relevant. 'Thyroid_Medical_History_and_Treatments' groups features related to past or current thyroid-specific interventions and reported conditions. 'Thyroid_Physical_Manifestations' includes observable physical signs directly related to the thyroid gland. 'Thyroid_Hormone_Panel' consolidates all laboratory test results pertaining to thyroid hormone levels. This grouping ensures that each concept represents a coherent aspect of the patient's health status, useful for identifying anomalies where a specific aspect (e.g., hormone levels) might be collectively unusual. Every feature has been assigned to exactly one concept, and each concept contains at least two features, adhering to all specified constraints.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:11:09.719646+00:00"
+}

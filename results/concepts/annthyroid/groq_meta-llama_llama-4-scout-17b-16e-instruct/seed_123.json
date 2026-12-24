@@ -1,0 +1,62 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "description": "Patient demographic information."
+    },
+    {
+      "name": "Thyroid_Treatment_History",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "History of thyroid treatments and medications."
+    },
+    {
+      "name": "Symptoms_and_Conditions",
+      "features": [
+        "sick",
+        "pregnant",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Patient symptoms and related health conditions."
+    },
+    {
+      "name": "Thyroid_Function_Tests",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Thyroid function test results."
+    },
+    {
+      "name": "Queries_and_Diagnoses",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Queries related to hypothyroid and hyperthyroid conditions."
+    }
+  ],
+  "reasoning": "The 20 features were grouped into 5 concepts based on their physical or domain meaning. The features naturally clustered into groups related to patient demographics, thyroid treatment history, symptoms and conditions, thyroid function tests, and queries and diagnoses.",
+  "seed": 123,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:53:14.138068+00:00",
+  "success": true,
+  "error": null
+}

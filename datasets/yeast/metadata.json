@@ -1,0 +1,19 @@
+{
+  "name": "yeast",
+  "source": "UCI",
+  "description": "Yeast - minority protein localization sites as anomaly",
+  "n_samples": 1484,
+  "n_features": 8,
+  "feature_names": [
+    "mcg",
+    "gvh",
+    "alm",
+    "mit",
+    "erl",
+    "pox",
+    "vac",
+    "nuc"
+  ],
+  "target_name": "target",
+  "anomaly_ratio": 0.20485175202156333
+}

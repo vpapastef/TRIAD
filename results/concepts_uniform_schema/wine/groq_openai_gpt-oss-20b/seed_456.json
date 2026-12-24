@@ -1,0 +1,54 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Alcoholic_and_Organic_Acid_Content",
+      "features": [
+        "Alcohol",
+        "Malicacid"
+      ],
+      "description": "Measures of alcohol content and organic acid level."
+    },
+    {
+      "name": "Mineral_Content",
+      "features": [
+        "Ash",
+        "Alcalinity_of_ash"
+      ],
+      "description": "Mineral-related measurements in wine."
+    },
+    {
+      "name": "Amino_Acid_and_Mineral_Content",
+      "features": [
+        "Proline",
+        "Magnesium"
+      ],
+      "description": "Amino acid (Proline) and mineral (Magnesium) content."
+    },
+    {
+      "name": "Phenolic_Compounds",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Various phenolic compounds contributing to wine quality."
+    },
+    {
+      "name": "Color_Characteristics",
+      "features": [
+        "Color_intensity",
+        "Hue",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Spectral and visual color attributes of wine."
+    }
+  ],
+  "reasoning": "Grouped features by chemical domain: alcohol/acid, minerals, amino acid/mineral, phenolics, color.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:44:43.623981+00:00",
+  "success": true,
+  "error": null
+}

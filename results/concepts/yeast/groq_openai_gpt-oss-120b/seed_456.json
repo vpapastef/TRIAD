@@ -1,0 +1,31 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Gene_Expression",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm"
+      ],
+      "description": "Scores related to gene expression and similarity measures."
+    },
+    {
+      "name": "Cellular_Localization",
+      "features": [
+        "mit",
+        "erl",
+        "pox",
+        "vac",
+        "nuc"
+      ],
+      "description": "Indicators of protein localization within cellular compartments."
+    }
+  ],
+  "reasoning": "The eight yeast features naturally split into two semantic groups: expression\u2011related scores (mcg, gvh, alm) and localization indicators (mit, erl, pox, vac, nuc). Each concept contains at least two features, satisfying the partitioning rules.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:10:51.687659+00:00",
+  "success": true,
+  "error": null
+}

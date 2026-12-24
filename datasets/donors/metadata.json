@@ -1,0 +1,21 @@
+{
+  "name": "donors",
+  "source": "KDD Cup 2014 (DonorsChoose)",
+  "description": "School project funding - exciting projects as anomaly",
+  "n_samples": 619326,
+  "n_features": 10,
+  "feature_names": [
+    "at_least_1_teacher_referred_donor",
+    "fully_funded",
+    "at_least_1_green_donation",
+    "great_chat",
+    "three_or_more_non_teacher_referred_donors",
+    "one_non_teacher_referred_donor_giving_100_plus",
+    "donation_from_thoughtful_donor",
+    "great_messages_proportion",
+    "teacher_referred_count",
+    "non_teacher_referred_count"
+  ],
+  "target_name": "target",
+  "anomaly_ratio": 0.05927411411760527
+}

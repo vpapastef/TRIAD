@@ -1,0 +1,46 @@
+{
+  "dataset": "donors",
+  "concepts": [
+    {
+      "name": "Communication_Quality",
+      "features": [
+        "great_chat",
+        "great_messages_proportion"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Funding_and_Sustainability",
+      "features": [
+        "fully_funded",
+        "at_least_1_green_donation",
+        "donation_from_thoughtful_donor"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Teacher_Referred_Donations",
+      "features": [
+        "at_least_1_teacher_referred_donor",
+        "teacher_referred_count"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    },
+    {
+      "name": "Non_Teacher_Referred_Donations",
+      "features": [
+        "three_or_more_non_teacher_referred_donors",
+        "one_non_teacher_referred_donor_giving_100_plus",
+        "non_teacher_referred_count"
+      ],
+      "description": "Consensus group derived from 25 input partitions across 5 foundation models."
+    }
+  ],
+  "reasoning": "Hierarchical average-linkage clustering on the feature co-occurrence matrix aggregated from 25 partitions (5 LLMs x up to 5 seeds). Target K = 4 (median across input partitions).",
+  "seed": 0,
+  "model": "consensus:hierarchical-avg-linkage",
+  "generated_at": "",
+  "success": true,
+  "n_input_partitions": 25,
+  "target_k": 4
+}

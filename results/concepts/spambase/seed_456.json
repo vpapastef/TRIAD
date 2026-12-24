@@ -1,0 +1,90 @@
+{
+  "dataset": "spambase",
+  "seed": 456,
+  "concepts": [
+    {
+      "name": "Promotional & Financial Language",
+      "features": [
+        "word_freq_make",
+        "word_freq_all",
+        "word_freq_over",
+        "word_freq_remove",
+        "word_freq_order",
+        "word_freq_receive",
+        "word_freq_will",
+        "word_freq_report",
+        "word_freq_free",
+        "word_freq_business",
+        "word_freq_credit",
+        "word_freq_000",
+        "word_freq_money",
+        "word_freq_parts",
+        "word_freq_direct",
+        "word_freq_original",
+        "char_freq_!",
+        "char_freq_$"
+      ],
+      "description": "This concept groups words and symbols frequently used in promotional offers, financial solicitations, and urgent calls to action, which are common characteristics of spam emails. Anomalies here would strongly suggest a spam message."
+    },
+    {
+      "name": "Personal & Direct Communication",
+      "features": [
+        "word_freq_address",
+        "word_freq_our",
+        "word_freq_internet",
+        "word_freq_mail",
+        "word_freq_people",
+        "word_freq_addresses",
+        "word_freq_email",
+        "word_freq_you",
+        "word_freq_your",
+        "word_freq_cs",
+        "word_freq_re"
+      ],
+      "description": "This concept includes features related to direct address (personal pronouns), contact information, and general communication channels or topics. Anomalies might indicate an unusual level of personalization or communication focus."
+    },
+    {
+      "name": "Technical & Professional Content",
+      "features": [
+        "word_freq_3d",
+        "word_freq_font",
+        "word_freq_hp",
+        "word_freq_hpl",
+        "word_freq_george",
+        "word_freq_650",
+        "word_freq_lab",
+        "word_freq_labs",
+        "word_freq_telnet",
+        "word_freq_857",
+        "word_freq_data",
+        "word_freq_415",
+        "word_freq_85",
+        "word_freq_technology",
+        "word_freq_1999",
+        "word_freq_pm",
+        "word_freq_meeting",
+        "word_freq_project",
+        "word_freq_edu",
+        "word_freq_table",
+        "word_freq_conference"
+      ],
+      "description": "This concept encompasses words, numbers, and abbreviations often found in legitimate, technical, academic, or work-related emails. These features can act as indicators of non-spam content, often referring to specific companies, people, technologies, or events."
+    },
+    {
+      "name": "Non-Standard Formatting & Punctuation",
+      "features": [
+        "char_freq_;",
+        "char_freq_(",
+        "char_freq_[",
+        "char_freq_#",
+        "capital_run_length_average",
+        "capital_run_length_longest",
+        "capital_run_length_total"
+      ],
+      "description": "This concept groups features related to the structural and stylistic elements of the email text, such as the frequency of specific punctuation marks and the usage of excessive capitalization. Anomalies in these features often point to attempts to draw attention, common in spam, or unusual text structuring."
+    }
+  ],
+  "reasoning": "The features were grouped into four semantic concepts based on their domain meaning in the context of email content and style, particularly for spam detection. The 'Promotional & Financial Language' concept captures common spam keywords and symbols. 'Personal & Direct Communication' focuses on features related to direct address and general email interaction. 'Technical & Professional Content' groups terms often found in legitimate, non-spam emails, including specific entities and technical jargon. Finally, 'Non-Standard Formatting & Punctuation' addresses stylistic elements like capitalization and specific punctuation, which can be indicative of spam or unusual message structure. This grouping ensures that each concept represents a coherent aspect of an email, making anomalies interpretable by a domain expert.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:49:59.116301+00:00"
+}

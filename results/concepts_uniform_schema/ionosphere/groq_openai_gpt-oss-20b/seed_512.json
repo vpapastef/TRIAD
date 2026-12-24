@@ -1,0 +1,63 @@
+{
+  "dataset": "ionosphere",
+  "concepts": [
+    {
+      "name": "Radar_Pulse_1_6_Complex",
+      "features": [
+        "radar_pulse_1_real",
+        "radar_pulse_1_imag",
+        "radar_pulse_2_real",
+        "radar_pulse_2_imag",
+        "radar_pulse_3_real",
+        "radar_pulse_3_imag",
+        "radar_pulse_4_real",
+        "radar_pulse_4_imag",
+        "radar_pulse_5_real",
+        "radar_pulse_5_imag",
+        "radar_pulse_6_real",
+        "radar_pulse_6_imag"
+      ],
+      "description": "Complex components (real and imaginary) of radar pulses 1 through 6."
+    },
+    {
+      "name": "Radar_Pulse_7_12_Complex",
+      "features": [
+        "radar_pulse_7_real",
+        "radar_pulse_7_imag",
+        "radar_pulse_8_real",
+        "radar_pulse_8_imag",
+        "radar_pulse_9_real",
+        "radar_pulse_9_imag",
+        "radar_pulse_10_real",
+        "radar_pulse_10_imag",
+        "radar_pulse_11_real",
+        "radar_pulse_11_imag",
+        "radar_pulse_12_real",
+        "radar_pulse_12_imag"
+      ],
+      "description": "Complex components (real and imaginary) of radar pulses 7 through 12."
+    },
+    {
+      "name": "Radar_Pulse_13_17_Complex",
+      "features": [
+        "radar_pulse_13_real",
+        "radar_pulse_13_imag",
+        "radar_pulse_14_real",
+        "radar_pulse_14_imag",
+        "radar_pulse_15_real",
+        "radar_pulse_15_imag",
+        "radar_pulse_16_real",
+        "radar_pulse_16_imag",
+        "radar_pulse_17_real",
+        "radar_pulse_17_imag"
+      ],
+      "description": "Complex components (real and imaginary) of radar pulses 13 through 17."
+    }
+  ],
+  "reasoning": "The 34 radar pulse features are naturally grouped by pulse number, each pulse having a real and imaginary component. To satisfy the rule of 3-6 concepts for 34 features, the pulses are partitioned into three groups: pulses 1\u20136, 7\u201312, and 13\u201317. Each concept contains at least two features and captures the complex-valued measurements of a contiguous set of pulses, providing a coherent semantic grouping for anomaly\u2011detection analysis.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:37:08.915888+00:00",
+  "success": true,
+  "error": null
+}

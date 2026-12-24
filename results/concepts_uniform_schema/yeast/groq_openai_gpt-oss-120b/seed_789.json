@@ -1,0 +1,31 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Functional_Assays",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm"
+      ],
+      "description": "Assay scores measuring specific biochemical activities such as McGeoch's test, vacuolar H+ ATPase activity, and alcoholic fermentation."
+    },
+    {
+      "name": "Cellular_Localization",
+      "features": [
+        "mit",
+        "erl",
+        "pox",
+        "vac",
+        "nuc"
+      ],
+      "description": "Indicators of protein localization to cellular compartments: mitochondrial, extracellular, peroxisomal, vacuolar, and nuclear."
+    }
+  ],
+  "reasoning": "The eight yeast features naturally split into two semantic groups: three are quantitative assay scores (mcg, gvh, alm) reflecting functional activity, while the remaining five denote predicted subcellular locations (mit, erl, pox, vac, nuc). Grouping them this way creates coherent concepts for subsystem\u2011level anomaly explanations.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:07:05.922201+00:00",
+  "success": true,
+  "error": null
+}

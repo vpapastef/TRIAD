@@ -1,0 +1,46 @@
+{
+  "dataset": "donors",
+  "concepts": [
+    {
+      "name": "Donor_Referral_Sources",
+      "features": [
+        "at_least_1_teacher_referred_donor",
+        "teacher_referred_count",
+        "non_teacher_referred_count"
+      ],
+      "description": "Counts and presence indicators of teacher- and non-teacher-referred donors."
+    },
+    {
+      "name": "Non_Teacher_Referral_Metrics",
+      "features": [
+        "three_or_more_non_teacher_referred_donors",
+        "one_non_teacher_referred_donor_giving_100_plus"
+      ],
+      "description": "Specific thresholds and conditions for non-teacher-referred donor activity."
+    },
+    {
+      "name": "Communication_Quality",
+      "features": [
+        "great_chat",
+        "great_messages_proportion"
+      ],
+      "description": "Measures of donor communication effectiveness and quality."
+    },
+    {
+      "name": "Funding_Success_Indicators",
+      "features": [
+        "fully_funded",
+        "at_least_1_green_donation",
+        "donation_from_thoughtful_donor"
+      ],
+      "description": "Binary and categorical indicators of project funding success and donor intent."
+    }
+  ],
+  "reasoning": "Grouped features by referral source types (teacher/non-teacher), non-teacher referral thresholds, communication quality metrics, and funding success indicators. All features are assigned to semantically coherent concepts with at least two members.",
+  "seed": 512,
+  "model": "openrouter:qwen/qwen3-32b",
+  "generated_at": "2026-08-31T17:34:09.551854+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

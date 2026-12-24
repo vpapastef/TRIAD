@@ -1,0 +1,27 @@
+{
+  "dataset": "vertebral",
+  "seed": 42,
+  "concepts": [
+    {
+      "name": "Spinal and Pelvic Alignment Angles",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "lumbar_lordosis_angle",
+        "sacral_slope"
+      ],
+      "description": "These features quantify various angular measurements related to the orientation, curvature, and overall alignment of the pelvis and the lumbar spine. Anomalies in this concept would indicate unusual posture or spinal-pelvic balance."
+    },
+    {
+      "name": "Pelvic Geometry and Spinal Pathology",
+      "features": [
+        "pelvic_radius",
+        "degree_spondylolisthesis"
+      ],
+      "description": "This concept includes a measure of the pelvic shape or curvature (pelvic_radius) and a direct indicator of spinal instability or deformity (degree_spondylolisthesis). Anomalies here would point to structural abnormalities in the pelvis or a specific spinal condition."
+    }
+  ],
+  "reasoning": "The features were grouped based on their domain meaning related to the human vertebral column and pelvis. 'Spinal and Pelvic Alignment Angles' groups all features that represent angular measurements describing the posture and alignment of the pelvis and lumbar spine. 'Pelvic Geometry and Spinal Pathology' groups features that describe a specific geometric dimension of the pelvis and a direct measure of a spinal deformity, which together represent structural characteristics and potential pathologies. This grouping ensures each concept has at least two features and all features are assigned, providing meaningful insights into different aspects of vertebral health.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T20:54:04.651493+00:00"
+}

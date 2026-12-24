@@ -1,0 +1,50 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Event_Measures",
+      "features": [
+        "LB",
+        "AC",
+        "FM",
+        "UC",
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Baseline and event count features describing fetal heart rate accelerations, decelerations, movements and uterine contractions."
+    },
+    {
+      "name": "Variability_Metrics",
+      "features": [
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Short\u2011term and long\u2011term variability metrics of the fetal heart rate signal."
+    },
+    {
+      "name": "Statistical_Descriptors",
+      "features": [
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Statistical summary descriptors of the heart rate waveform distribution."
+    }
+  ],
+  "reasoning": "The 21 CTG features naturally split into three domains: event\u2011related measures (baseline, accelerations, decelerations, movements, uterine contractions), variability metrics (short\u2011 and long\u2011term variability), and generic statistical descriptors (width, min, max, etc.). Each concept contains multiple related features and no feature is duplicated.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:00:06.683811+00:00",
+  "success": true,
+  "error": null
+}

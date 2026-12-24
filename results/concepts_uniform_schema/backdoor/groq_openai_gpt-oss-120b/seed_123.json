@@ -1,0 +1,77 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Attributes",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "rate"
+      ],
+      "description": "Basic connection metadata describing duration, protocol, service, state and overall traffic rate."
+    },
+    {
+      "name": "Packet_Byte_Statistics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes",
+        "sttl",
+        "dttl",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss"
+      ],
+      "description": "Counts and sizes of packets/bytes exchanged, TTL values, load and loss metrics for source and destination."
+    },
+    {
+      "name": "Timing_and_Window_Metrics",
+      "features": [
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "Timing, inter\u2011packet gaps, TCP window and RTT related measurements for both directions."
+    },
+    {
+      "name": "Content_and_Application_Features",
+      "features": [
+        "trans_depth",
+        "response_body_len",
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_src_ltm",
+        "ct_srv_dst",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Higher\u2011level content, protocol\u2011specific counters and flags (FTP login, HTTP method, service\u2011to\u2011source/destination counts, etc.)."
+    }
+  ],
+  "reasoning": "The 42 features naturally split into four coherent groups: (1) core connection descriptors, (2) raw packet/byte volume and TTL statistics, (3) timing and TCP window/RRT metrics, and (4) content\u2011level and application\u2011specific counters. Each concept contains at least two features and no feature appears in more than one group, satisfying the required constraints.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-09-01T09:05:10.488070+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,44 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Optical_Structure",
+      "features": [
+        "RI",
+        "Si"
+      ],
+      "description": "Refractive index and silica content influencing optical properties."
+    },
+    {
+      "name": "Alkali_Metals",
+      "features": [
+        "Na",
+        "K"
+      ],
+      "description": "Concentrations of alkali metal oxides."
+    },
+    {
+      "name": "Alkaline_Earth_Metals",
+      "features": [
+        "Mg",
+        "Ca",
+        "Ba"
+      ],
+      "description": "Levels of alkaline\u2011earth metal oxides."
+    },
+    {
+      "name": "Transition_and_Alumina",
+      "features": [
+        "Fe",
+        "Al"
+      ],
+      "description": "Transition metal and alumina content affecting color and durability."
+    }
+  ],
+  "reasoning": "The nine chemical composition features were grouped by their chemical role in glass: optical index with silica, alkali oxides together, alkaline\u2011earth oxides together, and the remaining transition metal and alumina together. This yields four concepts, each containing at least two features and covering all features without overlap.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:01:36.925256+00:00",
+  "success": true,
+  "error": null
+}

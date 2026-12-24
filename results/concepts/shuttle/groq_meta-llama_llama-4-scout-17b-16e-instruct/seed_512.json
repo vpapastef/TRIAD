@@ -1,0 +1,38 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Time_and_Commands",
+      "features": [
+        "time_stamp",
+        "radiator_flow_cmd",
+        "freon_flow_cmd"
+      ],
+      "description": "Time and flow commands for radiator and freon."
+    },
+    {
+      "name": "Radiator_Flows_and_Temps",
+      "features": [
+        "radiator_flow_rate",
+        "radiator_evap_temp",
+        "radiator_cond_temp"
+      ],
+      "description": "Radiator flow rates and temperatures."
+    },
+    {
+      "name": "Freon_Flows_and_Temps",
+      "features": [
+        "freon_flow_rate",
+        "freon_evap_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Freon flow rates and temperatures."
+    }
+  ],
+  "reasoning": "The features partition into time and command information, and two groups of flow rates and temperatures, one for radiator and one for freon.",
+  "seed": 512,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:08:55.461622+00:00",
+  "success": true,
+  "error": null
+}

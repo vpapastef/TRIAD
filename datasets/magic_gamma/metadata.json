@@ -1,0 +1,20 @@
+{
+  "source": "UCI/ADBench",
+  "description": "MAGIC Gamma Telescope - hadron showers as anomaly",
+  "n_samples": 19020,
+  "n_features": 10,
+  "n_anomalies": 6688,
+  "anomaly_ratio": 0.3516298633017876,
+  "feature_names": [
+    "fLength",
+    "fWidth",
+    "fSize",
+    "fConc",
+    "fConc1",
+    "fAsym",
+    "fM3Long",
+    "fM3Trans",
+    "fAlpha",
+    "fDist"
+  ]
+}

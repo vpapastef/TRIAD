@@ -1,0 +1,96 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Metadata",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state"
+      ],
+      "description": "Basic connection metadata including duration, protocol, service type, and connection state."
+    },
+    {
+      "name": "Traffic_Volume",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sbytes",
+        "dbytes"
+      ],
+      "description": "Packet and byte counts for source and destination traffic."
+    },
+    {
+      "name": "Traffic_Behavior",
+      "features": [
+        "rate",
+        "sttl",
+        "dttl",
+        "sload",
+        "dload",
+        "sloss",
+        "dloss",
+        "sinpkt",
+        "dinpkt"
+      ],
+      "description": "Temporal and load characteristics of traffic including rate, time-to-live, load, loss, and inter-packet intervals."
+    },
+    {
+      "name": "TCP_Connection_Characteristics",
+      "features": [
+        "sjit",
+        "djit",
+        "swin",
+        "stcpb",
+        "dtcpb",
+        "dwin",
+        "tcprtt",
+        "synack",
+        "ackdat",
+        "smean",
+        "dmean"
+      ],
+      "description": "TCP-specific metrics such as jitter, window sizes, TCP flags, round-trip time, and mean values."
+    },
+    {
+      "name": "HTTP_Transaction_Details",
+      "features": [
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "HTTP transaction depth and response body length for web traffic analysis."
+    },
+    {
+      "name": "Connection_Counts",
+      "features": [
+        "ct_srv_src",
+        "ct_state_ttl",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_srv_dst",
+        "ct_src_ltm"
+      ],
+      "description": "Counts of connections related to services, states, ports, and time-based patterns."
+    },
+    {
+      "name": "Protocol_Specific_Flags",
+      "features": [
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Flags indicating protocol-specific behaviors like FTP login, HTTP methods, and IP/port consistency."
+    }
+  ],
+  "reasoning": "Features were grouped by their semantic roles in network traffic analysis: connection metadata, traffic volume, temporal behavior, TCP-specific metrics, HTTP details, connection counts, and protocol-specific flags. Each group captures a distinct subsystem aspect relevant to anomaly detection.",
+  "seed": 512,
+  "model": "openrouter:qwen/qwen3-32b",
+  "generated_at": "2026-08-31T17:30:35.660216+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

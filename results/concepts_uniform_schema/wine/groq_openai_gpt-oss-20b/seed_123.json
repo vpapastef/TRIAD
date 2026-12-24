@@ -1,0 +1,48 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Alcohol_and_Malic_Acid",
+      "features": [
+        "Alcohol",
+        "Malicacid"
+      ],
+      "description": "Measures of alcohol content and malic acid concentration, key indicators of wine composition."
+    },
+    {
+      "name": "Phenolic_Content",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Total phenols, flavanoids, nonflavanoid phenols, and proanthocyanins, representing the phenolic profile."
+    },
+    {
+      "name": "Color_and_Hue",
+      "features": [
+        "Color_intensity",
+        "Hue",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Color intensity, hue, and absorbance at 280-315 nm, describing the wine's color characteristics."
+    },
+    {
+      "name": "Mineral_and_Amino_Acid_Content",
+      "features": [
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium",
+        "Proline"
+      ],
+      "description": "Ash, alcalinity of ash, magnesium, and proline, representing mineral and amino acid content."
+    }
+  ],
+  "reasoning": "The 13 wine features are grouped into four coherent concepts: alcohol/malic acid, phenolic compounds, color characteristics, and mineral/amino\u2011acid content. Each concept contains at least two features and all features are used exactly once.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:44:39.942002+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,35 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Texture_Properties",
+      "features": [
+        "gray_level",
+        "contrast"
+      ],
+      "description": "Measures of texture and intensity variation."
+    },
+    {
+      "name": "Intensity_Moments",
+      "features": [
+        "mean_square_intensity",
+        "area"
+      ],
+      "description": "Measures of intensity distribution and size."
+    },
+    {
+      "name": "Gradient_Properties",
+      "features": [
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Measures of gradient and rate of change."
+    }
+  ],
+  "reasoning": "The six features group into three concepts related to texture, intensity, and gradient properties, which are all relevant to mammography image analysis.",
+  "seed": 789,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:05:11.472474+00:00",
+  "success": true,
+  "error": null
+}

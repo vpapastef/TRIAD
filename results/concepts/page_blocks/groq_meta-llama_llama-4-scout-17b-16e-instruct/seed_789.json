@@ -1,0 +1,39 @@
+{
+  "dataset": "page_blocks",
+  "concepts": [
+    {
+      "name": "Page_Block_Geometry",
+      "features": [
+        "height",
+        "length",
+        "area"
+      ],
+      "description": "Physical dimensions and size of the page block."
+    },
+    {
+      "name": "Block_Composition",
+      "features": [
+        "p_black",
+        "p_and",
+        "blackpix",
+        "blackand"
+      ],
+      "description": "Proportion and count of black and and pixels in the block."
+    },
+    {
+      "name": "Block_Properties",
+      "features": [
+        "eccen",
+        "mean_tr",
+        "wb_trans"
+      ],
+      "description": "Shape and transition properties of the block."
+    }
+  ],
+  "reasoning": "The features grouped into three coherent concepts related to block geometry, composition, and properties. This grouping allows for meaningful interpretation of anomalies in terms of block characteristics.",
+  "seed": 789,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:05:46.637136+00:00",
+  "success": true,
+  "error": null
+}

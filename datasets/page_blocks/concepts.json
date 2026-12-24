@@ -1,0 +1,32 @@
+{
+  "concepts": [
+    {
+      "name": "Geometric_Properties",
+      "features": [
+        "height",
+        "length",
+        "area",
+        "eccen"
+      ],
+      "description": "These features describe the physical dimensions, extent, and overall shape characteristics of the page block, such as its size and elongation."
+    },
+    {
+      "name": "Pixel_Content_Composition",
+      "features": [
+        "p_black",
+        "p_and",
+        "blackpix",
+        "blackand"
+      ],
+      "description": "These features quantify the proportion and absolute count of different types of pixels within the block, primarily focusing on the density and specific combinations of black and white pixels."
+    },
+    {
+      "name": "Pixel_Transition_Patterns",
+      "features": [
+        "mean_tr",
+        "wb_trans"
+      ],
+      "description": "These features measure the frequency and average rate of transitions between black and white pixels, indicating the texture, detail, or complexity of the block's content."
+    }
+  ]
+}

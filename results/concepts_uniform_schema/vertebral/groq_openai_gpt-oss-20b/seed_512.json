@@ -1,0 +1,29 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Geometry",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt",
+        "sacral_slope",
+        "pelvic_radius"
+      ],
+      "description": "Measurements describing the geometry and orientation of the pelvis and sacrum."
+    },
+    {
+      "name": "Lumbar_Strain",
+      "features": [
+        "lumbar_lordosis_angle",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Parameters indicating lumbar curvature and vertebral displacement."
+    }
+  ],
+  "reasoning": "The six features naturally split into pelvic geometry (incidence, tilt, slope, radius) and lumbar spine strain (lordosis angle, spondylolisthesis).",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:44:09.537729+00:00",
+  "success": true,
+  "error": null
+}

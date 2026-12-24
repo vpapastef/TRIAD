@@ -1,0 +1,63 @@
+{
+  "dataset": "ionosphere",
+  "concepts": [
+    {
+      "name": "Radar_Pulse_1_to_5",
+      "features": [
+        "radar_pulse_1_real",
+        "radar_pulse_1_imag",
+        "radar_pulse_2_real",
+        "radar_pulse_2_imag",
+        "radar_pulse_3_real",
+        "radar_pulse_3_imag",
+        "radar_pulse_4_real",
+        "radar_pulse_4_imag",
+        "radar_pulse_5_real",
+        "radar_pulse_5_imag"
+      ],
+      "description": "Complex signal components for pulses 1 through 5."
+    },
+    {
+      "name": "Radar_Pulse_6_to_10",
+      "features": [
+        "radar_pulse_6_real",
+        "radar_pulse_6_imag",
+        "radar_pulse_7_real",
+        "radar_pulse_7_imag",
+        "radar_pulse_8_real",
+        "radar_pulse_8_imag",
+        "radar_pulse_9_real",
+        "radar_pulse_9_imag",
+        "radar_pulse_10_real",
+        "radar_pulse_10_imag"
+      ],
+      "description": "Complex signal components for pulses 6 through 10."
+    },
+    {
+      "name": "Radar_Pulse_11_to_17",
+      "features": [
+        "radar_pulse_11_real",
+        "radar_pulse_11_imag",
+        "radar_pulse_12_real",
+        "radar_pulse_12_imag",
+        "radar_pulse_13_real",
+        "radar_pulse_13_imag",
+        "radar_pulse_14_real",
+        "radar_pulse_14_imag",
+        "radar_pulse_15_real",
+        "radar_pulse_15_imag",
+        "radar_pulse_16_real",
+        "radar_pulse_16_imag",
+        "radar_pulse_17_real",
+        "radar_pulse_17_imag"
+      ],
+      "description": "Complex signal components for pulses 11 through 17."
+    }
+  ],
+  "reasoning": "The 34 radar pulse features are naturally grouped by pulse number ranges, each range containing both real and imaginary parts. This yields three coherent concepts, each with at least two features, satisfying the requirement for 3\u20136 concepts for a 34\u2011feature dataset.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:36:49.567805+00:00",
+  "success": true,
+  "error": null
+}

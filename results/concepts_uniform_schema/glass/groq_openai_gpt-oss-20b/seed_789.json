@@ -1,0 +1,38 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Silicate_Major_Oxides",
+      "features": [
+        "Si",
+        "Al",
+        "Na",
+        "K"
+      ],
+      "description": "Major silicate network oxides that form the glass matrix."
+    },
+    {
+      "name": "Silicate_Minor_Oxides",
+      "features": [
+        "Ca",
+        "Mg"
+      ],
+      "description": "Minor silicate oxides that modify the glass structure and properties."
+    },
+    {
+      "name": "Heavy_Metal_Oxides_and_RI",
+      "features": [
+        "Ba",
+        "Fe",
+        "RI"
+      ],
+      "description": "Heavy metal oxides influencing color and refractive index, along with the refractive index measurement."
+    }
+  ],
+  "reasoning": "The glass composition is naturally divided into silicate network components and heavy\u2011metal modifiers. The major silicate oxides (Si, Al, Na, K) dominate the glass matrix, while Ca and Mg act as minor modifiers. Ba and Fe are heavy\u2011metal oxides that affect color and optical properties, and they are grouped with RI because refractive index is directly influenced by these elements. This yields three coherent concepts, each containing at least two features, satisfying the partitioning rules.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:36:07.121420+00:00",
+  "success": true,
+  "error": null
+}

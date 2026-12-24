@@ -1,0 +1,28 @@
+{
+  "dataset": "wilt",
+  "concepts": [
+    {
+      "name": "Pan_Band_Statistical_Descriptors",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Statistical descriptors derived from the pan band, including texture (GLCM) and standard deviation."
+    },
+    {
+      "name": "Mean_Spectral_Bands",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Mean reflectance values for the green, red, and near-infrared spectral bands."
+    }
+  ],
+  "reasoning": "The dataset contains two types of features: pan-band derived statistics (GLCM_pan, SD_pan) and mean spectral band values (Mean_Green, Mean_Red, Mean_NIR). Grouping them preserves physical meaning and satisfies the requirement of at least two features per concept.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:44:17.447248+00:00",
+  "success": true,
+  "error": null
+}

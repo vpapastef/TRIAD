@@ -1,0 +1,68 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Spatial_Boundaries",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum",
+        "X_Perimeter",
+        "Y_Perimeter"
+      ],
+      "description": "Extremal coordinates and perimeters defining the object's bounding box."
+    },
+    {
+      "name": "Luminosity_Metrics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Aggregate and extreme luminosity values together with a derived luminosity index."
+    },
+    {
+      "name": "Steel_Properties",
+      "features": [
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness",
+        "Length_of_Conveyer"
+      ],
+      "description": "Physical and material characteristics of the steel plate and conveyor."
+    },
+    {
+      "name": "Shape_Edge_Indices",
+      "features": [
+        "Pixels_Areas",
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "Orientation_Index"
+      ],
+      "description": "Indices describing shape, edge density, emptiness, orientation and spatial occupancy."
+    },
+    {
+      "name": "Log_Transforms",
+      "features": [
+        "LogOfAreas",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "SigmoidOfAreas"
+      ],
+      "description": "Logarithmic and sigmoid transformed area and index features for non\u2011linear scaling."
+    }
+  ],
+  "reasoning": "The 27 features naturally split into five coherent groups: spatial boundaries, luminosity statistics, steel material attributes, shape/edge related indices, and logarithmic transformations. Each group contains at least two related features and no feature appears in more than one concept.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:00:44.834646+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Pregnancy_and_Pedigree",
+      "features": [
+        "n_pregnancies",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Number of pregnancies and genetic risk score for diabetes."
+    },
+    {
+      "name": "Glycemic_and_Insulin_Metrics",
+      "features": [
+        "glucose",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Blood glucose level, insulin concentration, and body mass index reflecting metabolic status."
+    },
+    {
+      "name": "Vital_Signs_and_Age",
+      "features": [
+        "blood_pressure",
+        "skin_thickness",
+        "age"
+      ],
+      "description": "Blood pressure, skinfold thickness, and age representing physiological and demographic factors."
+    }
+  ],
+  "reasoning": "The eight clinical variables naturally split into three coherent groups: pregnancy and hereditary risk, metabolic measurements, and basic vital signs plus age. Each group contains at least two related features, satisfying the required constraints.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:06:39.782344+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,48 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Demographic_Profile",
+      "features": [
+        "age",
+        "sex",
+        "race"
+      ],
+      "description": "Basic demographic information."
+    },
+    {
+      "name": "Socioeconomic_Status",
+      "features": [
+        "education",
+        "education_num",
+        "workclass",
+        "occupation"
+      ],
+      "description": "Indicators of socioeconomic status."
+    },
+    {
+      "name": "Personal_Life",
+      "features": [
+        "marital_status",
+        "relationship",
+        "native_country"
+      ],
+      "description": "Personal life and background."
+    },
+    {
+      "name": "Financial_Information",
+      "features": [
+        "capital_gain",
+        "capital_loss",
+        "hours_per_week"
+      ],
+      "description": "Financial data and work hours."
+    }
+  ],
+  "reasoning": "The 12 features can be grouped into 4 coherent concepts based on their physical meaning. Demographic information, socioeconomic status, personal life, and financial information are distinct areas that can help explain anomaly-detection alerts at the subsystem level.",
+  "seed": 512,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:58:57.111958+00:00",
+  "success": true,
+  "error": null
+}

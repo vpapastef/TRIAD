@@ -1,0 +1,68 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Bounding_Box",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum"
+      ],
+      "description": "Minimum and maximum coordinates defining the object's bounding rectangle."
+    },
+    {
+      "name": "Shape_Indices",
+      "features": [
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "Orientation_Index"
+      ],
+      "description": "Indices describing shape characteristics such as edges, emptiness, squareness, and orientation."
+    },
+    {
+      "name": "Luminosity_Stats",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Statistical measures of the object's luminosity distribution."
+    },
+    {
+      "name": "Material_Properties",
+      "features": [
+        "Length_of_Conveyer",
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Physical and material attributes of the conveyor and steel plate."
+    },
+    {
+      "name": "Area_and_Perimeter",
+      "features": [
+        "Pixels_Areas",
+        "X_Perimeter",
+        "Y_Perimeter",
+        "LogOfAreas",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "SigmoidOfAreas"
+      ],
+      "description": "Area and perimeter metrics, including log-transformed values and sigmoid area."
+    }
+  ],
+  "reasoning": "Grouped features into five concepts based on physical meaning: bounding box coordinates, shape indices, luminosity statistics, material properties, and area/perimeter metrics including log transforms.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:35:07.609439+00:00",
+  "success": true,
+  "error": null
+}

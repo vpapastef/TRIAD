@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Pregnancy_and_Glucose",
+      "features": [
+        "n_pregnancies",
+        "glucose"
+      ],
+      "description": "Number of pregnancies and blood glucose level, both reflecting short\u2011term metabolic stress related to pregnancy."
+    },
+    {
+      "name": "Metabolic_Measures",
+      "features": [
+        "blood_pressure",
+        "skin_thickness",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Blood pressure, skin thickness, insulin, and BMI are core indicators of insulin resistance and overall metabolic health."
+    },
+    {
+      "name": "Demographics_and_Family_History",
+      "features": [
+        "age",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Age and family diabetes pedigree function capture demographic risk and inherited susceptibility."
+    }
+  ],
+  "reasoning": "The eight features are grouped into three coherent concepts, each containing at least two features and covering reproductive history, metabolic status, and demographic/family risk.",
+  "seed": 456,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T17:16:09.582204+00:00",
+  "success": true,
+  "error": null
+}

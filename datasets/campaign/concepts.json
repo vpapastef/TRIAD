@@ -1,0 +1,44 @@
+{
+  "concepts": [
+    {
+      "name": "Client_Demographics",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Personal and demographic attributes of the client, providing a static profile."
+    },
+    {
+      "name": "Client_Financial_Status",
+      "features": [
+        "default",
+        "balance",
+        "housing",
+        "loan"
+      ],
+      "description": "Information related to the client's financial health, credit history, and existing loans."
+    },
+    {
+      "name": "Current_Campaign_Engagement",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration",
+        "campaign"
+      ],
+      "description": "Details about the client's interaction and engagement during the ongoing marketing campaign."
+    },
+    {
+      "name": "Past_Campaign_History",
+      "features": [
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Historical data concerning the client's participation and outcomes from previous marketing campaigns."
+    }
+  ]
+}

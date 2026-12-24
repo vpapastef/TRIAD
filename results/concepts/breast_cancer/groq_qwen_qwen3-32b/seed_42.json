@@ -1,0 +1,59 @@
+{
+  "dataset": "breast_cancer",
+  "concepts": [
+    {
+      "name": "Tumor_Size",
+      "features": [
+        "mean radius",
+        "radius error",
+        "worst radius",
+        "mean perimeter",
+        "perimeter error",
+        "worst perimeter",
+        "mean area",
+        "area error",
+        "worst area"
+      ],
+      "description": "Measurements of tumor size including radius, perimeter, and area with mean, error, and worst values."
+    },
+    {
+      "name": "Tumor_Texture",
+      "features": [
+        "mean texture",
+        "texture error",
+        "worst texture"
+      ],
+      "description": "Texture characteristics of the tumor with mean, error, and worst values."
+    },
+    {
+      "name": "Tumor_Shape",
+      "features": [
+        "mean smoothness",
+        "smoothness error",
+        "worst smoothness",
+        "mean compactness",
+        "compactness error",
+        "worst compactness",
+        "mean concavity",
+        "concavity error",
+        "worst concavity",
+        "mean concave points",
+        "concave points error",
+        "worst concave points",
+        "mean symmetry",
+        "symmetry error",
+        "worst symmetry",
+        "mean fractal dimension",
+        "fractal dimension error",
+        "worst fractal dimension"
+      ],
+      "description": "Shape-related features including smoothness, compactness, concavity, symmetry, and fractal dimension with mean, error, and worst values."
+    }
+  ],
+  "reasoning": "The features are grouped into three concepts based on their physical interpretation: Tumor_Size (size measurements), Tumor_Texture (texture characteristics), and Tumor_Shape (shape-related metrics). Each concept includes all three statistical variants (mean, error, worst) for their respective measurements, aligning with domain-specific tumor analysis requirements.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:01:33.898375+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Shape_Properties",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize"
+      ],
+      "description": "Basic shape properties of the gamma radiation"
+    },
+    {
+      "name": "Concentration_Measures",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Measures of concentration of the gamma radiation"
+    },
+    {
+      "name": "Asymmetry_and_Moments",
+      "features": [
+        "fAsym",
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Asymmetry and moment-based features of the gamma radiation"
+    },
+    {
+      "name": "Orientation_and_Distance",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Orientation and distance-related features of the gamma radiation"
+    }
+  ],
+  "reasoning": "The features can be grouped into four concepts based on their physical meaning: basic shape properties, concentration measures, asymmetry and moment-based features, and orientation and distance-related features.",
+  "seed": 42,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:03:42.424367+00:00",
+  "success": true,
+  "error": null
+}

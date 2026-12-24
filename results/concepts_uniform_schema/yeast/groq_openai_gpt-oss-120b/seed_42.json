@@ -1,0 +1,31 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Compartment_Activities",
+      "features": [
+        "mit",
+        "vac",
+        "nuc",
+        "pox",
+        "erl",
+        "gvh"
+      ],
+      "description": "Features describing activity or presence in specific cellular compartments such as mitochondria, vacuole, nucleus, peroxisome, and extracellular localization."
+    },
+    {
+      "name": "Functional_Tests",
+      "features": [
+        "mcg",
+        "alm"
+      ],
+      "description": "Features representing functional assay scores: McGeoch's test (mcg) and alcoholic fermentation (alm)."
+    }
+  ],
+  "reasoning": "The eight yeast features naturally split into two groups: (1) compartment\u2011related activity measures (mit, vac, nuc, pox, erl, gvh) and (2) functional assay scores (mcg, alm). This respects the rule of at least two features per concept and yields two coherent concepts suitable for explaining subsystem\u2011level anomalies.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:06:48.786677+00:00",
+  "success": true,
+  "error": null
+}

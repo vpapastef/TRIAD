@@ -1,0 +1,62 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Patient_Demographics",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "description": "Basic demographic information about the patient."
+    },
+    {
+      "name": "Thyroid_Treatment_Status",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Current or historical thyroid medication and treatment status."
+    },
+    {
+      "name": "Thyroid_Status_Queries",
+      "features": [
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Patient-reported or physician-queried thyroid status indicators."
+    },
+    {
+      "name": "Coexisting_Medical_Conditions",
+      "features": [
+        "sick",
+        "pregnant",
+        "thyroid_surgery",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Other medical conditions or states that may influence thyroid function."
+    },
+    {
+      "name": "Thyroid_Function_Lab_Results",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Quantitative laboratory measurements of thyroid hormone levels and related indices."
+    }
+  ],
+  "reasoning": "The features were grouped based on their semantic roles: demographics, treatment status, thyroid status queries, comorbidities, and lab results. Each concept captures a distinct domain aspect relevant to thyroid health analysis.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T19:53:19.384847+00:00",
+  "success": true,
+  "error": null
+}

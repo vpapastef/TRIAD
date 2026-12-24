@@ -1,0 +1,24 @@
+{
+  "source": "UCI",
+  "description": "Wine - class 3 as anomaly",
+  "anomaly_definition": "Classes [np.int64(3)] as anomalies",
+  "n_samples": 178,
+  "n_features": 13,
+  "n_anomalies": 48,
+  "anomaly_ratio": 0.2696629213483146,
+  "feature_names": [
+    "Alcohol",
+    "Malicacid",
+    "Ash",
+    "Alcalinity_of_ash",
+    "Magnesium",
+    "Total_phenols",
+    "Flavanoids",
+    "Nonflavanoid_phenols",
+    "Proanthocyanins",
+    "Color_intensity",
+    "Hue",
+    "0D280_0D315_of_diluted_wines",
+    "Proline"
+  ]
+}

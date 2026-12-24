@@ -1,0 +1,56 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex",
+        "pregnant"
+      ],
+      "description": "Basic patient demographic information."
+    },
+    {
+      "name": "Medication_and_Treatment",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment",
+        "lithium"
+      ],
+      "description": "Current or past thyroid-related medications and procedures."
+    },
+    {
+      "name": "Clinical_History_Symptoms",
+      "features": [
+        "sick",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych",
+        "query_hypothyroid",
+        "query_hyperthyroid"
+      ],
+      "description": "Reported symptoms, medical conditions, and diagnostic queries."
+    },
+    {
+      "name": "Thyroid_Lab_Results",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Laboratory measurements of thyroid function."
+    }
+  ],
+  "reasoning": "The 21 features naturally split into four coherent groups: demographics, medication/treatment history, clinical symptoms/history, and thyroid lab results. Each concept contains at least two features and no feature appears in more than one concept.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T09:51:23.770246+00:00",
+  "success": true,
+  "error": null
+}

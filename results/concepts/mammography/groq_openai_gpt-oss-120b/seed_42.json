@@ -1,0 +1,29 @@
+{
+  "dataset": "mammography",
+  "concepts": [
+    {
+      "name": "Intensity_and_Size",
+      "features": [
+        "area",
+        "gray_level",
+        "mean_square_intensity",
+        "contrast"
+      ],
+      "description": "Features describing overall intensity statistics and region size of the mammographic mass."
+    },
+    {
+      "name": "Gradient_Characteristics",
+      "features": [
+        "gradient_strength",
+        "root_gradient_strength_sq"
+      ],
+      "description": "Features capturing gradient magnitude and its derived root\u2011square measure, reflecting edge sharpness."
+    }
+  ],
+  "reasoning": "The six features naturally split into two semantic groups: one describing intensity and size (area, gray_level, mean_square_intensity, contrast) and another describing gradient information (gradient_strength, root_gradient_strength_sq). This respects the rule of at least two features per concept and uses all features exactly once.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:05:14.480909+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,68 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Spatial_Bounds",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum",
+        "Length_of_Conveyer"
+      ],
+      "description": "Extremal coordinate limits and conveyor length defining the spatial extent of the inspected area."
+    },
+    {
+      "name": "Geometry_Metrics",
+      "features": [
+        "Pixels_Areas",
+        "X_Perimeter",
+        "Y_Perimeter",
+        "LogOfAreas",
+        "SigmoidOfAreas"
+      ],
+      "description": "Area and perimeter related measurements derived from pixel geometry."
+    },
+    {
+      "name": "Luminosity_Stats",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index"
+      ],
+      "description": "Aggregated and extreme luminosity values plus a derived luminosity index."
+    },
+    {
+      "name": "Steel_Properties",
+      "features": [
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Material type identifiers and plate thickness for the steel being inspected."
+    },
+    {
+      "name": "Shape_Indices",
+      "features": [
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "Orientation_Index"
+      ],
+      "description": "Various derived indices describing edges, emptiness, shape regularity, orientation, and logarithmic transformations."
+    }
+  ],
+  "reasoning": "The 27 features naturally split into five coherent groups: spatial extents and conveyor length, geometric area/perimeter metrics, luminosity statistics, steel material properties, and a collection of shape\u2011related indices. Each concept contains at least two features and together they cover the entire feature set without overlap.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:00:51.893051+00:00",
+  "success": true,
+  "error": null
+}

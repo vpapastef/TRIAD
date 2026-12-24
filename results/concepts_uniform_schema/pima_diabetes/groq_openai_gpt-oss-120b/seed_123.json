@@ -1,0 +1,31 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Risk_Factors",
+      "features": [
+        "n_pregnancies",
+        "age",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Patient demographic and hereditary risk indicators."
+    },
+    {
+      "name": "Physiological_Measures",
+      "features": [
+        "glucose",
+        "blood_pressure",
+        "skin_thickness",
+        "insulin",
+        "bmi"
+      ],
+      "description": "Clinical measurements related to glucose metabolism and body composition."
+    }
+  ],
+  "reasoning": "The eight variables naturally split into two domains: risk-factor attributes (age, number of pregnancies, and pedigree function) and direct physiological measurements (glucose, blood pressure, skin thickness, insulin, BMI). Each concept contains at least two features and together cover all features.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:04:38.090900+00:00",
+  "success": true,
+  "error": null
+}

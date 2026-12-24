@@ -1,0 +1,51 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Letter_Bounding_Box",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high"
+      ],
+      "description": "Measurements of the letter's bounding box."
+    },
+    {
+      "name": "Letter_Pixel_Statistics",
+      "features": [
+        "onpix",
+        "x-bar",
+        "y-bar",
+        "x2bar",
+        "y2bar",
+        "xybar"
+      ],
+      "description": "Pixel statistics of the letter."
+    },
+    {
+      "name": "Letter_Moment_Statistics",
+      "features": [
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Moment statistics of the letter."
+    },
+    {
+      "name": "Letter_Edge_Features",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Features of the letter's edges."
+    }
+  ],
+  "reasoning": "The 16 features can be grouped into 4 concepts based on their physical meaning. Bounding box measurements are grouped together, followed by pixel statistics, moment statistics, and edge features.",
+  "seed": 123,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:02:34.668839+00:00",
+  "success": true,
+  "error": null
+}

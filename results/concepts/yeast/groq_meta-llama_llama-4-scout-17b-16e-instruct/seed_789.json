@@ -1,0 +1,31 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Gene_Expression",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm",
+        "mit",
+        "erl"
+      ],
+      "description": "Measurements related to gene expression."
+    },
+    {
+      "name": "Vacuole_Characteristics",
+      "features": [
+        "pox",
+        "vac",
+        "nuc"
+      ],
+      "description": "Measurements related to vacuole characteristics."
+    }
+  ],
+  "reasoning": "The eight features can be grouped into two semantically coherent concepts. Gene Expression includes features likely related to gene expression levels (mcg, gvh, alm, mit, erl), while Vacuole Characteristics groups features related to vacuole traits (pox, vac, nuc).",
+  "seed": 789,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:14:33.182343+00:00",
+  "success": true,
+  "error": null
+}

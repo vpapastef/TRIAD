@@ -1,0 +1,59 @@
+{
+  "dataset": "breast_cancer",
+  "concepts": [
+    {
+      "name": "Mean_Measures",
+      "features": [
+        "mean radius",
+        "mean texture",
+        "mean perimeter",
+        "mean area",
+        "mean smoothness",
+        "mean compactness",
+        "mean concavity",
+        "mean concave points",
+        "mean symmetry",
+        "mean fractal dimension"
+      ],
+      "description": "Average values of tumor characteristics across the cell nuclei."
+    },
+    {
+      "name": "Error_Measures",
+      "features": [
+        "radius error",
+        "texture error",
+        "perimeter error",
+        "area error",
+        "smoothness error",
+        "compactness error",
+        "concavity error",
+        "concave points error",
+        "symmetry error",
+        "fractal dimension error"
+      ],
+      "description": "Standard error estimates for each measured tumor characteristic."
+    },
+    {
+      "name": "Worst_Measures",
+      "features": [
+        "worst radius",
+        "worst texture",
+        "worst perimeter",
+        "worst area",
+        "worst smoothness",
+        "worst compactness",
+        "worst concavity",
+        "worst concave points",
+        "worst symmetry",
+        "worst fractal dimension"
+      ],
+      "description": "Maximum (worst-case) values of tumor characteristics observed in the sample."
+    }
+  ],
+  "reasoning": "The 30 features naturally split into three physical groups: mean values, measurement errors, and worst (maximum) values. Each group contains ten related features, satisfying the requirement for at least two features per concept and covering all features exactly once.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T09:59:21.778681+00:00",
+  "success": true,
+  "error": null
+}

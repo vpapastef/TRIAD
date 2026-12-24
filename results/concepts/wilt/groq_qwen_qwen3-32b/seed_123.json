@@ -1,0 +1,28 @@
+{
+  "dataset": "wilt",
+  "concepts": [
+    {
+      "name": "Pan_Texture_Variability",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "Texture and variability metrics from the panchromatic band."
+    },
+    {
+      "name": "Spectral_Means",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "Average intensity values across green, red, and near-infrared spectral bands."
+    }
+  ],
+  "reasoning": "GLCM_pan and SD_pan describe texture and variability in the panchromatic band, forming a coherent concept. The three mean features represent spectral intensity averages across distinct wavelength bands, grouping naturally as spectral measurements.",
+  "seed": 123,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:28:39.730912+00:00",
+  "success": true,
+  "error": null
+}

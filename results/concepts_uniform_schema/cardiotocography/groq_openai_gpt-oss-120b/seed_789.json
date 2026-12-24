@@ -1,0 +1,62 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Baseline_Variability",
+      "features": [
+        "LB",
+        "DS",
+        "DP"
+      ],
+      "description": "Baseline fetal heart rate and its short- and long-term variability measures."
+    },
+    {
+      "name": "Accelerations",
+      "features": [
+        "AC",
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Counts and variability metrics of fetal heart rate accelerations."
+    },
+    {
+      "name": "Decelerations_Uterine",
+      "features": [
+        "DL",
+        "UC"
+      ],
+      "description": "Deceleration events and uterine contraction information, which are physiologically linked."
+    },
+    {
+      "name": "Fetal_Movement_SignalQuality",
+      "features": [
+        "FM",
+        "Width",
+        "Nzeros"
+      ],
+      "description": "Fetal movement counts and basic signal quality indicators such as signal width and zero crossings."
+    },
+    {
+      "name": "Statistical_Summary",
+      "features": [
+        "Min",
+        "Max",
+        "Nmax",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+      ],
+      "description": "Overall statistical descriptors of the CTG signal distribution."
+    }
+  ],
+  "reasoning": "The 21 CTG features naturally split into five coherent groups: baseline and variability of heart rate, acceleration metrics, deceleration and uterine contraction data, fetal movement together with basic signal-quality measures, and a set of generic statistical summaries. Each group contains at least two features and together they cover all features without overlap.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:00:21.188718+00:00",
+  "success": true,
+  "error": null
+}

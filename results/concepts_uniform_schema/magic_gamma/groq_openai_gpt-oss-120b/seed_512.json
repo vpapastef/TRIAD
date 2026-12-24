@@ -1,0 +1,39 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Size_and_Shape",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize",
+        "fDist"
+      ],
+      "description": "Linear dimensions and overall size of the object."
+    },
+    {
+      "name": "Concentration",
+      "features": [
+        "fConc",
+        "fConc1"
+      ],
+      "description": "Measures of concentration or density."
+    },
+    {
+      "name": "Asymmetry_and_Moments",
+      "features": [
+        "fAsym",
+        "fM3Long",
+        "fM3Trans",
+        "fAlpha"
+      ],
+      "description": "Shape asymmetry, third-order moments and orientation angle."
+    }
+  ],
+  "reasoning": "The ten features naturally split into three coherent groups: geometric size descriptors, concentration metrics, and asymmetry/moment descriptors. Each concept contains at least two features and together they cover all features without overlap.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-08-25T10:03:50.118147+00:00",
+  "success": true,
+  "error": null
+}

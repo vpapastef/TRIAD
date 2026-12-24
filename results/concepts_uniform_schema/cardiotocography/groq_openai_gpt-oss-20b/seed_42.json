@@ -1,0 +1,56 @@
+{
+  "dataset": "cardiotocography",
+  "concepts": [
+    {
+      "name": "Baseline_and_Counts",
+      "features": [
+        "LB",
+        "AC",
+        "FM",
+        "UC"
+      ],
+      "description": "Baseline heart rate and count-based features such as accelerations, fetal movements, and uterine contractions."
+    },
+    {
+      "name": "Duration_Features",
+      "features": [
+        "DL",
+        "DS",
+        "DP"
+      ],
+      "description": "Duration-related features capturing lengths of various events."
+    },
+    {
+      "name": "Average_and_Maximum_Values",
+      "features": [
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV"
+      ],
+      "description": "Average and maximum values of specific fetal heart rate metrics."
+    },
+    {
+      "name": "Statistical_Summary",
+      "features": [
+        "Mean",
+        "Median",
+        "Variance",
+        "Mode",
+        "Min",
+        "Max",
+        "Width",
+        "Nzeros",
+        "Nmax",
+        "Tendency"
+      ],
+      "description": "General statistical descriptors of the fetal heart rate signal."
+    }
+  ],
+  "reasoning": "Grouped features by their physical meaning: baseline and counts, durations, average/max values, and overall statistical summary, ensuring each concept has at least two features and all 21 features are covered.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-09-01T09:08:56.825194+00:00",
+  "success": true,
+  "error": null
+}

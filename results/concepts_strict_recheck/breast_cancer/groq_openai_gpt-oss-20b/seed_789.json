@@ -1,0 +1,59 @@
+{
+  "dataset": "breast_cancer",
+  "concepts": [
+    {
+      "name": "Size_Measures",
+      "features": [
+        "mean radius",
+        "mean perimeter",
+        "mean area",
+        "radius error",
+        "perimeter error",
+        "area error",
+        "worst radius",
+        "worst perimeter",
+        "worst area"
+      ],
+      "description": "Size-related measurements of the tumor, including radius, perimeter, and area along with their errors and worst-case values."
+    },
+    {
+      "name": "Texture_Measures",
+      "features": [
+        "mean texture",
+        "texture error",
+        "worst texture"
+      ],
+      "description": "Texture characteristics of the tumor and their associated errors and worst-case values."
+    },
+    {
+      "name": "Shape_Measures",
+      "features": [
+        "mean smoothness",
+        "mean compactness",
+        "mean concavity",
+        "mean concave points",
+        "mean symmetry",
+        "mean fractal dimension",
+        "smoothness error",
+        "compactness error",
+        "concavity error",
+        "concave points error",
+        "symmetry error",
+        "fractal dimension error",
+        "worst smoothness",
+        "worst compactness",
+        "worst concavity",
+        "worst concave points",
+        "worst symmetry",
+        "worst fractal dimension"
+      ],
+      "description": "Shape-related features describing smoothness, compactness, concavity, concave points, symmetry, and fractal dimension, including errors and worst-case values."
+    }
+  ],
+  "reasoning": "The 30 features are grouped into three coherent concepts: Size_Measures, Texture_Measures, and Shape_Measures. Each concept contains at least two features and captures a distinct physical domain of the tumor, facilitating subsystem-level anomaly explanations.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T20:07:03.183575+00:00",
+  "success": true,
+  "error": null
+}

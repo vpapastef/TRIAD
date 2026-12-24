@@ -1,0 +1,54 @@
+{
+  "dataset": "census",
+  "concepts": [
+    {
+      "name": "Education_Level",
+      "features": [
+        "education",
+        "education_num"
+      ],
+      "description": "Quantitative and categorical measures of educational attainment."
+    },
+    {
+      "name": "Employment_Profile",
+      "features": [
+        "workclass",
+        "occupation",
+        "hours_per_week"
+      ],
+      "description": "Work-related categories including job type, role, and weekly work hours."
+    },
+    {
+      "name": "Marital_Relationship_Status",
+      "features": [
+        "marital_status",
+        "relationship",
+        "sex"
+      ],
+      "description": "Marital status, family relationship roles, and gender."
+    },
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "race",
+        "native_country"
+      ],
+      "description": "Core demographic attributes including age, race, and country of origin."
+    },
+    {
+      "name": "Financial_Gains_Losses",
+      "features": [
+        "capital_gain",
+        "capital_loss"
+      ],
+      "description": "Capital asset gains and losses from investments or property."
+    }
+  ],
+  "reasoning": "Grouped features by domain coherence: education metrics form one concept, work-related attributes another, marital/relationship/gender as a third, demographics as a fourth, and financial capital movements as a fifth. All features are included once with no singletons.",
+  "seed": 456,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:04:56.377651+00:00",
+  "success": true,
+  "error": null
+}

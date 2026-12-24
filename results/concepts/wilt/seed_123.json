@@ -1,0 +1,26 @@
+{
+  "dataset": "wilt",
+  "seed": 123,
+  "concepts": [
+    {
+      "name": "Spectral_Band_Intensities",
+      "features": [
+        "Mean_Green",
+        "Mean_Red",
+        "Mean_NIR"
+      ],
+      "description": "These features represent the average pixel intensity or reflectance values across different spectral bands (Green, Red, Near-Infrared). Anomalies in this concept would indicate unusual color or spectral signatures of the observed entity."
+    },
+    {
+      "name": "Panchromatic_Image_Characteristics",
+      "features": [
+        "GLCM_pan",
+        "SD_pan"
+      ],
+      "description": "These features describe various characteristics derived from the panchromatic image band, including texture (GLCM) and variability (Standard Deviation). Anomalies here would suggest unusual textural patterns or overall brightness variation in the panchromatic image."
+    }
+  ],
+  "reasoning": "The features were grouped into two semantic concepts. 'Spectral_Band_Intensities' groups the mean values from distinct spectral bands (Green, Red, NIR), which collectively describe the spectral signature of the observed area. 'Panchromatic_Image_Characteristics' groups features derived from the panchromatic band, specifically a texture measure (GLCM) and a variability measure (SD), which together characterize the texture and overall variation within the panchromatic image. This grouping ensures each concept has at least two features and all features are assigned, focusing on their domain meaning related to image properties rather than statistical suffixes.",
+  "model": "gemini-2.5-flash",
+  "generated_at": "2026-02-08T21:00:41.072423+00:00"
+}

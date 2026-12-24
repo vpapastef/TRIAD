@@ -1,0 +1,48 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Alcohol_and_Malic_Acid",
+      "features": [
+        "Alcohol",
+        "Malicacid"
+      ],
+      "description": "Measures of alcohol content and malic acid concentration."
+    },
+    {
+      "name": "Mineral_and_Ash",
+      "features": [
+        "Ash",
+        "Alcalinity_of_ash",
+        "Magnesium",
+        "Proline"
+      ],
+      "description": "Mineral content and ash-related properties of the wine."
+    },
+    {
+      "name": "Phenolic_Compounds",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Various phenolic compounds contributing to wine quality."
+    },
+    {
+      "name": "Color_and_Hue",
+      "features": [
+        "Color_intensity",
+        "Hue",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Color characteristics measured by intensity, hue, and absorbance."
+    }
+  ],
+  "reasoning": "The 13 features are grouped into four coherent chemical categories: alcohol/malic acid, minerals/ash, phenolic compounds, and color metrics, each containing at least two related attributes.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:44:48.203374+00:00",
+  "success": true,
+  "error": null
+}

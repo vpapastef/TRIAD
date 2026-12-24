@@ -1,0 +1,62 @@
+{
+  "dataset": "fault",
+  "concepts": [
+    {
+      "name": "Geometry_And_Size",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum",
+        "Pixels_Areas",
+        "X_Perimeter",
+        "Y_Perimeter",
+        "Length_of_Conveyer"
+      ],
+      "description": "Measurements of the fault's geometry and size."
+    },
+    {
+      "name": "Luminosity_Characteristics",
+      "features": [
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Luminosity_Index",
+        "SigmoidOfAreas",
+        "LogOfAreas"
+      ],
+      "description": "Luminosity characteristics of the fault."
+    },
+    {
+      "name": "Steel_And_Thickness",
+      "features": [
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness"
+      ],
+      "description": "Information about the type of steel and plate thickness."
+    },
+    {
+      "name": "Indices_And_Shape",
+      "features": [
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "Orientation_Index"
+      ],
+      "description": "Indices describing the shape and location of the fault."
+    }
+  ],
+  "reasoning": "The 26 features were grouped into 4 concepts based on their physical or domain meaning. The first concept contains measurements of geometry and size, the second luminosity characteristics, the third steel and thickness information, and the fourth indices describing shape and location.",
+  "seed": 456,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T19:59:56.011065+00:00",
+  "success": true,
+  "error": null
+}

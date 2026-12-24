@@ -1,0 +1,44 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Control_Commands",
+      "features": [
+        "time_stamp",
+        "radiator_flow_cmd",
+        "freon_flow_cmd"
+      ],
+      "description": "Command signals for flow control and their timestamp."
+    },
+    {
+      "name": "Flow_Rates",
+      "features": [
+        "radiator_flow_rate",
+        "freon_flow_rate"
+      ],
+      "description": "Measured flow rates for radiator and freon circuits."
+    },
+    {
+      "name": "Evap_Temperatures",
+      "features": [
+        "radiator_evap_temp",
+        "freon_evap_temp"
+      ],
+      "description": "Evaporation temperatures for radiator and freon."
+    },
+    {
+      "name": "Cond_Temperatures",
+      "features": [
+        "radiator_cond_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Condensation temperatures for radiator and freon."
+    }
+  ],
+  "reasoning": "The features naturally split into command signals (including the timestamp), flow rate measurements, evaporation temperature measurements, and condensation temperature measurements, yielding four coherent concepts each with at least two features.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:07:23.199031+00:00",
+  "success": true,
+  "error": null
+}

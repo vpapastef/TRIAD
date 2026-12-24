@@ -1,0 +1,54 @@
+{
+  "dataset": "wine",
+  "concepts": [
+    {
+      "name": "Alcohol_and_Malic_Acid",
+      "features": [
+        "Alcohol",
+        "Malicacid"
+      ],
+      "description": "Alcoholic content and primary acid component of wine."
+    },
+    {
+      "name": "Ash_and_Alkalinity",
+      "features": [
+        "Ash",
+        "Alcalinity_of_ash"
+      ],
+      "description": "Mineral ash content and its alkalinity."
+    },
+    {
+      "name": "Color_and_Hue",
+      "features": [
+        "Color_intensity",
+        "Hue"
+      ],
+      "description": "Color intensity and hue angle describing wine color."
+    },
+    {
+      "name": "Phenolic_Compounds",
+      "features": [
+        "Total_phenols",
+        "Flavanoids",
+        "Nonflavanoid_phenols",
+        "Proanthocyanins"
+      ],
+      "description": "Total phenolic content and specific phenolic subgroups."
+    },
+    {
+      "name": "Mineral_and_Spectral",
+      "features": [
+        "Magnesium",
+        "Proline",
+        "0D280_0D315_of_diluted_wines"
+      ],
+      "description": "Mineral magnesium, amino acid proline, and spectral absorbance at 280-315 nm."
+    }
+  ],
+  "reasoning": "Grouped features by chemical and physical properties: alcohol and acid, ash and alkalinity, color metrics, phenolic compounds, and a mixed group of mineral, amino acid, and spectral measurement.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:44:34.545263+00:00",
+  "success": true,
+  "error": null
+}

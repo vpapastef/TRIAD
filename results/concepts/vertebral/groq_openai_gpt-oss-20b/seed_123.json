@@ -1,0 +1,35 @@
+{
+  "dataset": "vertebral",
+  "concepts": [
+    {
+      "name": "Pelvic_Orientation",
+      "features": [
+        "pelvic_incidence",
+        "pelvic_tilt"
+      ],
+      "description": "Orientation metrics of the pelvis."
+    },
+    {
+      "name": "Pelvic_Size_and_Spondylolisthesis",
+      "features": [
+        "pelvic_radius",
+        "degree_spondylolisthesis"
+      ],
+      "description": "Pelvic size and vertebral slip measurement."
+    },
+    {
+      "name": "Spinal_Curvature",
+      "features": [
+        "sacral_slope",
+        "lumbar_lordosis_angle"
+      ],
+      "description": "Curvature metrics of the sacrum and lumbar spine."
+    }
+  ],
+  "reasoning": "The six features are grouped into three concepts, each containing two related measurements: pelvic orientation, pelvic size with spondylolisthesis, and spinal curvature.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T12:57:36.916309+00:00",
+  "success": true,
+  "error": null
+}

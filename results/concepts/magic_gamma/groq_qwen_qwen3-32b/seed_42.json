@@ -1,0 +1,45 @@
+{
+  "dataset": "magic_gamma",
+  "concepts": [
+    {
+      "name": "Geometric_Measurements",
+      "features": [
+        "fLength",
+        "fWidth",
+        "fSize"
+      ],
+      "description": "Basic dimensional measurements of the particle track or event shape."
+    },
+    {
+      "name": "Shape_Characteristics",
+      "features": [
+        "fConc",
+        "fConc1",
+        "fAsym"
+      ],
+      "description": "Features describing concavity and asymmetry of the particle distribution."
+    },
+    {
+      "name": "Third_Moment_Parameters",
+      "features": [
+        "fM3Long",
+        "fM3Trans"
+      ],
+      "description": "Third-moment (skewness-like) parameters along longitudinal and transverse axes."
+    },
+    {
+      "name": "Distribution_Parameters",
+      "features": [
+        "fAlpha",
+        "fDist"
+      ],
+      "description": "Parameters characterizing the statistical distribution of the event features."
+    }
+  ],
+  "reasoning": "Grouped by physical interpretation: geometric dimensions (length/width/size), shape properties (concavity/asymmetry), directional third-moment parameters, and distributional characteristics (alpha/distance). All features are assigned to concepts with \u22652 members, avoiding singleton groups.",
+  "seed": 42,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:13:02.660834+00:00",
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,32 @@
+{
+  "dataset": "glass",
+  "concepts": [
+    {
+      "name": "Glass_Refractive_Index_and_Metals",
+      "features": [
+        "RI",
+        "Na",
+        "Mg",
+        "Al",
+        "Fe"
+      ],
+      "description": "Refractive index and metallic element composition."
+    },
+    {
+      "name": "Glass_Silica_and_Alkaline_Earth_Metals",
+      "features": [
+        "Si",
+        "K",
+        "Ca",
+        "Ba"
+      ],
+      "description": "Silica and alkaline earth metal composition."
+    }
+  ],
+  "reasoning": "Grouped features by their apparent physical or chemical categories in glass composition analysis.",
+  "seed": 123,
+  "model": "groq:meta-llama/llama-4-scout-17b-16e-instruct",
+  "generated_at": "2026-04-21T20:00:35.022842+00:00",
+  "success": true,
+  "error": null
+}

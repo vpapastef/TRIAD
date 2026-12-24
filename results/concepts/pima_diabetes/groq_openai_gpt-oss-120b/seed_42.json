@@ -1,0 +1,37 @@
+{
+  "dataset": "pima_diabetes",
+  "concepts": [
+    {
+      "name": "Patient_Demographics",
+      "features": [
+        "age",
+        "n_pregnancies"
+      ],
+      "description": "Basic demographic and reproductive history of the patient."
+    },
+    {
+      "name": "Vital_Signs",
+      "features": [
+        "blood_pressure",
+        "skin_thickness",
+        "bmi"
+      ],
+      "description": "Physical examination measurements indicating cardiovascular and body composition status."
+    },
+    {
+      "name": "Metabolic_Markers",
+      "features": [
+        "glucose",
+        "insulin",
+        "diabetes_pedigree_function"
+      ],
+      "description": "Laboratory and derived indicators of glucose metabolism and diabetes risk."
+    }
+  ],
+  "reasoning": "The eight features naturally split into three coherent groups: demographics (age and pregnancy count), vital signs (blood pressure, skin thickness, BMI) representing physical health, and metabolic markers (glucose, insulin, diabetes pedigree function) that directly reflect glucose metabolism and diabetes risk.",
+  "seed": 42,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T20:06:25.509174+00:00",
+  "success": true,
+  "error": null
+}

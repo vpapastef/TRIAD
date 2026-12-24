@@ -1,0 +1,44 @@
+{
+  "dataset": "shuttle",
+  "concepts": [
+    {
+      "name": "Radiator_Flow_and_Timestamp",
+      "features": [
+        "radiator_flow_cmd",
+        "radiator_flow_rate",
+        "time_stamp"
+      ],
+      "description": "Radiator flow command and rate measurements along with the timestamp."
+    },
+    {
+      "name": "Freon_Flow",
+      "features": [
+        "freon_flow_cmd",
+        "freon_flow_rate"
+      ],
+      "description": "Freon flow command and rate measurements."
+    },
+    {
+      "name": "Radiator_Temperatures",
+      "features": [
+        "radiator_evap_temp",
+        "radiator_cond_temp"
+      ],
+      "description": "Radiator evaporator and condenser temperature readings."
+    },
+    {
+      "name": "Freon_Temperatures",
+      "features": [
+        "freon_evap_temp",
+        "freon_cond_temp"
+      ],
+      "description": "Freon evaporator and condenser temperature readings."
+    }
+  ],
+  "reasoning": "The nine features are grouped into four coherent concepts: radiator flow and timestamp, freon flow, radiator temperatures, and freon temperatures. Each concept contains at least two features and covers a distinct physical subsystem.",
+  "seed": 123,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-04-23T10:37:42.836034+00:00",
+  "success": true,
+  "error": null
+}

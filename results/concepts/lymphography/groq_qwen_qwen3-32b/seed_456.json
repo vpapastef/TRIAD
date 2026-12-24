@@ -1,0 +1,54 @@
+{
+  "dataset": "lymphography",
+  "concepts": [
+    {
+      "name": "Lymphatic_Flow_Blockage",
+      "features": [
+        "lymphatics",
+        "block of affere",
+        "bl. of lymph. c",
+        "bl. of lymph. s",
+        "by pass",
+        "extravasates"
+      ],
+      "description": "Features describing lymphatic flow obstruction patterns and bypass mechanisms."
+    },
+    {
+      "name": "Lymph_Node_Size_Changes",
+      "features": [
+        "lym.nodes dimin",
+        "lym.nodes enlar",
+        "changes in lym"
+      ],
+      "description": "Measurements of lymph node size reduction/enlargement and associated changes."
+    },
+    {
+      "name": "Node_Structural_Anomalies",
+      "features": [
+        "defect in node",
+        "changes in node",
+        "changes in node.1",
+        "changes in stru",
+        "special forms",
+        "dislocation of",
+        "exclusion of no",
+        "no. of nodes in"
+      ],
+      "description": "Structural abnormalities, dislocations, and quantitative assessments of lymph nodes."
+    },
+    {
+      "name": "Regeneration_Uptake_Processes",
+      "features": [
+        "regeneration of",
+        "early uptake in"
+      ],
+      "description": "Biological processes related to lymphatic regeneration and uptake dynamics."
+    }
+  ],
+  "reasoning": "Grouped by lymphatic system subsystems: flow/blockage (6 features), node size (3), structural anomalies (8), and regeneration/uptake (2). All singleton features were merged into semantically adjacent concepts to meet the 2-feature minimum.",
+  "seed": 456,
+  "model": "groq:qwen/qwen3-32b",
+  "generated_at": "2026-04-21T20:12:39.621662+00:00",
+  "success": true,
+  "error": null
+}

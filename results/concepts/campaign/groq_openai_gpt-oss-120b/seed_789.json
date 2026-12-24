@@ -1,0 +1,45 @@
+{
+  "dataset": "campaign",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "job",
+        "marital",
+        "education"
+      ],
+      "description": "Client demographic information."
+    },
+    {
+      "name": "Financial_Status",
+      "features": [
+        "balance",
+        "housing",
+        "loan",
+        "default"
+      ],
+      "description": "Client financial status and credit attributes."
+    },
+    {
+      "name": "Campaign_Details",
+      "features": [
+        "contact",
+        "day",
+        "month",
+        "duration",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+      ],
+      "description": "Details of the marketing contact and campaign outcomes."
+    }
+  ],
+  "reasoning": "The 16 features naturally split into three semantic groups: demographic attributes (age, job, marital, education), financial attributes (balance, housing, loan, default), and campaign/contact attributes (contact, day, month, duration, campaign, pdays, previous, poutcome). Each group contains at least two features and together they cover all features without overlap, providing clear concepts for anomaly\u2011detection explanations.",
+  "seed": 789,
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-04-21T19:58:41.878499+00:00",
+  "success": true,
+  "error": null
+}

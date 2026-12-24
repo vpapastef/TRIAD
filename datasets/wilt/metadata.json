@@ -1,0 +1,15 @@
+{
+  "source": "UCI/ADBench",
+  "description": "Wilt Detection - diseased trees as anomaly",
+  "n_samples": 4839,
+  "n_features": 5,
+  "n_anomalies": 261,
+  "anomaly_ratio": 0.05393676379417235,
+  "feature_names": [
+    "GLCM_pan",
+    "Mean_Green",
+    "Mean_Red",
+    "Mean_NIR",
+    "SD_pan"
+  ]
+}

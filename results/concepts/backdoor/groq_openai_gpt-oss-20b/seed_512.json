@@ -1,0 +1,84 @@
+{
+  "dataset": "backdoor",
+  "concepts": [
+    {
+      "name": "Connection_Identifiers",
+      "features": [
+        "dur",
+        "proto",
+        "service",
+        "state",
+        "ct_srv_src",
+        "ct_srv_dst",
+        "ct_src_ltm",
+        "ct_dst_ltm",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "ct_state_ttl",
+        "is_ftp_login",
+        "ct_ftp_cmd",
+        "ct_flw_http_mthd",
+        "is_sm_ips_ports"
+      ],
+      "description": "Metadata describing the connection context, including protocol, service, state, duration, and various CT fields and FTP flags."
+    },
+    {
+      "name": "Packet_Statistics",
+      "features": [
+        "spkts",
+        "dpkts",
+        "sinpkt",
+        "dinpkt",
+        "sbytes",
+        "dbytes"
+      ],
+      "description": "Counts and byte totals for source and destination packets."
+    },
+    {
+      "name": "Traffic_Rate_and_Load",
+      "features": [
+        "rate",
+        "sload",
+        "dload",
+        "smean",
+        "dmean",
+        "sttl",
+        "dttl",
+        "swin",
+        "dwin",
+        "stcpb",
+        "dtcpb",
+        "tcprtt",
+        "synack",
+        "ackdat"
+      ],
+      "description": "Metrics related to traffic rate, load, mean values, TTL, window sizes, TCP flags, RTT, and ACK data."
+    },
+    {
+      "name": "Loss_and_Jitter",
+      "features": [
+        "sloss",
+        "dloss",
+        "sjit",
+        "djit"
+      ],
+      "description": "Packet loss and jitter measurements for source and destination."
+    },
+    {
+      "name": "Application_Payload",
+      "features": [
+        "trans_depth",
+        "response_body_len"
+      ],
+      "description": "Depth of the transaction and length of the response body."
+    }
+  ],
+  "reasoning": "The 42 features are grouped into five coherent concepts: Connection_Identifiers (protocol, service, state, duration, CT fields, FTP flags), Packet_Statistics (packet counts and byte totals), Traffic_Rate_and_Load (rate, load, mean, TTL, window, TCP flags, RTT, SYN/ACK, ACK data), Loss_and_Jitter (packet loss and jitter), and Application_Payload (transaction depth and response body length). Each concept contains at least two features and covers a distinct aspect of the network connection.",
+  "seed": 512,
+  "model": "openrouter:openai/gpt-oss-20b",
+  "generated_at": "2026-08-31T17:29:51.367539+00:00",
+  "success": true,
+  "error": null,
+  "provider": "Groq"
+}

@@ -1,0 +1,56 @@
+{
+  "dataset": "annthyroid",
+  "concepts": [
+    {
+      "name": "Demographics",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "description": "Basic demographic information about the patient."
+    },
+    {
+      "name": "Thyroid_Treatment",
+      "features": [
+        "on_thyroxine",
+        "query_on_thyroxine",
+        "on_antithyroid_medication",
+        "thyroid_surgery",
+        "I131_treatment"
+      ],
+      "description": "Features related to the treatment of thyroid conditions."
+    },
+    {
+      "name": "Thyroid_Function",
+      "features": [
+        "TSH",
+        "T3",
+        "TT4",
+        "T4U",
+        "FTI"
+      ],
+      "description": "Measurements of thyroid function through various tests."
+    },
+    {
+      "name": "Medical_History",
+      "features": [
+        "sick",
+        "pregnant",
+        "query_hypothyroid",
+        "query_hyperthyroid",
+        "lithium",
+        "goitre",
+        "tumor",
+        "hypopituitary",
+        "psych"
+      ],
+      "description": "Features related to the patient's medical history and current health status."
+    }
+  ],
+  "reasoning": "The features were grouped based on their relevance to different aspects of thyroid health and patient information. Demographics includes basic patient information, Thyroid_Treatment encompasses features related to the management of thyroid conditions, Thyroid_Function includes measurements of thyroid activity, and Medical_History covers a range of health-related factors that could influence thyroid health.",
+  "seed": 42,
+  "model": "groq:llama-3.3-70b-versatile",
+  "generated_at": "2026-04-21T19:53:06.712071+00:00",
+  "success": true,
+  "error": null
+}

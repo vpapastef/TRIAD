@@ -1,0 +1,57 @@
+{
+  "dataset": "letter",
+  "concepts": [
+    {
+      "name": "Bounding_Box_and_Pixel_Count",
+      "features": [
+        "x-box",
+        "y-box",
+        "width",
+        "high",
+        "onpix"
+      ],
+      "description": "Bounding box coordinates, dimensions, and pixel count of the letter image."
+    },
+    {
+      "name": "Center_of_Mass",
+      "features": [
+        "x-bar",
+        "y-bar"
+      ],
+      "description": "Center of mass coordinates of the letter pixels."
+    },
+    {
+      "name": "Second_Moments",
+      "features": [
+        "x2bar",
+        "y2bar",
+        "xybar"
+      ],
+      "description": "Second-order spatial moments capturing shape spread."
+    },
+    {
+      "name": "Third_Moments",
+      "features": [
+        "x2ybr",
+        "xy2br"
+      ],
+      "description": "Third-order spatial moments capturing shape asymmetry."
+    },
+    {
+      "name": "Edge_Features",
+      "features": [
+        "x-ege",
+        "xegvy",
+        "y-ege",
+        "yegvx"
+      ],
+      "description": "Edge-based features derived from pixel gradients along x and y axes."
+    }
+  ],
+  "reasoning": "Grouped features by their physical meaning: bounding box and pixel count together describe the overall size and occupancy; center of mass captures the centroid; second and third moments describe shape spread and asymmetry; edge features capture gradient information. Each concept contains at least two features and all 16 features are assigned exactly once.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:37:35.386441+00:00",
+  "success": true,
+  "error": null
+}

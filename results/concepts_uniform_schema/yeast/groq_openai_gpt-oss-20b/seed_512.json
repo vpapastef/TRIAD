@@ -1,0 +1,37 @@
+{
+  "dataset": "yeast",
+  "concepts": [
+    {
+      "name": "Nucleus_and_Mitochondria",
+      "features": [
+        "nuc",
+        "mit"
+      ],
+      "description": "Expression levels related to the nucleus and mitochondria, key organelles for genetic and metabolic regulation."
+    },
+    {
+      "name": "ER_Pox_Vacuole",
+      "features": [
+        "erl",
+        "pox",
+        "vac"
+      ],
+      "description": "Expression levels of the endoplasmic reticulum, peroxisome, and vacuole, involved in protein processing, lipid metabolism, and storage."
+    },
+    {
+      "name": "Metabolic_Compartment",
+      "features": [
+        "mcg",
+        "gvh",
+        "alm"
+      ],
+      "description": "Expression levels of genes associated with metabolic pathways and cellular energy production."
+    }
+  ],
+  "reasoning": "The eight yeast features are grouped by subcellular organelle and metabolic function. Two features (nuc, mit) form a concept for nucleus and mitochondria. Three features (erl, pox, vac) form a concept for ER, peroxisome, and vacuole. The remaining three (mcg, gvh, alm) represent metabolic processes. All concepts contain at least two features and cover all features exactly once.",
+  "seed": 512,
+  "model": "groq:openai/gpt-oss-20b",
+  "generated_at": "2026-08-25T10:45:20.041558+00:00",
+  "success": true,
+  "error": null
+}
